@@ -112,8 +112,8 @@ h1, h2, h3, h4 { margin: 0 0 0.5em; font-weight: 700; line-height: 1.15; color: 
 .btn--ghost { background: transparent; border-color: rgba(255, 255, 255, 0.8); color: var(--white); }
 .btn--ghost:hover { background: rgba(255, 255, 255, 0.15); border-color: var(--white); color: var(--white); }
 /* the header button and "Contact Irina" keep the bronze outline (owner) */
-.nav__cta, .irina-card .btn--outline { background: transparent; color: var(--brown-text); border-color: var(--brown); }
-.nav__cta:hover, .irina-card .btn--outline:hover { background: var(--brown); border-color: var(--brown); color: var(--white); }
+.nav__cta, .irina-card .btn--outline, .btn--bronze { background: transparent; color: var(--brown-text); border-color: var(--brown); }
+.nav__cta:hover, .irina-card .btn--outline:hover, .btn--bronze:hover { background: var(--brown); border-color: var(--brown); color: var(--white); }
 .btn .arrow { width: 18px; height: 18px; flex: none; }
 .link-arrow { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 0.9375rem; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; color: var(--brown-text); }
 .link-arrow .arrow { width: 18px; height: 18px; transition: transform 0.25s var(--ease); }
