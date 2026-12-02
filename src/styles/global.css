@@ -397,8 +397,8 @@ body.menu-open { overflow: hidden; }
 
 /* ---------- Designer (Irina) ---------- */
 /* End-of-page sign-off with Irina (CtaBand.astro) */
-.irina-card { display: grid; grid-template-columns: 290px minmax(0, 1fr); text-align: left; gap: clamp(28px, 4vw, 56px); align-items: center; max-width: 920px; margin: 0 auto; padding: clamp(28px, 3.6vw, 48px) clamp(24px, 4vw, 56px); background: var(--paper); border-radius: var(--radius-card); box-shadow: var(--shadow-soft); }
-.irina-card__who { margin: 0; text-align: center; }
+.irina-card { display: grid; grid-template-columns: max-content minmax(0, 1fr); text-align: left; gap: clamp(28px, 4vw, 56px); align-items: center; max-width: 920px; margin: 0 auto; padding: clamp(28px, 3.6vw, 48px) clamp(24px, 4vw, 56px); background: var(--paper); border-radius: var(--radius-card); box-shadow: var(--shadow-soft); }
+.irina-card__who { margin: 0; text-align: center; display: flex; flex-direction: column; align-items: center; } /* photo centred above the name */
 .irina-card__photo { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; }
 .irina-card__name { margin-top: 14px; white-space: nowrap; font-family: var(--font-display); font-style: italic; font-weight: 700; font-size: 1.1rem; color: var(--brown); line-height: 1.3; }
 .irina-card__role { font-weight: 400; color: var(--brown-text); }
