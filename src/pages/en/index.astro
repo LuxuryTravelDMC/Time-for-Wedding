@@ -36,12 +36,11 @@ const s = seo['/en'];
       <Img name="homepage/destination-wedding-greek-islands-hero" alt="Bride and groom on a whitewashed terrace above the Santorini caldera" sizes="100vw" priority />
     </div>
     <div class="hero__content">
-      <img class="hero__logo" src="/img/logos/wlogo.svg" alt="" width="64" height="42" />
       <h1 class="display">Your Wedding Planner in Greece</h1>
       <p class="hero__slogan">You pop the question; we do the rest!</p>
       <div class="hero__actions">
         <a class="btn btn--light" href={cta.href}>{cta.label}</a>
-        <a class="btn btn--outline" style="color:#fff;border-color:rgba(255,255,255,.8)" href="/en/wedding/destinations">Explore Destinations</a>
+        <a class="btn btn--ghost" href="/en/wedding/destinations">Explore Destinations</a>
       </div>
     </div>
     <a class="hero__scroll" href="#story" aria-label="Scroll to the next section"><Icon name="chevron-down" /></a>
@@ -81,7 +80,6 @@ const s = seo['/en'];
               <Img name={t.img} alt="" sizes="(max-width: 860px) 100vw, 980px" />
               <div class="types__overlay">
                 <h3>{t.title}</h3>
-                <div class="divider" style="margin-left:0;color:#fff;max-width:180px"><img src="/img/logos/wlogo.svg" alt="" width="22" height="14" style="filter:brightness(0) invert(1)" /></div>
                 <p>{t.text}</p>
                 <a class="link-arrow link-arrow--light" href={t.href}>Explore <Icon name="arrow" class="arrow" /></a>
               </div>
