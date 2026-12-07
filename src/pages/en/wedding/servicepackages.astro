@@ -26,11 +26,25 @@ const slots: Record<string, { cls: string; sizes: string; pos?: string }> = {
 };
 ---
 <Base title={s.title} description={s.description} image={services[0].card_image}>
-  <section class="svc-mosaic" aria-labelledby="svc-title">
-    <div class="svc-mosaic__top">
-      <div class="svc-note svc-note--intro">
-        <h1 id="svc-title" class="svc-note__title">Tailored Services</h1>
+  <!-- Title in the middle, on the page background; under it the "Additional touches"
+       button, which opens its text right below (owner's request) -->
+  <section class="svc-head">
+    <h1 class="h1">Tailored Services</h1>
+    <details class="svc-more">
+      <summary class="svc-note">
+        <img src="/img/logos/wlogo.svg" alt="" width="30" height="20" />
+        <span class="svc-note__title">{page.aside_title}</span>
+        <img src="/img/logos/wlogo.svg" alt="" width="30" height="20" />
+      </summary>
+      <div class="svc-more__text prose">
+        <p class="slogan">{page.lead}</p>
+        <Fragment set:html={page.body} />
+        <a class="btn" href="/en/contact#request">Share your wishes</a>
       </div>
+    </details>
+  </section>
+  <section class="svc-mosaic" aria-label="Our services">
+    <div class="svc-mosaic__top">
       {['accommodation', 'transport'].map((k) => {
         const sv = by[k];
         return (
@@ -44,11 +58,6 @@ const slots: Record<string, { cls: string; sizes: string; pos?: string }> = {
           </a>
         );
       })}
-      <a class="svc-note svc-note--aside" href="#additional-touches">
-        <img src="/img/logos/wlogo.svg" alt="" width="30" height="20" />
-        <span class="svc-note__title">{page.aside_title}</span>
-        <img src="/img/logos/wlogo.svg" alt="" width="30" height="20" />
-      </a>
     </div>
     <div class="svc-mosaic__mid">
       <div class="svc-mosaic__stack">
@@ -108,20 +117,6 @@ const slots: Record<string, { cls: string; sizes: string; pos?: string }> = {
         </a>
       );
     })}
-  </section>
-  <!-- Was a hidden accordion; now a normal section anyone can read -->
-  <section class="section section--paper" id="additional-touches">
-    <div class="container stack-text">
-      <div data-reveal>
-        <p class="kicker">Additional touches</p>
-        <h2 class="h2">{page.aside_title}</h2>
-      </div>
-      <div class="prose" data-reveal>
-        <p class="slogan">{page.lead}</p>
-        <Fragment set:html={page.body} />
-        <a class="btn" href="/en/contact#request">Share your wishes</a>
-      </div>
-    </div>
   </section>
   <section class="section"><div class="container"><CtaBand /></div></section>
 </Base>
