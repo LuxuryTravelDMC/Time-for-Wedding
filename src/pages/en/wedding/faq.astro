@@ -1,0 +1,30 @@
+---
+// FAQ page (owner's document "06 FAQ section"): every answer visible on click,
+// a real FAQ list (allowed by the design rules), plus FAQPage data for Google.
+import Base from '../../../layouts/Base.astro';
+import Faq from '../../../components/Faq.astro';
+import CtaBand from '../../../components/CtaBand.astro';
+import page from '../../../data/faq.json';
+import { seo } from '../../../lib/content';
+const s = seo['/en/wedding/faq'];
+const strip = (h: string) => h.replace(/<li>/g, '• ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: page.items.map((it) => ({ '@type': 'Question', name: it.q, acceptedAnswer: { '@type': 'Answer', text: strip(it.a) } })),
+};
+---
+<Base title={s.title} description={s.description} image="wedding/wedding-in-greece">
+  <section class="page-intro">
+    <div class="container container--narrow">
+      <h1 class="h1">{page.h1}</h1>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <div class="container container--narrow">
+      <Faq items={page.items} open={false} />
+    </div>
+  </section>
+  <section class="section"><div class="container"><CtaBand /></div></section>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+</Base>

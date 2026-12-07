@@ -13,7 +13,6 @@ import page from '../../../data/services_page.json';
 import { services, seo } from '../../../lib/content';
 const s = seo['/en/wedding/servicepackages'];
 const by = Object.fromEntries(services.map((sv) => [sv.slug, sv]));
-const short = (t: string) => (t.length > 110 ? t.slice(0, t.indexOf('!') + 1 || 110) : t);
 // sizes for each slot of the mosaic (phones: one column)
 const slots: Record<string, { cls: string; sizes: string; pos?: string }> = {
   accommodation: { cls: 'svc--deluxe', sizes: '(max-width: 768px) 96vw, 50vw' },
@@ -39,7 +38,7 @@ const slots: Record<string, { cls: string; sizes: string; pos?: string }> = {
             <Img name={sv.card_image} alt="" sizes={slots[k].sizes} />
             <span class="svc__body">
               <span class="svc__title">{sv.card_title}</span>
-              <span class="svc__text">{short(sv.card_text)}</span>
+              <span class="svc__text">{sv.card_text}</span>
               <span class="svc__more">Explore <Icon name="arrow" class="arrow" /></span>
             </span>
           </a>
@@ -60,7 +59,7 @@ const slots: Record<string, { cls: string; sizes: string; pos?: string }> = {
               <Img name={sv.card_image} alt="" sizes={slots[k].sizes} />
               <span class="svc__body">
                 <span class="svc__title">{sv.card_title}</span>
-                <span class="svc__text">{short(sv.card_text)}</span>
+                <span class="svc__text">{sv.card_text}</span>
                 <span class="svc__more">Explore <Icon name="arrow" class="arrow" /></span>
               </span>
             </a>
@@ -74,7 +73,7 @@ const slots: Record<string, { cls: string; sizes: string; pos?: string }> = {
             <Img name={sv.card_image} alt="" sizes={slots[k].sizes} style={`object-position:${slots[k].pos}`} />
             <span class="svc__body">
               <span class="svc__title">{sv.card_title}</span>
-              <span class="svc__text">{short(sv.card_text)}</span>
+              <span class="svc__text">{sv.card_text}</span>
               <span class="svc__more">Explore <Icon name="arrow" class="arrow" /></span>
             </span>
           </a>
@@ -89,7 +88,7 @@ const slots: Record<string, { cls: string; sizes: string; pos?: string }> = {
             <Img name={sv.card_image} alt="" sizes={slots[k].sizes} />
             <span class="svc__body">
               <span class="svc__title">{sv.card_title}</span>
-              <span class="svc__text">{short(sv.card_text)}</span>
+              <span class="svc__text">{sv.card_text}</span>
               <span class="svc__more">Explore <Icon name="arrow" class="arrow" /></span>
             </span>
           </a>
@@ -103,7 +102,7 @@ const slots: Record<string, { cls: string; sizes: string; pos?: string }> = {
           <Img name={sv.card_image} alt="" sizes={slots[k].sizes} />
           <span class="svc__body">
             <span class="svc__title">{sv.card_title}</span>
-            <span class="svc__text">{short(sv.card_text)}</span>
+            <span class="svc__text">{sv.card_text}</span>
             <span class="svc__more">Explore <Icon name="arrow" class="arrow" /></span>
           </span>
         </a>

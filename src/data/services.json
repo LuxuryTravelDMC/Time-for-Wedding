@@ -2,27 +2,27 @@
  {
   "slug": "accommodation",
   "card_title": "Deluxe Accommodation",
-  "card_text": "Curated hotels & villas for your wedding",
+  "card_text": "Discover luxury hotels, beachfront resorts and exclusive private villas across Greece. We arrange accommodation for wedding couples and their guests, carefully selected to complement your wedding plans and honeymoon experience.",
   "card_image": "services/services-hub-page-photos-and-graphics-deluxe-accomodation",
   "h1": "Deluxe Accommodation",
   "hero": "services/services-hub-page-photos-and-graphics-deluxe-accomodation",
   "hero_alt": "Deluxe Accommodation",
-  "intro_title": "Rest in places as memorable as the day itself.",
-  "intro": "<p>From cliffside suites with caldera views to discreet private villas tucked among olive groves, we hand-select accommodation that matches the mood of your wedding — intimate, celebratory, or somewhere in between.</p> <p>Whether you need a romantic hideaway for two, connecting rooms for family, or an entire estate for your guests, our team coordinates availability, upgrades and logistics so everyone arrives settled and ready to celebrate.</p>",
+  "intro_title": "A place to stay as memorable as the day.",
+  "intro": "<p>The right accommodation adds another dimension to your wedding experience. It could be an understated, elegant suite overlooking the Aegean, a private beachfront villa or even an entire hotel reserved exclusively for you and your guests. Depending on your preferences, we can personalize the surroundings with wedding décor, creating an atmosphere that feels entirely your own.</p><p>Our accommodation arrangements can go well beyond a conventional hotel reservation. Imagine having an entire hotel on the shores of Halkidiki reopen for just three days, exclusively for your wedding, its interiors and outdoor spaces transformed to reflect your vision. We've made it happen! This level of flexibility is rarely within the reach of a conventional wedding planner, but our secret lies in being part of <a href=\"https://www.luxurytraveldmc.com/\">Luxury Travel DMC</a>, with over 20 years of experience in Greek hospitality and established relationships with more than a thousand hotels throughout Greece.</p><p>Whether you're looking for wedding accommodation or the perfect honeymoon retreat, the possibilities are almost endless. Think expansive luxury resorts, intimate boutique hotels, secluded villas surrounded by pine forests or beachfront bungalows tucked away in bays accessible only by sea.</p>",
   "variations": {
    "heading": "Accommodation",
    "background": "services/deluxe-accomodation-2",
    "tabs": [
     {
-     "key": "couple",
-     "label": "FOR THE COUPLE",
-     "text": "Boutique hotels and exclusive suites chosen for atmosphere, privacy and that first morning as newlyweds — with preferred rooms held whenever possible.",
+     "key": "villas",
+     "label": "VILLAS",
+     "text": "Enjoy the privacy of an exclusive villa, with your own swimming pool, spacious terraces and outdoor dining areas. A wonderful choice for intimate weddings, extended celebrations or a secluded honeymoon.",
      "image": "services/deluxe-accomodation-2"
     },
     {
-     "key": "guests",
-     "label": "FOR YOUR GUESTS",
-     "text": "Coordinated room blocks and nearby villas so friends and family stay close to the ceremony without the stress of booking separately.",
+     "key": "hotels",
+     "label": "HOTELS",
+     "text": "Elegant boutique hotels, five-star seaside resorts and exceptional honeymoon suites. Indulge in refined hospitality, fine dining, luxurious spa treatments and the pleasure of having every little detail taken care of.",
      "image": "services/services-hub-page-photos-and-graphics-deluxe-accomodation"
     }
    ]
@@ -30,14 +30,16 @@
   "dest_title": "Deluxe Wedding Accommodation",
   "dest_subtitle": "Available at the following wedding destinations across Greece",
   "destinations": [
-   "halkidiki",
-   "athens",
-   "corfu",
-   "crete",
-   "zakynthos",
-   "mykonos",
    "santorini",
-   "rhodes"
+   "mykonos",
+   "crete",
+   "athens",
+   "halkidiki",
+   "rhodes",
+   "corfu",
+   "skopelos",
+   "peloponnese",
+   "thessaloniki"
   ],
   "title": "Deluxe Accommodation | Wedding by Luxury Travel",
   "description": "Curated hotels and private villas for couples and wedding guests across Greece’s top wedding destinations."
@@ -45,27 +47,27 @@
  {
   "slug": "transport",
   "card_title": "Premium Transport",
-  "card_text": "The perfect wedding deserves the perfect arrival! From luxury wedding cars to minibuses, we ensure your transportation reflects the elegance of your ceremony.",
+  "card_text": "Make every journey part of your wedding experience in Greece. From luxury wedding cars to minivans and minibuses, we arrange premium transportation with experienced chauffeurs for you and your guests.",
   "card_image": "services/services-hub-page-photos-and-graphics-premium-transportation-2",
   "h1": "Premium Transportation",
   "hero": "services/specific-service-hero-premium-transportation-2",
   "hero_alt": "Premium Transportation",
   "intro_title": "The perfect wedding deserves the perfect arrival!",
-  "intro": "<p>For wedding transportation in Greece, our planning team works closely with <a href=\"https://www.luxurytraveldmc.com/\">Luxury Travel DMC</a>, our parent company and the owner of one of the country's most advanced private transport fleets. Modern premium sedans, spacious minivans and comfortable minibuses are operated by professional, experienced drivers and selected to suit both the couple and their guests.</p> <p>For something more distinctive, our long-standing network of trusted partners gives us access to an even wider choice of vehicles. From luxury wedding cars to specific models requested by the couple, we can source and decorate the right vehicle to complement the style of the wedding and ensure every journey feels as carefully planned as the ceremony itself.</p>",
+  "intro": "<p>Arriving in style, feeling relaxed and knowing that your guests are equally well looked after sets the tone for everything that follows. Whatever the journey, our premium wedding transportation services in Greece combine comfort with exceptional hospitality, meticulous coordination and genuine personal care.</p><p>Through <a href=\"https://www.luxurytraveldmc.com/\">Luxury Travel DMC</a>, we operate an extensive fleet of premium Mercedes-Benz sedans, minivans and minibuses. Each of our chauffeurs has over ten years of professional driving experience, equally familiar with the winding roads of Rhodes, the highways of mainland Greece and the narrow traditional streets so characteristic of Greek destinations.</p><p>And if you have a particular wedding car in mind, there is no need to limit your imagination to our fleet. From classic vintage cars and elegant convertibles to luxury sports cars, we can source almost any vehicle for your wedding, extending our search beyond Greece if necessary.</p>",
   "variations": {
    "heading": "Transportation",
    "background": "services/specific-service-variations-ath-8913-copy",
    "tabs": [
     {
-     "key": "you",
+     "key": "for-you",
      "label": "FOR YOU",
-     "text": "Make an entrance worth remembering. From sleek sedans and elegant limousines to glamorous convertibles, we'll match you with a wedding car that feels every bit as special as the day itself.",
+     "text": "Understated elegance, timeless vintage charm or a touch of extravagance? We'll find the vehicle that best reflects your personality as a couple, ensuring a comfortable, worry-free journey while adding another beautiful detail to your wedding photographs.",
      "image": "services/specific-service-variations-ath-8863-copy"
     },
     {
-     "key": "guests",
+     "key": "for-your-guests",
      "label": "FOR YOUR GUESTS",
-     "text": "Keep everyone together and in good spirits. Premium minivans, comfortable minibuses and spacious coaches make travelling between hotels, ceremony and reception easy for family, friends and even the biggest guest lists.",
+     "text": "Let your guests enjoy the occasion without worrying about transportation. Premium minivans and minibuses provide comfortable, individually coordinated transfers between hotels, wedding venues and reception locations.",
      "image": "services/specific-service-variations-ath-8830-copy"
     }
    ]
@@ -73,14 +75,16 @@
   "dest_title": "Premium Wedding Transportation",
   "dest_subtitle": "Available at the following wedding destinations across Greece",
   "destinations": [
-   "halkidiki",
-   "athens",
-   "corfu",
-   "crete",
-   "zakynthos",
-   "mykonos",
    "santorini",
-   "rhodes"
+   "mykonos",
+   "crete",
+   "athens",
+   "halkidiki",
+   "rhodes",
+   "corfu",
+   "skopelos",
+   "peloponnese",
+   "thessaloniki"
   ],
   "title": "Premium Transportation | Wedding by Luxury Travel",
   "description": "Premium wedding cars, minivans and minibuses with professional drivers — curated transport for your wedding in Greece."
@@ -88,27 +92,27 @@
  {
   "slug": "photography",
   "card_title": "Wedding Photography & Videography",
-  "card_text": "Professional photography for every moment of your wedding",
+  "card_text": "Every couple sees their wedding differently. Through our extensive network across Greece, we find the right photographer to capture your emotions and the right videographer to bring your wedding vision to life.",
   "card_image": "services/services-hub-page-photos-and-graphics-beleon-tours-my-greek-wedding-ba",
   "h1": "Wedding Photography & Videography",
   "hero": "services/services-hub-page-photos-and-graphics-beleon-tours-my-greek-wedding-ba",
   "hero_alt": "Wedding Photography & Videography",
-  "intro_title": "Every glance, vow and celebration — beautifully kept.",
-  "intro": "<p>Our photographers and videographers know the light, the venues and the pace of a Greek wedding day. From quiet getting-ready moments to the last dance, they work discreetly so you can stay present while every detail is captured.</p> <p>Choose stills, cinematic film, or a combined package — edited galleries and highlight films are delivered with the same care we bring to planning the day itself.</p>",
+  "intro_title": "Every moment, in the best light.",
+  "intro": "<p>The best wedding photos don't always begin with a perfect pose. Sometimes the most memorable image is captured when you've forgotten the camera is there, while a wedding film should allow you to relive the moment, not simply watch it.</p><p>When arranging wedding photography in Greece, we consider much more than an impressive portfolio. Some photographers excel at fashion-inspired bridal portraits, others at capturing candid emotions and beautifully unscripted moments. Equally important is their ability to connect with you and make you feel comfortable in front of the camera. Wedding videography brings another artistic dimension. You may prefer the dramatic aesthetics of a cinematic wedding film or a more intimate, emotionally driven love story, preserving the voices, conversations and spontaneous moments that made the day yours.</p><p>Once your wedding planner has a clear understanding of your vision, we'll present a carefully selected shortlist of photographers and videographers whose artistic approach best reflects it.</p>",
   "variations": {
-   "heading": "Coverage",
+   "heading": "Love in Focus",
    "background": "services/services-hub-page-photos-and-graphics-beleon-tours-my-greek-wedding-ba",
    "tabs": [
     {
-     "key": "photo",
+     "key": "photography",
      "label": "PHOTOGRAPHY",
-     "text": "Full-day or ceremony-focused coverage with natural, editorial storytelling — portraits, guest candids and the landscapes that made Greece your destination.",
+     "text": "Editorial bridal portraits, spontaneous expressions of happiness or intimate moments captured away from the crowd. Wedding photography preserves the smallest details and the greatest emotions in images that remain timeless.",
      "image": "services/services-hub-page-photos-and-graphics-beleon-tours-my-greek-wedding-ba"
     },
     {
-     "key": "video",
+     "key": "videography",
      "label": "VIDEOGRAPHY",
-     "text": "Cinematic films that keep the voices, music and atmosphere of your wedding — from a short highlight reel to a full-length keepsake.",
+     "text": "Every wedding has the potential to become a beautiful piece of cinema. In the hands of experienced wedding videographers, professional filming techniques and artful editing turn your day into a truly captivating film.",
      "image": "services/dsc-3712"
     }
    ]
@@ -116,14 +120,16 @@
   "dest_title": "Wedding Photography & Videography",
   "dest_subtitle": "Available at the following wedding destinations across Greece",
   "destinations": [
-   "halkidiki",
-   "athens",
-   "corfu",
-   "crete",
-   "zakynthos",
-   "mykonos",
    "santorini",
-   "rhodes"
+   "mykonos",
+   "crete",
+   "athens",
+   "halkidiki",
+   "rhodes",
+   "corfu",
+   "skopelos",
+   "peloponnese",
+   "thessaloniki"
   ],
   "title": "Wedding Photography & Videography | Wedding by Luxury Travel",
   "description": "Professional wedding photography and videography with trusted creatives across Greece’s wedding destinations."
@@ -131,128 +137,134 @@
  {
   "slug": "makeup",
   "card_title": "Wedding Makeup",
-  "card_text": "Bridal beauty styling for your ceremony and celebration",
+  "card_text": "Your bridal makeup deserves as much attention as your wedding dress. You know that better than anyone. Finding the right makeup artist in Greece, however, is where our expertise comes in.",
   "card_image": "services/services-hub-page-photos-and-graphics-dsc03508-18",
-  "h1": "Wedding Makeup",
+  "h1": "Wedding Makeup & Hairstyling",
   "hero": "services/services-hub-page-photos-and-graphics-dsc03508-18",
-  "hero_alt": "Wedding Makeup",
-  "intro_title": "Bridal beauty that feels like you — elevated for the day.",
-  "intro": "<p>On your wedding day, makeup should feel effortless in person and flawless in photographs. We work with trusted bridal artists who understand Mediterranean light, outdoor ceremonies and long celebrations.</p> <p>From classic elegance to soft modern glam, your look is planned around your dress, venue and schedule — with trials available where timing allows.</p>",
+  "hero_alt": "Wedding Makeup & Hairstyling",
+  "intro_title": "Your beauty, in expert hands.",
+  "intro": "<p>Your wedding day is not necessarily the occasion to reinvent yourself. It is an opportunity to feel exceptionally beautiful while remaining unmistakably you.</p><p>Natural bridal makeup, timeless Hollywood glamour or a more expressive, contemporary look? The choice is entirely yours. When selecting professional wedding makeup artists and hairstylists in Greece, we consider their signature styles, experience with different skin types and hair textures, and ability to create looks that remain beautiful throughout an outdoor summer wedding.</p><p>Both makeup and hairstyling trials can be arranged before the wedding, giving you the opportunity to explore different looks and refine every detail. And, of course, both services are available for your bridesmaids, family members and guests.</p>",
   "variations": {
-   "heading": "Beauty",
+   "heading": "The Art of Beauty",
    "background": "services/services-hub-page-photos-and-graphics-dsc03508-18",
    "tabs": [
     {
-     "key": "bride",
-     "label": "FOR THE BRIDE",
-     "text": "Bridal makeup and optional hair styling timed to your ceremony, with touch-ups planned around portraits and the reception.",
+     "key": "makeup",
+     "label": "MAKEUP",
+     "text": "Soft, luminous skin, delicately defined eyes or a striking red-carpet look. Professional bridal makeup enhances your natural features while complementing your wedding dress, accessories and the overall aesthetic of your celebration.",
      "image": "services/services-hub-page-photos-and-graphics-dsc03508-18"
     },
     {
-     "key": "party",
-     "label": "BRIDAL PARTY",
-     "text": "Coordinated looks for mothers, bridesmaids and attendants so everyone feels polished without competing with the bride.",
+     "key": "hairstyling",
+     "label": "HAIRSTYLING",
+     "text": "An elegant chignon, romantic loose waves or an intricate braided updo adorned with fresh flowers. Your bridal hairstyle can become a beautiful expression of your personal style, completing the look you've imagined.",
      "image": "services/dsc03108"
     }
    ]
   },
-  "dest_title": "Wedding Makeup",
+  "dest_title": "Wedding Makeup & Hairstyling",
   "dest_subtitle": "Available at the following wedding destinations across Greece",
   "destinations": [
-   "halkidiki",
-   "athens",
-   "corfu",
-   "crete",
-   "zakynthos",
-   "mykonos",
    "santorini",
-   "rhodes"
+   "mykonos",
+   "crete",
+   "athens",
+   "halkidiki",
+   "rhodes",
+   "corfu",
+   "skopelos",
+   "peloponnese",
+   "thessaloniki"
   ],
-  "title": "Wedding Makeup | Wedding by Luxury Travel",
-  "description": "Professional bridal makeup and styling for your ceremony and celebration in Greece."
+  "title": "Wedding Makeup & Hairstyling | Wedding by Luxury Travel",
+  "description": "Professional bridal makeup and hairstyling for your ceremony and celebration in Greece, with trials before the wedding."
  },
  {
   "slug": "tours",
-  "card_title": "Tailor-made Tours",
-  "card_text": "Tours for couples across Greece",
+  "card_title": "Tailor-Made Tours",
+  "card_text": "Your wedding is a wonderful reason to bring everyone together in Greece. Make the most of it with private sightseeing tours, authentic gastronomic experiences and personalized excursions for you and your guests.",
   "card_image": "services/services-hub-page-photos-and-graphics-tailor-made-tours",
-  "h1": "Tailor-made Tours",
+  "h1": "Tailor-Made Tours",
   "hero": "services/services-hub-page-photos-and-graphics-tailor-made-tours",
-  "hero_alt": "Tailor-made Tours",
-  "intro_title": "Explore Greece together — before, after, or around the wedding.",
-  "intro": "<p>A wedding in Greece is also an invitation to discover the country. We design private tours around your interests — history, food, beaches, wineries or quiet villages — timed so they complement your wedding schedule rather than compete with it.</p> <p>Tours can be arranged for the couple alone, for close family, or as a shared experience for guests who want more than a hotel stay.</p>",
+  "hero_alt": "Tailor-Made Tours",
+  "intro_title": "Your wedding destination, waiting to be explored.",
+  "intro": "<p>How often do you find yourself in Greece surrounded by so many of your favorite people? A destination wedding offers a rather wonderful opportunity to discover somewhere new together.</p><p>A private guided tour through ancient Athens, wine tasting at a family-owned vineyard, a gastronomic journey through Crete or an off-road adventure into the Greek countryside. Our tailor-made tours are designed around your interests, with the freedom to explore at your own pace rather than follow a conventional sightseeing program.</p><p>With the destination expertise and extensive resources of <a href=\"https://www.luxurytraveldmc.com/\">Luxury Travel DMC</a> behind us, including a private vehicle fleet, professional tour guides and a dedicated MICE department, we can design unique itineraries for the two of you and organize individually tailored excursions for your wedding guests.</p>",
   "variations": {
-   "heading": "Experiences",
+   "heading": "Itineraries",
    "background": "services/tailor-made-tour",
    "tabs": [
     {
-     "key": "couple",
-     "label": "FOR COUPLES",
-     "text": "Intimate half-day or full-day itineraries — sunset drives, local tastings, hidden beaches — planned around your ceremony and photos.",
+     "key": "for-two",
+     "label": "FOR TWO",
+     "text": "Discover Greece at your own pace, with a private guide, dedicated chauffeur and an itinerary inspired by your shared interests. Take the scenic route, linger over lunch or venture somewhere unexpected.",
      "image": "services/tailor-made-tour"
     },
     {
-     "key": "group",
-     "label": "FOR GUESTS",
-     "text": "Easy group outings that keep everyone entertained while you enjoy quiet time, with professional guides and comfortable transfers included.",
+     "key": "all-together",
+     "label": "ALL TOGETHER",
+     "text": "Turn your wedding gathering into a shared Greek adventure. From private wine tastings to cultural discoveries and countryside excursions, we design exclusive group itineraries specifically for you and your guests.",
      "image": "services/services-hub-page-photos-and-graphics-tailor-made-tours"
     }
    ]
   },
-  "dest_title": "Tailor-made Tours",
+  "dest_title": "Tailor-Made Tours",
   "dest_subtitle": "Available at the following wedding destinations across Greece",
   "destinations": [
-   "halkidiki",
-   "athens",
-   "corfu",
-   "crete",
-   "zakynthos",
-   "mykonos",
    "santorini",
-   "rhodes"
+   "mykonos",
+   "crete",
+   "athens",
+   "halkidiki",
+   "rhodes",
+   "corfu",
+   "skopelos",
+   "peloponnese",
+   "thessaloniki"
   ],
-  "title": "Tailor-made Tours | Wedding by Luxury Travel",
+  "title": "Tailor-Made Tours | Wedding by Luxury Travel",
   "description": "Private tailor-made tours for couples and wedding guests across Greece’s islands and mainland."
  },
  {
   "slug": "concierge",
   "card_title": "Concierge Service",
-  "card_text": "24/7 assistance with your wedding planning",
+  "card_text": "Reservations at exceptional restaurants, private chef services, spa treatments, VIP event tickets and other exclusive experiences - our personal concierge service takes care of your wishes throughout your wedding stay in Greece.",
   "card_image": "services/services-hub-page-photos-and-graphics-concirge-service-canaves-oia",
   "h1": "Concierge Service",
   "hero": "services/services-hub-page-photos-and-graphics-concirge-service-canaves-oia",
   "hero_alt": "Concierge Service",
-  "intro_title": "A dedicated hand for every detail of your stay.",
-  "intro": "<p>From restaurant reservations and spa bookings to last-minute guest requests, our concierge team stays available so you never have to chase details yourself.</p> <p>Think of it as a local host for your wedding week — practical, discreet and ready to turn small wishes into arranged moments.</p>",
+  "intro_title": "Ask once, and consider it done.",
+  "intro": "<p>Not every moment of your stay in Greece needs to be planned in advance. Sometimes the best ideas come over breakfast, and by dinner you want them to become reality.</p><p>A table at an exclusive restaurant, a private chef for an evening at your villa, a rejuvenating spa treatment before the wedding or front-row seats at a concert. Our personal concierge service is there to accommodate individual wishes, including those that arise at the very last minute.</p><p>And the service is not reserved exclusively for the two of you. Your wedding guests can also benefit from personalised concierge assistance, leaving everyone free to enjoy Greece without having to manage the practicalities themselves.</p>",
   "variations": {
-   "heading": "Support",
+   "heading": "At Your Service",
    "background": "services/concirge-service-canaves-oia",
    "tabs": [
     {
-     "key": "couple",
-     "label": "FOR THE COUPLE",
-     "text": "Personal assistance throughout your stay — dining, transfers, surprises and anything that makes the wedding week feel effortless.",
+     "key": "reservations",
+     "label": "RESERVATIONS",
+     "text": "A particular table at a Michelin-starred restaurant, a private beach cabana or the best seats at a concert. Tell us where you'd love to be, and we'll take care of the arrangements.",
      "image": "services/concirge-service-canaves-oia"
     },
     {
-     "key": "guests",
-     "label": "FOR YOUR GUESTS",
-     "text": "A clear point of contact for arrivals, questions and local tips, so guests feel looked after from the moment they land.",
+     "key": "personal-requests",
+     "label": "PERSONAL REQUESTS",
+     "text": "A rare bottle of champagne, a special gift or an unexpected romantic surprise for your partner. Even the most unusual wishes deserve our attention, so never hesitate to ask.",
      "image": "services/services-hub-page-photos-and-graphics-concirge-service-canaves-oia"
     }
    ]
   },
-  "dest_title": "Concierge Service",
+  "dest_title": "Concierge-Service",
   "dest_subtitle": "Available at the following wedding destinations across Greece",
   "destinations": [
-   "halkidiki",
-   "athens",
-   "corfu",
-   "crete",
-   "zakynthos",
-   "mykonos",
    "santorini",
-   "rhodes"
+   "mykonos",
+   "crete",
+   "athens",
+   "halkidiki",
+   "rhodes",
+   "corfu",
+   "skopelos",
+   "peloponnese",
+   "thessaloniki"
   ],
   "title": "Concierge Service | Wedding by Luxury Travel",
   "description": "24/7 wedding concierge assistance for couples and guests planning a wedding in Greece.",
@@ -260,72 +272,74 @@
  },
  {
   "slug": "yacht",
-  "card_title": "Yacht Rentals",
-  "card_text": "Private yacht experiences for two",
+  "card_title": "Yacht Charters",
+  "card_text": "A sailing yacht for a romantic escape for two, a luxury motor yacht for island-hopping with guests or a larger yacht for your wedding reception. We'll arrange the vessel, crew and itinerary.",
   "card_image": "services/services-hub-page-photos-and-graphics-yacht-rentals-2",
-  "h1": "Yacht Rentals",
+  "h1": "Yacht Charters",
   "hero": "services/services-hub-page-photos-and-graphics-yacht-rentals-2",
-  "hero_alt": "Yacht Rentals",
-  "intro_title": "Private sea time for two — or your closest circle.",
-  "intro": "<p>Arrive by sea, celebrate on deck, or steal a quiet afternoon between ceremony and reception. We arrange private yachts suited to your group size, destination and the feeling you want — romantic, celebratory or purely escapist.</p> <p>Crew, catering and photography timing can all be coordinated with your wedding day so the experience feels like a natural chapter of the celebration.</p>",
+  "hero_alt": "Yacht Charters",
+  "intro_title": "Take your wedding beyond the shore.",
+  "intro": "<p>A private yacht turns the Greek coastline into your very own wedding venue. Exchanging vows on the open sea, celebrating with your guests against an ever-changing landscape or spending your first evening as newlyweds anchored in a secluded bay can give your wedding an entirely different character.</p><p>Private yacht charters in Greece open up a world of possibilities. Explore the hidden coves of Halkidiki, sail between the islands of the Cyclades or discover the emerald waters of the Ionian Sea, with an itinerary designed exclusively for your occasion.</p><p>Whether the yacht becomes your wedding venue, the setting for a private celebration or part of your honeymoon, we arrange everything from vessel selection and professional crew to onboard dining, decoration and entertainment.</p>",
   "variations": {
-   "heading": "Charters",
+   "heading": "Private Charters",
    "background": "services/yacht-rental-2",
    "tabs": [
     {
-     "key": "couple",
-     "label": "FOR TWO",
-     "text": "Intimate sailing or motor-yacht experiences — champagne on deck, swimming stops and golden-hour views reserved just for you.",
+     "key": "sailing-yachts",
+     "label": "SAILING YACHTS",
+     "text": "Let the wind set the pace of your journey. Discover the romance of sailing through Greek waters, dropping anchor in secluded bays and enjoying unhurried moments away from the shore.",
      "image": "services/yacht-rental-2"
     },
     {
-     "key": "celebration",
-     "label": "CELEBRATION AT SEA",
-     "text": "Larger charters for family and friends — welcome drinks, coastal cruising and a memorable setting for pre- or post-wedding gatherings.",
+     "key": "motor-yachts",
+     "label": "MOTOR YACHTS",
+     "text": "Spacious sun decks, elegant interiors and the freedom to explore several islands in a single journey. Luxury motor yachts offer exceptional comfort, whether for a romantic escape or an exclusive wedding party.",
      "image": "services/yacht-rentals"
     }
    ]
   },
-  "dest_title": "Yacht Rentals",
+  "dest_title": "Yacht Charters",
   "dest_subtitle": "Available at the following wedding destinations across Greece",
   "destinations": [
-   "halkidiki",
-   "athens",
-   "corfu",
-   "crete",
-   "zakynthos",
-   "mykonos",
    "santorini",
-   "rhodes"
+   "mykonos",
+   "crete",
+   "athens",
+   "halkidiki",
+   "rhodes",
+   "corfu",
+   "skopelos",
+   "peloponnese",
+   "thessaloniki"
   ],
-  "title": "Yacht Rentals | Wedding by Luxury Travel",
-  "description": "Private yacht rentals for wedding couples and guests across Greece’s coastal destinations.",
+  "title": "Yacht Charters | Wedding by Luxury Travel",
+  "description": "Private yacht charters for wedding couples and guests in Greece: sailing and motor yachts, crew and itinerary arranged.",
   "hero_pos": "78% 50%"
  },
  {
   "slug": "banquets",
   "card_title": "Wedding Banquets & Catering",
-  "card_text": "Celebratory dining crafted for your wedding day",
+  "card_text": "Believe it or not, your guests may remember the wedding reception as vividly as the ceremony itself. We arrange elegant banquets, seaside dinners and private chef experiences... And, of course, with menus designed specifically for your occasion.",
   "card_image": "services/services-hub-page-photos-and-graphics-beleon-tours-my-greek-wedding-we",
-  "h1": "Wedding Banquets & Catering",
+  "h1": "A feast worth traveling for.",
   "hero": "services/services-hub-page-photos-and-graphics-beleon-tours-my-greek-wedding-we",
   "hero_alt": "Wedding Banquets & Catering",
-  "intro_title": "From intimate dinners to joyful receptions.",
-  "intro": "<p>Food and hospitality shape how guests remember the day. We arrange menus that honour local flavours while matching your style — from elegant plated dinners to generous Greek feasts under the stars.</p> <p>Venue catering, private chefs and reception styling are coordinated with your ceremony timeline so service feels seamless from first toast to last dance.</p>",
+  "intro_title": "A celebration worthy of your vows.",
+  "intro": "<p>Good food, exceptional wine and wonderful company have always been at the heart of Greek hospitality. Your wedding reception is the perfect opportunity to indulge in all three.</p><p>A fine-dining experience overlooking the caldera of Santorini, a traditional Greek feast under the olive trees or an elegant wedding banquet with a menu inspired by your favorite cuisines. We arrange wedding receptions and catering services in Greece with as much attention to the culinary experience as to the atmosphere surrounding it.</p><p>Together with experienced chefs and catering professionals, we can design personalized menus, arrange wine pairings, introduce live cooking stations or create a signature cocktail exclusively for your wedding. After all, the celebration itself deserves a little theatre.</p>",
   "variations": {
-   "heading": "Dining",
+   "heading": "Wedding Dining",
    "background": "services/services-hub-page-photos-and-graphics-beleon-tours-my-greek-wedding-we",
    "tabs": [
     {
-     "key": "intimate",
-     "label": "INTIMATE",
-     "text": "Private dinners for two or a close circle — carefully plated menus, soft lighting and a setting that feels personal rather than formal.",
+     "key": "reception-venues",
+     "label": "RECEPTION VENUES",
+     "text": "An exquisite restaurant, a sophisticated rooftop bar or a grand banquet hall. We select the wedding reception venue that complements your celebration, both in its atmosphere and culinary offerings.",
      "image": "services/services-hub-page-photos-and-graphics-beleon-tours-my-greek-wedding-we"
     },
     {
-     "key": "reception",
-     "label": "RECEPTION",
-     "text": "Full wedding banquets with seating plans, service teams and menus scaled for larger guest lists without losing warmth.",
+     "key": "catering",
+     "label": "CATERING",
+     "text": "Imagine exchanging vows in a secluded bay and staying there for an exquisite wedding banquet. We'll bring the entire dining experience to your chosen location, complete with professional chefs and attentive service.",
      "image": "services/dsc-3712"
     }
    ]
@@ -333,14 +347,16 @@
   "dest_title": "Wedding Banquets & Catering",
   "dest_subtitle": "Available at the following wedding destinations across Greece",
   "destinations": [
-   "halkidiki",
-   "athens",
-   "corfu",
-   "crete",
-   "zakynthos",
-   "mykonos",
    "santorini",
-   "rhodes"
+   "mykonos",
+   "crete",
+   "athens",
+   "halkidiki",
+   "rhodes",
+   "corfu",
+   "skopelos",
+   "peloponnese",
+   "thessaloniki"
   ],
   "title": "Wedding Banquets & Catering | Wedding by Luxury Travel",
   "description": "Wedding banquets and catering — intimate dinners to large receptions — across Greece’s wedding destinations."
