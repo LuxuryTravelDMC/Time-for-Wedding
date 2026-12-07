@@ -281,6 +281,13 @@ body.menu-open { overflow: hidden; }
   .types__panel > img { height: 240px; }
   .types__overlay { position: relative; background: var(--brown); padding: 28px 22px; }
 }
+/* phones: the four ceremony names in a 2 × 2 grid, all visible (owner) */
+@media (max-width: 560px) {
+  .types__nav { display: grid; grid-template-columns: 1fr 1fr; overflow: visible; }
+  .types__tab { padding: 14px 10px; font-size: 1.05rem; white-space: normal; text-align: center; }
+  .types__tab:nth-child(2n) { border-right: 0; }
+  .types__tab:nth-child(-n + 2) { border-bottom: 1px solid rgba(176, 93, 65, 0.15); }
+}
 
 /* ---------- Map of Greece with pins ---------- */
 .map { position: relative; max-width: 720px; margin: 0 auto; }
