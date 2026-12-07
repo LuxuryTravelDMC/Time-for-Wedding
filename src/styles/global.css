@@ -293,14 +293,17 @@ body.menu-open { overflow: hidden; }
 .map__pin span {
   position: absolute; left: calc(100% + 3px); top: 3px; white-space: nowrap; line-height: 1.6;
   font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; color: var(--brown-text);
-  background: rgba(249, 238, 232, 0.85); padding: 0 6px; border-radius: 2px; cursor: pointer;
-  transition: background-color 0.25s var(--ease), color 0.25s var(--ease);
+  padding: 0; cursor: pointer; /* no background box (owner); line under the name on hover, as in the menu */
+  transition: color 0.25s var(--ease);
 }
-.map__pin[data-side="left"] span { left: auto; right: calc(100% + 3px); }
+.map__pin span::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: currentColor; transform: scaleX(0); transition: transform 0.3s var(--ease); }
+.map__pin:hover span::after, .map__pin:focus-visible span::after, .map__pin[aria-expanded="true"] span::after { transform: scaleX(1); }
+.map__pin span { left: calc(100% + 8px); }
+.map__pin[data-side="left"] span { left: auto; right: calc(100% + 8px); }
 .map__pin:hover svg, .map__pin[aria-expanded="true"] svg { transform: scale(1.2); }
 .map__pin[aria-expanded="true"] svg { color: var(--ink); }
 /* The name is part of the button too: clicking it opens the same card */
-.map__pin:hover span, .map__pin:focus-visible span, .map__pin[aria-expanded="true"] span { background: var(--white); color: var(--ink); }
+.map__pin:hover span, .map__pin:focus-visible span, .map__pin[aria-expanded="true"] span { color: var(--ink); }
 .map__card {
   position: absolute; z-index: 5; width: min(300px, 86vw); background: var(--white); border-radius: var(--radius-card);
   box-shadow: 0 16px 40px rgba(76, 57, 43, 0.22); overflow: hidden; opacity: 0; visibility: hidden; transform: translateY(8px);
