@@ -880,7 +880,7 @@ a.svc-note:hover { background: #ecd0bd; }
 .svc-intro__title::after, .svc-intro__copy::after { content: ""; position: absolute; bottom: 0; height: 1.5px; background: var(--brown); opacity: 0.7; }
 .svc-intro__title::after { width: 70vw; }
 .svc-intro__title::after { left: calc(50% - 50vw); }
-.svc-intro__copy { position: relative; width: min(62%, 46rem); margin-left: auto; padding-bottom: clamp(22px, 2.4vw, 30px); }
+.svc-intro__copy { position: relative; width: min(100%, 46rem); margin-left: auto; margin-right: auto; /* centred on the page (owner) */ padding-bottom: clamp(22px, 2.4vw, 30px); }
 .svc-intro__copy::after { left: 0; right: -100vw; } /* from the start of the text to the right edge */
 .svc-intro__copy > :last-child { margin-bottom: 0; }
 @media (max-width: 860px) {
