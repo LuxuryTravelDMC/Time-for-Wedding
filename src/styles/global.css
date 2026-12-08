@@ -1340,18 +1340,17 @@ main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp
 
 /* Services hub, Dec 2026: the intro is open; the 8 services in an even 4 × 2 grid */
 .svc-more > h2.svc-note { margin: 0; }
-.svc-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 1.8vw, 24px); }
+.svc-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); /* 2 per row (owner) */ gap: clamp(14px, 1.8vw, 24px); }
 .svc-grid > li { display: flex; }
 .svc-card { display: flex; flex-direction: column; width: 100%; background: var(--paper); border-radius: var(--radius-card); overflow: hidden; text-decoration: none; color: var(--ink); box-shadow: var(--shadow-soft); transition: transform 0.25s var(--ease); }
 .svc-card:hover { transform: translateY(-3px); color: var(--ink); }
-.svc-card__media { display: block; aspect-ratio: 4 / 3; overflow: hidden; }
+.svc-card__media { display: block; aspect-ratio: 16 / 10; overflow: hidden; }
 .svc-card__media img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease), filter 0.4s var(--ease); }
 .svc-card:hover .svc-card__media img { transform: scale(1.05); filter: brightness(0.9); }
-.svc-card__body { display: flex; flex-direction: column; flex: 1; padding: 18px 20px 20px; }
-.svc-card__title { font-family: var(--font-display); font-style: italic; font-size: 1.3rem; line-height: 1.25; color: var(--brown); }
-.svc-card__text { margin: 8px 0 14px; font-size: 0.95rem; line-height: 1.55; color: var(--text); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.svc-card__body { display: flex; flex-direction: column; flex: 1; padding: clamp(18px, 2.2vw, 28px) clamp(20px, 2.6vw, 32px); }
+.svc-card__title { font-family: var(--font-display); font-style: italic; font-size: clamp(1.3rem, 1.8vw, 1.7rem); line-height: 1.25; color: var(--brown); }
+.svc-card__text { margin: 8px 0 14px; font-size: 0.95rem; line-height: 1.55; color: var(--text); } /* the whole text: the wider cards have room for it */
 .svc-card__more { margin-top: auto; display: inline-flex; align-items: center; gap: 8px; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brown); }
 .svc-card__more .arrow { width: 16px; height: 16px; }
 .svc-grid-wrap { padding-top: 0; }
-@media (max-width: 1024px) { .svc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 560px) { .svc-card__body { padding: 12px 12px 14px; } .svc-card__title { font-size: 1.05rem; } .svc-card__text { font-size: 0.875rem; -webkit-line-clamp: 4; } }
+@media (max-width: 560px) { .svc-card__body { padding: 12px 12px 14px; } .svc-card__title { font-size: 1.05rem; } .svc-card__text { font-size: 0.875rem; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; } }

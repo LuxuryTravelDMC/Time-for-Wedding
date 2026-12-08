@@ -18,7 +18,7 @@ const by = Object.fromEntries(services.map((sv) => [sv.slug, sv]));
   <!-- Title in the middle, on the page background; under it the "Additional touches"
        button, which opens its text right below (owner's request) -->
   <!-- Title in the middle; the "Additional touches" button opens its text (owner); then the 8 services as equal
-       cards in a 4 × 2 grid, each with its photo, name, short text and "Explore" always
+       cards 2 per row, each with its photo, name, short text and "Explore" always
        visible (owner, Dec 2026: proposal 1) -->
   <section class="svc-head">
     <h1 class="h1">Tailored Wedding Services in Greece</h1>
@@ -43,7 +43,7 @@ const by = Object.fromEntries(services.map((sv) => [sv.slug, sv]));
           return (
             <li>
               <a class="svc-card" href={`/en/wedding/servicepackages/${sv.slug}`}>
-                <span class="svc-card__media"><Img name={sv.card_image} alt="" sizes="(max-width: 640px) 46vw, (max-width: 1024px) 46vw, 300px" /></span>
+                <span class="svc-card__media"><Img name={sv.card_image} alt="" sizes="(max-width: 1240px) 46vw, 580px" /></span>
                 <span class="svc-card__body">
                   <span class="svc-card__title">{sv.card_title}</span>
                   <span class="svc-card__text">{sv.card_text}</span>
