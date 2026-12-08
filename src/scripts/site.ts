@@ -641,21 +641,3 @@ document.querySelectorAll<HTMLElement>('[data-dest-poster]').forEach((root) => {
   });
 });
 
-// ---------- About option 3: the arch opens to the full width while scrolling ----------
-document.querySelectorAll<HTMLElement>('[data-arch-hero]').forEach((hero) => {
-  const photo = hero.querySelector<HTMLElement>('.arch-hero__photo')!;
-  const text = hero.querySelector<HTMLElement>('.arch-hero__text')!;
-  const phone = () => window.innerWidth <= 768;
-  const update = () => {
-    const r = hero.getBoundingClientRect();
-    const range = hero.offsetHeight - (window.innerHeight - 76);
-    const p = Math.min(1, Math.max(0, -r.top / Math.max(range, 1)));
-    // the arch keeps its shape and grows the same in every direction, until it covers the screen
-    const sMax = phone() ? 2.2 : 3.2;
-    photo.style.setProperty('--s', String(1 + (sMax - 1) * p));
-    text.style.opacity = String(Math.max(0, 1 - p * 1.6));
-  };
-  update();
-  window.addEventListener('scroll', update, { passive: true });
-  window.addEventListener('resize', update);
-});

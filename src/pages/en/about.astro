@@ -19,18 +19,24 @@ const path = [
 ];
 ---
 <Base title={s.title} description={s.description} image="about/about-hero">
-  <!-- Hero (owner chose option 3, Dec 2026): the photo starts as a Cycladic arch and
-       opens to the full width as you scroll; the title fades out. -->
-  <section class="arch-hero" data-arch-hero>
-    <div class="arch-hero__sticky">
-      <div class="arch-hero__text">
-        <p class="kicker">About Us</p>
-        <h1 class="h1">Beyond Wedding Planning</h1>
+  <!-- Hero, centred: title above (resting on the top edge of the photo), the photo with the
+       veil flying out of its frame (as on the original site), the short intro below like a
+       caption, and the original's large arc behind, in the soft cream of the cards. -->
+  <section class="about-hero-wrap">
+    <div class="about-hero__arc" aria-hidden="true"></div>
+    <div class="container about-hero">
+      <p class="kicker">About Us</p>
+      <h1 class="h1 about-hero__title">Beyond Wedding Planning</h1>
+      <!-- A rectangular frame, and on top a cut-out of the bride whose veil flies out of
+           the frame. Both photos have the same proportions and are fitted by height and
+           centred, so the cut-out sits exactly on the photo. -->
+      <div class="about-hero__media">
+        <div class="about-hero__frame"><Img name="about/about-hero" alt="Bride in a lace wedding dress on a rocky Greek shoreline, her veil caught in the wind." sizes="(max-width: 860px) 125vw, 1040px" priority /></div>
+        <Img name="about/about-hero-front" alt="" class="about-hero__front" sizes="(max-width: 860px) 125vw, 1040px" priority />
       </div>
-      <div class="arch-hero__photo"><Img name="about/about-hero" alt="Bride in a lace wedding dress on a rocky Greek shoreline, her veil caught in the wind." sizes="100vw" priority /></div>
+      <p class="about-hero__intro" data-reveal>A team rooted in Greek hospitality, planning weddings across Greece with care, local knowledge and a network of trusted partners.</p>
     </div>
   </section>
-  <p class="container about-hero__intro" style="text-align:center;margin-bottom:clamp(40px,5vw,72px)">A team rooted in Greek hospitality, planning weddings across Greece with care, local knowledge and a network of trusted partners.</p>
 
   <!-- Two-tone band from the Figma design: the darker shape waves around the photos
        (out to the right around the first and last, out to the left around the middle) -->
