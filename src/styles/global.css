@@ -1423,3 +1423,17 @@ main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp
 .svc-more--below[open] > summary .arrow { transform: rotate(90deg); }
 .svc-more--below .svc-more__text { text-align: left; }
 .svc-more--below .svc-more__text .h2 { text-align: center; font-size: clamp(1.6rem, 2.4vw, 2.2rem); }
+
+/* Irina card a little smaller; the title breaks in balanced lines ("Ready to plan your / wedding in Greece?") (owner) */
+.irina-card { max-width: 840px; padding: clamp(24px, 3vw, 40px) clamp(22px, 3.4vw, 48px); gap: clamp(24px, 3.4vw, 48px); }
+.irina-card__title { text-wrap: balance; }
+/* Footer more compact; logo aligned to the top of the address column (owner) */
+.site-footer__grid { align-items: start; gap: clamp(32px, 5vw, 72px); }
+.site-footer__brand img { width: 150px; display: block; }
+.site-footer__brand p { margin-top: 8px; font-size: 1.15rem; }
+.site-footer__contact { gap: 6px; margin-bottom: 14px; }
+.site-footer__bottom { margin-top: clamp(20px, 3vw, 32px); padding-top: 14px; }
+main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp(20px, 2.6vw, 36px)); padding-bottom: 18px; }
+@media (max-width: 860px) { .site-footer__brand img { margin: 0 auto; width: 130px; } }
+/* the logo file has empty space around the drawing: pull it up and left so the drawing lines up with the address and the text below */
+@media (min-width: 861px) { .site-footer__brand img { margin: -26px 0 -18px -15px; } }
