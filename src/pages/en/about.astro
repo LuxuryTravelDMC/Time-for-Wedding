@@ -19,19 +19,15 @@ const path = [
 ];
 ---
 <Base title={s.title} description={s.description} image="about/about-hero">
-  <!-- Hero, centred: title above (resting on the top edge of the photo), the photo with the
-       veil flying out of its frame (as on the original site), the short intro below like a
-       caption, and the original's large arc behind, in the soft cream of the cards. -->
-  <section class="about-hero-wrap">
-    <div class="about-hero__arc" aria-hidden="true"></div>
+  <!-- Hero, option 5 (comparison, Dec 2026): the title split around the photo, "Beyond" on
+       the left and "Wedding Planning" on the right; the cut-out of the bride sits in front
+       of the letters, so the veil passes over "Wedding Planning", like a magazine cover. -->
+  <section class="about-hero-wrap about-hero-wrap--split">
     <div class="container about-hero">
       <p class="kicker">About Us</p>
-      <h1 class="h1 about-hero__title">Beyond Wedding Planning</h1>
-      <!-- A rectangular frame, and on top a cut-out of the bride whose veil flies out of
-           the frame. Both photos have the same proportions and are fitted by height and
-           centred, so the cut-out sits exactly on the photo. -->
       <div class="about-hero__media">
         <div class="about-hero__frame"><Img name="about/about-hero" alt="Bride in a lace wedding dress on a rocky Greek shoreline, her veil caught in the wind." sizes="(max-width: 860px) 125vw, 1040px" priority /></div>
+        <h1 class="about-split-title"><span class="about-split-title__a">Beyond</span> <span class="about-split-title__b">Wedding <br />Planning</span></h1>
         <Img name="about/about-hero-front" alt="" class="about-hero__front" sizes="(max-width: 860px) 125vw, 1040px" priority />
       </div>
       <p class="about-hero__intro" data-reveal>A team rooted in Greek hospitality, planning weddings across Greece with care, local knowledge and a network of trusted partners.</p>
