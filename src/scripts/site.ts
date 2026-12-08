@@ -650,10 +650,9 @@ document.querySelectorAll<HTMLElement>('[data-arch-hero]').forEach((hero) => {
     const r = hero.getBoundingClientRect();
     const range = hero.offsetHeight - (window.innerHeight - 76);
     const p = Math.min(1, Math.max(0, -r.top / Math.max(range, 1)));
-    const w0 = phone() ? 70 : 34, h0 = phone() ? 62 : 68;
-    photo.style.setProperty('--w', `${w0 + (100 - w0) * p}vw`);
-    photo.style.setProperty('--h', `${h0 + (100 - h0) * p}%`);
-    photo.style.setProperty('--r', `${Math.round(999 * (1 - p) ** 3)}px`);
+    // the arch keeps its shape and grows the same in every direction, until it covers the screen
+    const sMax = phone() ? 2.2 : 3.2;
+    photo.style.setProperty('--s', String(1 + (sMax - 1) * p));
     text.style.opacity = String(Math.max(0, 1 - p * 1.6));
   };
   update();

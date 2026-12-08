@@ -1411,6 +1411,6 @@ main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp
 .arch-hero__sticky { position: sticky; top: var(--header-h); height: calc(100vh - var(--header-h)); overflow: hidden; display: flex; flex-direction: column; align-items: center; }
 .arch-hero__text { position: relative; z-index: 2; text-align: center; padding-top: clamp(32px, 4vw, 56px); transition: opacity 0.1s linear; }
 .arch-hero__text .kicker { margin-bottom: 10px; }
-.arch-hero__photo { position: absolute; left: 50%; bottom: 0; width: var(--w, 34vw); height: var(--h, 68%); transform: translateX(-50%); border-radius: var(--r, 999px) var(--r, 999px) 0 0; overflow: hidden; }
+.arch-hero__photo { position: absolute; left: 50%; top: 58%; width: 34vw; height: 68%; transform: translate(-50%, -50%) scale(var(--s, 1)); transform-origin: 50% 50%; border-radius: 999px 999px 0 0; overflow: hidden; will-change: transform; } /* keeps its arch shape and grows the same in every direction (owner) */
 .arch-hero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; }
-@media (max-width: 768px) { .arch-hero { height: 150vh; } .arch-hero__photo { width: var(--w, 70vw); height: var(--h, 62%); } }
+@media (max-width: 768px) { .arch-hero { height: 150vh; } .arch-hero__photo { width: 70vw; height: 62%; } }
