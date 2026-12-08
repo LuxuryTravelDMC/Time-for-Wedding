@@ -3,3 +3,15 @@
 /en/wedding/request     /en/contact#request      301
 /en/wedding/couples     /en/wedding/portfolio    301
 /en/wedding/places      /en/wedding/destinations#venues  301
+
+# Placeholder articles of the old site, replaced by the new blog (Dec 2026)
+/en/blog/how-to-choose-the-right-wedding-destination-in-greece  /en/blog  301
+/en/blog/celebrating-by-the-sea  /en/blog  301
+/en/blog/from-ceremony-to-sunset  /en/blog  301
+/en/blog/how-to-write-a-wedding  /en/blog  301
+/en/blog/is-heckfield-place-suitable  /en/blog  301
+/en/blog/planning-your-day-in-greece  /en/blog  301
+/en/blog/the-multi-day-celebration  /en/blog  301
+/en/blog/weddings-at-heckfield-place  /en/blog  301
+/en/blog/weekend-wedding-in-crete  /en/blog  301
+/en/blog/writing-your-wedding  /en/blog  301

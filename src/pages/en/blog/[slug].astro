@@ -6,17 +6,20 @@ import Img from '../../../components/Img.astro';
 import ArticleCard from '../../../components/ArticleCard.astro';
 import CtaBand from '../../../components/CtaBand.astro';
 import { blog } from '../../../lib/content';
+import cats from '../../../data/blog_categories.json';
 
 export function getStaticPaths() {
   return blog.map((a) => ({ params: { slug: a.slug }, props: { a } }));
 }
 const { a } = Astro.props;
-const more = blog.filter((b) => b.slug !== a.slug).slice(0, 3);
+const cat = cats.find((c) => c.id === a.category);
+// more from the same group of articles first
+const more = [...blog.filter((b) => b.slug !== a.slug && b.category === a.category), ...blog.filter((b) => b.category !== a.category)].slice(0, 3);
 ---
 <Base title={a.title} description={a.description || a.excerpt} image={a.hero}>
   <header class="article-head">
     <div class="container">
-      <p class="kicker"><a href="/en/blog" style="text-decoration:none">Wedding Blog</a></p>
+      <p class="kicker"><a href="/en/blog" style="text-decoration:none">Wedding Blog</a>{cat && <> / <a href={`/en/blog#${cat.id}`} style="text-decoration:none">{cat.name}</a></>}</p>
       <h1 class="h1">{a.h1}</h1>
     </div>
   </header>
@@ -29,7 +32,7 @@ const more = blog.filter((b) => b.slug !== a.slug).slice(0, 3);
   </article>
   <section class="section section--paper">
     <div class="container">
-      <h2 class="h2 center" style="margin-bottom:36px">More from the Blog</h2>
+      <h2 class="h2 center" style="margin-bottom:36px">{cat ? `More in ${cat.name}` : 'More from the Blog'}</h2>
       <div class="article-grid">{more.map((m) => <ArticleCard a={m} />)}</div>
     </div>
   </section>

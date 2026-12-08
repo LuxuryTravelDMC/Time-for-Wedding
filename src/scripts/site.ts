@@ -581,3 +581,20 @@ if (new URLSearchParams(location.search).has('edit') && document.querySelector('
   });
   show();
 }
+
+// ---------- Blog rows: previous / next arrows under each row ----------
+document.querySelectorAll<HTMLElement>('[data-row]').forEach((row) => {
+  const track = row.querySelector<HTMLElement>('[data-row-track]')!;
+  const prev = row.querySelector<HTMLButtonElement>('[data-row-prev]')!;
+  const next = row.querySelector<HTMLButtonElement>('[data-row-next]')!;
+  const step = () => (track.firstElementChild as HTMLElement).offsetWidth + parseFloat(getComputedStyle(track).columnGap || '0');
+  const update = () => {
+    prev.disabled = track.scrollLeft <= 2;
+    next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+  };
+  prev.addEventListener('click', () => track.scrollBy({ left: -step() }));
+  next.addEventListener('click', () => track.scrollBy({ left: step() }));
+  track.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+});
