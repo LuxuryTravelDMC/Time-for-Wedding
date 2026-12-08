@@ -5,16 +5,26 @@
 // has its own page; the groups have no page of their own.
 import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
+import Img from '../../components/Img.astro';
+import page from '../../data/blog_page.json';
 import CtaBand from '../../components/CtaBand.astro';
 import cats from '../../data/blog_categories.json';
 import { blog, seo } from '../../lib/content';
 const s = seo['/en/blog'];
 const pad = (n: number) => String(n).padStart(2, '0');
 ---
-<Base title={s.title} description={s.description}>
-  <section class="page-intro page-intro--close">
+<Base title={s.title} description={s.description} image={page.hero}>
+  <section class="blog-hero">
+    <Img name={page.hero} alt={page.hero_alt} sizes="100vw" priority style="object-position:50% 40%" />
+    <div class="blog-hero__text">
+      <div class="container">
+        <p class="kicker">{page.kicker}</p>
+        <h1 class="h1">{page.h1}</h1>
+      </div>
+    </div>
+  </section>
+  <section class="page-intro blog-intro">
     <div class="container container--narrow">
-      <h1 class="h1">Wedding Blog</h1>
       <p class="lead">Advice, Greek traditions and ideas for your wedding in Greece.</p>
       <nav class="blog-jump" aria-label="Article groups">
         {cats.map((c) => <a href={`#${c.id}`}>{c.name} <span>({pad(blog.filter((b) => b.category === c.id).length)})</span></a>)}
@@ -36,6 +46,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
               {posts.map((a, i) => (
                 <li>
                   <a class="blog-card" href={`/en/blog/${a.slug}`}>
+                    <span class="blog-card__media"><Img name={a.card_image} alt="" sizes="(max-width: 640px) 80vw, (max-width: 1024px) 46vw, 380px" /></span>
                     <span class="blog-card__num" aria-hidden="true">{pad(i + 1)}</span>
                     <span class="blog-card__cat">/ {c.name}</span>
                     <span class="blog-card__title">{a.h1}</span>
