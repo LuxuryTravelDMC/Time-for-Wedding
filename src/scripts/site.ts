@@ -582,15 +582,41 @@ if (new URLSearchParams(location.search).has('edit') && document.querySelector('
   show();
 }
 
-// ---------- Blog rows: previous / next arrows under each row ----------
+// ---------- Blog rows: an endless (360°) carousel ----------
+// The row turns like a ring: "next" moves every card one place to the left and the first
+// card joins the end; "previous" the other way. No card is ever highlighted or jumps back.
 document.querySelectorAll<HTMLElement>('[data-row]').forEach((row) => {
   const track = row.querySelector<HTMLElement>('[data-row-track]')!;
   const prev = row.querySelector<HTMLButtonElement>('[data-row-prev]')!;
   const next = row.querySelector<HTMLButtonElement>('[data-row-next]')!;
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ms = still ? 0 : 450;
+  let busy = false;
   const step = () => (track.firstElementChild as HTMLElement).offsetWidth + parseFloat(getComputedStyle(track).columnGap || '0');
-  // in a loop (owner): "next" at the last article goes back to the first, "previous" at the first goes to the last
-  const atStart = () => track.scrollLeft <= 2;
-  const atEnd = () => track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
-  prev.addEventListener('click', () => (atStart() ? track.scrollTo({ left: track.scrollWidth }) : track.scrollBy({ left: -step() })));
-  next.addEventListener('click', () => (atEnd() ? track.scrollTo({ left: 0 }) : track.scrollBy({ left: step() })));
+  const slide = (from: number, to: number, done: () => void) => {
+    track.style.transition = 'none';
+    track.style.transform = `translateX(${from}px)`;
+    void track.offsetWidth;
+    track.style.transition = ms ? `transform ${ms}ms cubic-bezier(0.22, 0.61, 0.36, 1)` : 'none';
+    track.style.transform = `translateX(${to}px)`;
+    window.setTimeout(() => { done(); track.style.transition = 'none'; track.style.transform = ''; busy = false; }, ms + 20);
+  };
+  next.addEventListener('click', () => {
+    if (busy) return; busy = true;
+    slide(0, -step(), () => track.appendChild(track.firstElementChild!));
+  });
+  prev.addEventListener('click', () => {
+    if (busy) return; busy = true;
+    const d = step();
+    track.insertBefore(track.lastElementChild!, track.firstElementChild);
+    slide(-d, 0, () => {});
+  });
+  // swipe on touch screens
+  let x0: number | null = null;
+  track.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse') x0 = e.clientX; });
+  track.addEventListener('pointerup', (e) => {
+    if (x0 === null) return;
+    const dx = e.clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) (dx < 0 ? next : prev).click();
+  });
 });
