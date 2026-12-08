@@ -620,3 +620,23 @@ document.querySelectorAll<HTMLElement>('[data-row]').forEach((row) => {
     if (Math.abs(dx) > 40) (dx < 0 ? next : prev).click();
   });
 });
+
+// ---------- Service pages: destination names, a photo follows the mouse ----------
+document.querySelectorAll<HTMLElement>('[data-dest-poster]').forEach((root) => {
+  if (!window.matchMedia('(hover: hover)').matches) return;
+  const box = root.querySelector<HTMLElement>('.dest-poster__float')!;
+  const imgs = [...box.querySelectorAll<HTMLElement>('[data-photo]')];
+  root.querySelectorAll<HTMLElement>('a[data-photo]').forEach((a) => {
+    a.addEventListener('mouseenter', () => {
+      const img = imgs.find((i) => i.dataset.photo === a.dataset.photo);
+      if (!img) return;
+      imgs.forEach((i) => i.classList.toggle('is-on', i === img));
+      box.classList.add('is-on');
+    });
+    a.addEventListener('mouseleave', () => box.classList.remove('is-on'));
+  });
+  root.addEventListener('mousemove', (e) => {
+    const r = root.getBoundingClientRect();
+    box.style.transform = `translate(${e.clientX - r.left + 18}px, ${e.clientY - r.top + 18}px)`;
+  });
+});

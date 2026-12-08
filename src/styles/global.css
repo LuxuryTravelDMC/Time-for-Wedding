@@ -1367,3 +1367,17 @@ main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp
 .center-head > .h2 { text-align: center; }
 
 .steps-list { list-style: none; margin: 0; padding: 0; }
+
+/* Service pages: destinations like a poster; a photo follows the mouse (owner, 2β) */
+.dest-poster { position: relative; max-width: 980px; margin: 0 auto; }
+.dest-poster__names { margin: 0; text-align: center; font-family: var(--font-display); font-style: italic; font-size: clamp(1.7rem, 3.4vw, 2.8rem); line-height: 1.6; }
+.dest-poster__names a, .dest-poster__item > span:not(.dest-poster__sep) { color: var(--brown); text-decoration: none; white-space: nowrap; background: linear-gradient(currentColor, currentColor) 0 92% / 0 1px no-repeat; transition: background-size 0.35s var(--ease); }
+.dest-poster__names a:hover, .dest-poster__names a:focus-visible { background-size: 100% 1px; }
+.dest-poster__item { white-space: nowrap; } /* the ◆ stays with its name, never starts a line */
+.dest-poster__sep { margin: 0 0.3em 0 0.5em; font-size: 0.35em; vertical-align: middle; color: var(--gold); font-style: normal; }
+.dest-poster__float { position: absolute; left: 0; top: 0; width: 220px; aspect-ratio: 4 / 3; border-radius: 10px; overflow: hidden; pointer-events: none; opacity: 0; transform: translate(-9999px, 0); transition: opacity 0.25s var(--ease); box-shadow: 0 14px 40px rgba(76, 57, 43, 0.25); z-index: 2; }
+.dest-poster__float.is-on { opacity: 1; }
+.dest-poster__float > span { position: absolute; inset: 0; opacity: 0; }
+.dest-poster__float > span.is-on { opacity: 1; }
+.dest-poster__float img { width: 100%; height: 100%; object-fit: cover; }
+@media (hover: none) { .dest-poster__float { display: none; } .dest-poster__names a { background-size: 100% 1px; } }
