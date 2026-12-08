@@ -25,11 +25,12 @@ const shapeShift: Record<string, number> = { civil: -3.3, symbolic: 0.1, church:
 // The proposal used to link to the request form; it has its own page.
 const shapeHref = (sh: { shape: string; href: string }) => (sh.shape === 'proposal' ? '/en/wedding/ceremonytype/proposal' : sh.href);
 const list = destinations.filter((d) => d.short);
-const tips = [
-  { n: '01', title: 'Start with what you love', text: 'Is it the caldera, the whitewashed villages or the beaches? Knowing what drew you to a place shows which destinations can give you the same feeling.' },
-  { n: '02', title: 'Think about your guests', text: 'Some islands need an extra flight or a ferry, the mainland is easier to reach. The right balance between atmosphere and access is often the first decision.' },
-  { n: '03', title: 'Destination and venue together', text: 'A beautiful place is not enough on its own: the venue decides the atmosphere, the ceremony type that is possible and the guest experience.' },
-  { n: '04', title: 'Season matters', text: 'Peak season brings long sunny days but higher demand. In some regions September already marks the end of the tourist season.' },
+// How we work, in 4 steps (owner). Every step comes from the FAQ answers 3, 4, 5, 6 and 9.
+const steps = [
+  { n: '01', title: 'Tell us your plans', text: 'Share your preferred destination, wedding type and date through our request form or by email. Ideally around a year ahead, or at least four to six months before.' },
+  { n: '02', title: 'Receive your proposal', text: 'We send you a wedding package as a starting point, then tailor it to your wishes, style and budget.' },
+  { n: '03', title: 'We organize every detail', text: 'Your dedicated coordinator takes care of documents, venues, celebrant, photography and the rest, and stays in close contact with you throughout.' },
+  { n: '04', title: 'Enjoy your day', text: 'On the day, your coordinator oversees the arrangements and coordinates the ceremony, so you can simply enjoy it.' },
 ];
 ---
 <Base title={s.title} description={s.description} image="wedding/wedding-in-greece">
@@ -104,21 +105,21 @@ const tips = [
     </div>
   </section>
 
-  <!-- New: practical advice, linking to the full article on the blog -->
+  <!-- How we work (owner): replaces "Before You Choose", which repeated the guide on the Destinations page -->
   <section class="section section--rose">
     <div class="container">
-      <SectionHead title="Before You Choose" subtitle="Four things that shape the right wedding destination" />
-      <div class="cards">
-        {tips.map((t) => (
-          <div class="info-card" data-reveal>
+      <SectionHead title="How We Plan Your Wedding" subtitle="Four simple steps from the first message to your wedding day" />
+      <ol class="cards steps-list">
+        {steps.map((t) => (
+          <li class="info-card" data-reveal>
             <p class="info-card__num">{t.n}</p>
             <h3>{t.title}</h3>
             <p>{t.text}</p>
-          </div>
+          </li>
         ))}
-      </div>
+      </ol>
       <p class="center" style="margin-top:40px">
-        <a class="btn btn--outline" href="/en/wedding/destinations#how-to-choose">Read the full guide <Icon name="arrow" class="arrow" /></a>
+        <a class="btn btn--outline" href="/en/contact#request">Start with the request form <Icon name="arrow" class="arrow" /></a>
       </p>
     </div>
   </section>

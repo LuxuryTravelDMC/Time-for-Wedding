@@ -1365,3 +1365,5 @@ main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp
 .about-stats__list span { display: block; margin-top: 8px; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text); }
 @media (max-width: 760px) { .about-stats__list { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 24px; } .about-stats__list li:nth-child(odd) { border-left: 0; } }
 .center-head > .h2 { text-align: center; }
+
+.steps-list { list-style: none; margin: 0; padding: 0; }
