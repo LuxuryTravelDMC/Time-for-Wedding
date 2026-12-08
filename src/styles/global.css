@@ -1442,3 +1442,24 @@ main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp
   .site-footer__brand img { width: 220px; margin: -38px 0 -26px -22px; }
   .site-footer__brand p { margin-top: 34px; font-size: 1.35rem; }
 }
+/* Blog bands fit one screen (owner): flatter photo, smaller number and paddings */
+.blog-band { padding: clamp(32px, 3.6vw, 52px) 0; }
+.blog-band__head { margin-bottom: clamp(16px, 2vw, 24px); }
+.blog-band__title { font-size: clamp(2rem, 3.6vw, 3rem); }
+.blog-card { padding: clamp(18px, 2vw, 24px); }
+.blog-card__media { margin: calc(-1 * clamp(18px, 2vw, 24px)) calc(-1 * clamp(18px, 2vw, 24px)) 14px; aspect-ratio: 16 / 9; }
+.blog-card__num { font-size: clamp(1.8rem, 2.6vw, 2.3rem); }
+.blog-card__cat { margin-top: 8px; }
+.blog-card__title { font-size: clamp(1.2rem, 1.4vw, 1.4rem); }
+.blog-card__text { margin: 8px 0 14px; }
+.blog-row__nav { margin-top: 16px; }
+/* Footer: the logo centred above the slogan (owner) */
+@media (min-width: 861px) {
+  .site-footer__brand { display: inline-flex; flex-direction: column; align-items: center; }
+  .site-footer__brand img { margin: -38px 0 -26px 0; }
+}
+@media (max-height: 820px) and (min-width: 641px) {
+  .blog-band { padding: 28px 0; }
+  .blog-card__media { aspect-ratio: 21 / 9; }
+  .blog-card__num { font-size: 1.6rem; }
+}
