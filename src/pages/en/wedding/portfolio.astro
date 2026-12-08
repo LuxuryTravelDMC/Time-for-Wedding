@@ -18,17 +18,10 @@ const dests = DESTINATIONS.filter((d) => couples.some((x) => x.destSlug === d));
 const PAGE = 12;
 ---
 <Base title={s.title} description={s.description} image={page.hero}>
-  <section class="portfolio-hero">
-    <div class="portfolio-hero__stage">
-      <h1 class="portfolio-hero__title">Portfolio</h1>
-      <div class="portfolio-hero__media"><Img name={page.hero} alt="Bride and groom walking up stone steps at a wedding in Santorini" sizes="(max-width: 768px) 160vh, 86vw" priority /></div>
-      <div class="portfolio-hero__band"><p class="portfolio-hero__intro">{page.intro}</p></div>
-    </div>
-  </section>
-
-  <section class="section" data-portfolio data-page={PAGE}>
+  {/* no hero (owner): the page starts with the title and the filters */}
+  <section class="section portfolio-top" data-portfolio data-page={PAGE}>
     <div class="container">
-      <SectionHead title="Our Portfolio" subtitle="Love stories, beautifully brought to life by our team" />
+      <SectionHead level="h1" title="Our Portfolio" subtitle="Love stories, beautifully brought to life by our team" />
       <form class="filters" onsubmit="return false" aria-label="Filter weddings">
         <label class="select"><span class="sr-only">Wedding type</span>
           <select name="type" data-filter="ceremony">

@@ -588,13 +588,9 @@ document.querySelectorAll<HTMLElement>('[data-row]').forEach((row) => {
   const prev = row.querySelector<HTMLButtonElement>('[data-row-prev]')!;
   const next = row.querySelector<HTMLButtonElement>('[data-row-next]')!;
   const step = () => (track.firstElementChild as HTMLElement).offsetWidth + parseFloat(getComputedStyle(track).columnGap || '0');
-  const update = () => {
-    prev.disabled = track.scrollLeft <= 2;
-    next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
-  };
-  prev.addEventListener('click', () => track.scrollBy({ left: -step() }));
-  next.addEventListener('click', () => track.scrollBy({ left: step() }));
-  track.addEventListener('scroll', update, { passive: true });
-  window.addEventListener('resize', update);
-  update();
+  // in a loop (owner): "next" at the last article goes back to the first, "previous" at the first goes to the last
+  const atStart = () => track.scrollLeft <= 2;
+  const atEnd = () => track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+  prev.addEventListener('click', () => (atStart() ? track.scrollTo({ left: track.scrollWidth }) : track.scrollBy({ left: -step() })));
+  next.addEventListener('click', () => (atEnd() ? track.scrollTo({ left: 0 }) : track.scrollBy({ left: step() })));
 });
