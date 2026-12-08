@@ -1437,3 +1437,8 @@ main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp
 @media (max-width: 860px) { .site-footer__brand img { margin: 0 auto; width: 130px; } }
 /* the logo file has empty space around the drawing: pull it up and left so the drawing lines up with the address and the text below */
 @media (min-width: 861px) { .site-footer__brand img { margin: -26px 0 -18px -15px; } }
+/* bigger logo, the slogan lower (owner) */
+@media (min-width: 861px) {
+  .site-footer__brand img { width: 220px; margin: -38px 0 -26px -22px; }
+  .site-footer__brand p { margin-top: 34px; font-size: 1.35rem; }
+}
