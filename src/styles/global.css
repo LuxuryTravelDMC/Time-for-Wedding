@@ -1381,3 +1381,27 @@ main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp
 .dest-poster__float > span.is-on { opacity: 1; }
 .dest-poster__float img { width: 100%; height: 100%; object-fit: cover; }
 @media (hover: none) { .dest-poster__float { display: none; } .dest-poster__names a { background-size: 100% 1px; } }
+
+/* Service pages: two halves; the one under the mouse (or focused) opens and shows its text (owner, 3α) */
+.opt-split-wrap .h2 { margin-bottom: clamp(24px, 3vw, 40px); }
+.opt-split { display: flex; gap: 8px; height: clamp(380px, 38vw, 520px); }
+.opt-half { position: relative; flex: 1; min-width: 0; border-radius: var(--radius-card); overflow: hidden; isolation: isolate; color: var(--white); cursor: pointer; transition: flex 0.6s var(--ease); outline-offset: 3px; }
+.opt-half > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.opt-half::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(76, 57, 43, 0.72) 0%, rgba(76, 57, 43, 0.2) 50%, rgba(76, 57, 43, 0.05) 100%); }
+.opt-half__body { position: absolute; left: 0; right: 0; bottom: 0; padding: clamp(20px, 2.6vw, 36px); }
+.opt-half__title { margin: 0; font-family: var(--font-display); font-style: italic; font-size: clamp(1.6rem, 2.4vw, 2.2rem); color: var(--white); }
+.opt-half__text { margin: 0; max-width: 34em; font-size: 1rem; line-height: 1.6; color: rgba(255, 255, 255, 0.94); opacity: 0; max-height: 0; overflow: hidden; transition: opacity 0.4s var(--ease) 0.15s, max-height 0.5s var(--ease), margin 0.5s var(--ease); }
+@media (hover: hover) and (min-width: 769px) {
+  .opt-split:hover .opt-half, .opt-split:focus-within .opt-half { flex: 1; }
+  .opt-split .opt-half:hover, .opt-split .opt-half:focus-visible { flex: 2.4; }
+  .opt-half:hover .opt-half__text, .opt-half:focus-visible .opt-half__text { opacity: 1; max-height: 12em; margin-top: 10px; }
+}
+/* phones and tablets: one under the other, text always visible on a solid band */
+@media (max-width: 768px), (hover: none) {
+  .opt-split { flex-direction: column; height: auto; }
+  .opt-half { flex: none; background: var(--brown); }
+  .opt-half > img { position: static; height: 220px; display: block; }
+  .opt-half::after { display: none; }
+  .opt-half__body { position: static; }
+  .opt-half__text { opacity: 1; max-height: none; margin-top: 8px; }
+}
