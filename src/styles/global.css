@@ -1354,3 +1354,11 @@ main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp
 .svc-card__more .arrow { width: 16px; height: 16px; }
 .svc-grid-wrap { padding-top: 0; }
 @media (max-width: 560px) { .svc-card__body { padding: 12px 12px 14px; } .svc-card__title { font-size: 1.05rem; } .svc-card__text { font-size: 0.875rem; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; } }
+
+/* About: key numbers band (owner) */
+.about-stats { background: var(--brown); color: var(--white); padding: clamp(36px, 4.5vw, 60px) 0; }
+.about-stats__list { list-style: none; margin: 0 auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; text-align: center; }
+.about-stats__list strong { display: block; font-family: var(--font-display); font-style: italic; font-weight: 700; font-size: clamp(2.4rem, 4.4vw, 3.6rem); line-height: 1; color: var(--white); }
+.about-stats__list span { display: block; margin-top: 10px; font-size: 0.9rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--rose); }
+@media (max-width: 760px) { .about-stats__list { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 32px; } }
+.center-head > .h2 { text-align: center; }
