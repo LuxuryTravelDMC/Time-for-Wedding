@@ -1,13 +1,12 @@
 ---
 // One couple's gallery.
-// Changes from the review: the top shows three photos one at a time in a looping
-// slider (landscape photos first, so heads are not cut off); the gallery keeps every photo whole (no
+// Dec 2026 (owner): no photo slider on top any more; the page opens with the name and
+// details and the gallery starts in the first screen. The gallery keeps every photo whole (no
 // cropping) and opens large in a viewer. Small light photos load first, so the
 // page no longer gets stuck.
 import Base from '../../../../layouts/Base.astro';
 import Img from '../../../../components/Img.astro';
 import Icon from '../../../../components/Icon.astro';
-import HeroSlider from '../../../../components/HeroSlider.astro';
 import WeddingCard from '../../../../components/WeddingCard.astro';
 import SectionHead from '../../../../components/SectionHead.astro';
 import Lightbox from '../../../../components/Lightbox.astro';
@@ -20,24 +19,20 @@ export function getStaticPaths() {
 }
 const { c } = Astro.props;
 const big = (n: string) => { const w = (images as any)[n].widths; return `/img/${n}-${w[w.length - 1]}.webp`; };
-// the top slider is full width, so landscape photos come first: they fill it without cutting heads
-const meta = images as Record<string, { w: number; h: number }>;
-const wide = c.photos.filter((p) => meta[p].w > meta[p].h);
-const top = [...wide, ...c.photos.filter((p) => !wide.includes(p))].slice(0, 3);
 const dest = DEST_NAMES[c.destSlug] ?? c.destination;
 const related = couples.filter((x) => x.slug !== c.slug && (x.destSlug === c.destSlug || x.ceremony === c.ceremony)).slice(0, 3);
 const cta = `/en/contact?ceremony=${c.ceremony}&destination=${c.destSlug}#request`;
 ---
 <Base title={c.title || `${c.name} | Wedding by Luxury Travel`} description={c.description || c.story} image={c.photos[0]}>
-  <HeroSlider photos={top} alt={c.name} />
+  {/* no photo slider on top (owner): name, details and the gallery right away, so it is clear there is more to scroll */}
   <section class="title-band">
     <h1 class="h1">{c.name}</h1>
-    <p class="couple-meta"><span>{CEREMONY_NAMES[c.ceremony]}</span><span>{dest}</span>{c.when && <span>{c.when}</span>}</p>
+    <p class="couple-meta"><span>{CEREMONY_NAMES[c.ceremony]}</span><span>{dest}</span>{c.when && <span>{c.when}</span>}<span>{c.photos.length} photos</span></p>
     {c.story && <><hr class="thin-rule" /><p class="lead">{c.story}</p></>}
     <p style="margin-top:20px"><a class="btn" href={cta}>Plan a Similar Wedding</a></p>
   </section>
 
-  <section class="section section--tight">
+  <section class="section section--tight couple-gallery">
     <div class="container">
       <SectionHead title="Gallery" subtitle={c.subtitle ? c.subtitle.charAt(0).toUpperCase() + c.subtitle.slice(1) : undefined} />
       <div class="masonry" data-gallery data-gallery-title={c.name} data-gallery-meta={`${CEREMONY_NAMES[c.ceremony]} · ${dest}`}>
