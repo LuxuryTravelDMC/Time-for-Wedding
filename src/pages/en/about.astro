@@ -19,20 +19,18 @@ const path = [
 ];
 ---
 <Base title={s.title} description={s.description} image="about/about-hero">
-  <!-- Hero, option 5 (comparison, Dec 2026): the title split around the photo, "Beyond" on
-       the left and "Wedding Planning" on the right; the cut-out of the bride sits in front
-       of the letters, so the veil passes over "Wedding Planning", like a magazine cover. -->
-  <section class="about-hero-wrap about-hero-wrap--split">
-    <div class="container about-hero">
-      <p class="kicker">About Us</p>
-      <div class="about-hero__media">
-        <div class="about-hero__frame"><Img name="about/about-hero" alt="Bride in a lace wedding dress on a rocky Greek shoreline, her veil caught in the wind." sizes="(max-width: 860px) 125vw, 1040px" priority /></div>
-        <h1 class="about-split-title"><span class="about-split-title__a">Beyond</span> <span class="about-split-title__b">Wedding <br />Planning</span></h1>
-        <Img name="about/about-hero-front" alt="" class="about-hero__front" sizes="(max-width: 860px) 125vw, 1040px" priority />
+  <!-- Hero (owner chose option 3, Dec 2026): the photo starts as a Cycladic arch and
+       opens to the full width as you scroll; the title fades out. -->
+  <section class="arch-hero" data-arch-hero>
+    <div class="arch-hero__sticky">
+      <div class="arch-hero__text">
+        <p class="kicker">About Us</p>
+        <h1 class="h1">Beyond Wedding Planning</h1>
       </div>
-      <p class="about-hero__intro" data-reveal>A team rooted in Greek hospitality, planning weddings across Greece with care, local knowledge and a network of trusted partners.</p>
+      <div class="arch-hero__photo"><Img name="about/about-hero" alt="Bride in a lace wedding dress on a rocky Greek shoreline, her veil caught in the wind." sizes="100vw" priority /></div>
     </div>
   </section>
+  <p class="container about-hero__intro" style="text-align:center;margin-bottom:clamp(40px,5vw,72px)">A team rooted in Greek hospitality, planning weddings across Greece with care, local knowledge and a network of trusted partners.</p>
 
   <!-- Two-tone band from the Figma design: the darker shape waves around the photos
        (out to the right around the first and last, out to the left around the middle) -->

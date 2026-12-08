@@ -1406,19 +1406,6 @@ main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp
   .opt-half__text { opacity: 1; max-height: none; margin-top: 8px; }
 }
 
-/* About hero, option 5: the title split around the photo, the veil in front of the letters */
-.about-hero-wrap--split .about-hero__media { margin-top: 8px; }
-.about-split-title { position: absolute; inset: 0; z-index: 1; margin: 0; pointer-events: none; font-family: var(--font-display); font-style: italic; font-weight: 700; color: var(--brown); line-height: 0.98; }
-.about-split-title span { position: absolute; white-space: nowrap; font-size: clamp(2.6rem, 5.2vw, 5rem); }
-.about-split-title__a { right: calc(100% - 0.7em); top: 12%; }
-.about-split-title__b { left: calc(100% - 0.5em); top: 40%; text-align: left; }
-.about-hero-wrap--split img.about-hero__front { z-index: 2; }
-@media (max-width: 860px) {
-  .about-hero-wrap--split .about-hero__media { margin-top: clamp(96px, 26vw, 120px); }
-  .about-split-title { inset: auto 0 100% 0; padding-bottom: 12px; text-align: center; }
-  .about-split-title span { position: static; display: inline; font-size: clamp(2rem, 9vw, 2.8rem); }
-  .about-split-title br { display: none; }
-}
 /* About hero, option 3: an arch that opens to full width while scrolling */
 .arch-hero { position: relative; height: 190vh; }
 .arch-hero__sticky { position: sticky; top: var(--header-h); height: calc(100vh - var(--header-h)); overflow: hidden; display: flex; flex-direction: column; align-items: center; }
