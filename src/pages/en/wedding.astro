@@ -47,28 +47,28 @@ const steps = [
 
   <!-- Ceremony types: the names are the only switch (no arrows). All texts share one
        fixed-height area (as tall as the longest text), so the button never moves. -->
-  <section class="section section--paper shapes" data-slider data-interval="6000" aria-label="Wedding ceremonies">
-    <div class="shapes__film" data-slide-linked aria-hidden="true">
-      {shapes.map((sh, i) => <img class:list={[{ 'is-active': i === 0 }]} data-index={i} src={`/img/${shapeImg[sh.shape]}`} style={`--shift:${shapeShift[sh.shape] ?? 0}%`} alt="" width="3264" height="556" loading="lazy" />)}
-    </div>
+  <!-- Ceremony types (owner, Dec 2026): the structure of the homepage section, the types
+       in a column on the left, on the right the line drawing with the full text -->
+  <section class="section" aria-label="Wedding ceremonies">
     <div class="container">
-      <div class="pills" role="tablist" aria-label="Ceremony type" data-slide-linked>
-        {shapes.map((sh, i) => (
-          <button class="pill" type="button" role="tab" data-goto={i} data-index={i} aria-selected={String(i === 0)}>{sh.title.replace(' in Greece', '').replace('Wedding Proposal', 'Proposal').replace(' Wedding', '')}</button>
-        ))}
-      </div>
-      <div class="shapes__stack" data-slide-linked>
-        {shapes.map((sh, i) => (
-          <div class:list={['shapes__item', { 'is-active': i === 0 }]} data-index={i}>
-            <h2 class="h2">{sh.title}</h2>
-            <p>{sh.text}</p>
-          </div>
-        ))}
-      </div>
-      <div class="shapes__cta">
-        {shapes.map((sh, i) => (
-          <a class:list={['btn', { 'is-active': i === 0 }]} data-slide href={shapeHref(sh)}>Explore {sh.title.replace(' in Greece', '')} <Icon name="arrow" class="arrow" /></a>
-        ))}
+      <div class="types ctypes" data-tabs data-active-class="is-active">
+        <div class="types__nav" role="tablist" aria-label="Wedding ceremony types">
+          {shapes.map((sh, i) => (
+            <button class="types__tab" type="button" role="tab" data-tab={sh.shape} aria-selected={String(i === 0)} tabindex={i === 0 ? 0 : -1}>
+              {sh.title.replace(' in Greece', '')}<Icon name="arrow" />
+            </button>
+          ))}
+        </div>
+        <div class="ctypes__stage">
+          {shapes.map((sh, i) => (
+            <article class:list={['ctypes__panel', { 'is-active': i === 0 }]} data-tab-panel={sh.shape} role="tabpanel">
+              <div class="ctypes__art"><img src={`/img/${shapeImg[sh.shape]}`} style={`--shift:${shapeShift[sh.shape] ?? 0}%`} alt="" width="3264" height="556" loading="lazy" /></div>
+              <h2 class="h2">{sh.title}</h2>
+              <p>{sh.text}</p>
+              <a class="btn" href={shapeHref(sh)}>Explore {sh.title.replace(' in Greece', '')} <Icon name="arrow" class="arrow" /></a>
+            </article>
+          ))}
+        </div>
       </div>
     </div>
   </section>

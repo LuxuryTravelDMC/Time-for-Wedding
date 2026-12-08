@@ -1454,3 +1454,16 @@ main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp
   .blog-card__media { aspect-ratio: 21 / 9; }
   .blog-card__num { font-size: 1.6rem; }
 }
+
+/* Wedding in Greece: ceremony types like the homepage section, line drawing + full text on the right */
+.ctypes { background: var(--beige); }
+.ctypes__stage { display: grid; background: var(--paper); }
+.ctypes__panel { grid-area: 1 / 1; padding: clamp(24px, 3vw, 44px) clamp(24px, 3.6vw, 56px) clamp(28px, 3.4vw, 48px); opacity: 0; visibility: hidden; transition: opacity 0.45s var(--ease), visibility 0.45s; }
+.ctypes__panel.is-active { opacity: 1; visibility: visible; }
+.ctypes__art { overflow: hidden; margin: 0 calc(-1 * clamp(24px, 3.6vw, 56px)) clamp(16px, 2vw, 24px); }
+.ctypes__art img { display: block; width: 190%; max-width: none; height: auto; margin-left: -45%; transform: translateX(var(--shift, 0%)); }
+.ctypes__panel .h2 { margin-bottom: 0.4em; }
+.ctypes__panel p { margin: 0 0 22px; }
+@media (max-width: 860px) {
+  .ctypes__art img { width: 260%; margin-left: -80%; }
+}
