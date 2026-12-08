@@ -22,18 +22,6 @@ const by = Object.fromEntries(services.map((sv) => [sv.slug, sv]));
        visible (owner, Dec 2026: proposal 1) -->
   <section class="svc-head">
     <h1 class="h1">Tailored Wedding Services in Greece</h1>
-    <details class="svc-more">
-      <summary class="svc-note">
-        <img src="/img/logos/wlogo.svg" alt="" width="30" height="20" />
-        <span class="svc-note__title">{page.aside_title}</span>
-        <img src="/img/logos/wlogo.svg" alt="" width="30" height="20" />
-      </summary>
-      <div class="svc-more__text prose">
-        <p class="slogan">{page.lead}</p>
-        <Fragment set:html={page.body} />
-        <a class="btn" href="/en/contact#request">Share your wishes</a>
-      </div>
-    </details>
   </section>
   <section class="section svc-grid-wrap" aria-label="Our services">
     <div class="container">
@@ -54,6 +42,16 @@ const by = Object.fromEntries(services.map((sv) => [sv.slug, sv]));
           );
         })}
       </ul>
+      {/* under the services (owner): a plain button that opens the text */}
+    <details class="svc-more svc-more--below">
+      <summary class="btn">Additional touches <Icon name="arrow" class="arrow" /></summary>
+      <div class="svc-more__text prose">
+        <h2 class="h2">{page.aside_title}</h2>
+        <p class="slogan">{page.lead}</p>
+        <Fragment set:html={page.body} />
+        <a class="btn" href="/en/contact#request">Share your wishes</a>
+      </div>
+    </details>
     </div>
   </section>
   <section class="section"><div class="container"><CtaBand /></div></section>
