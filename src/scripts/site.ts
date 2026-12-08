@@ -448,7 +448,7 @@ document.querySelectorAll<HTMLElement>('[data-book]').forEach((book) => {
   panels.forEach((p) => {
     p.addEventListener('click', (e) => { if (!(e.target as HTMLElement).closest('a')) open(p); });
     p.addEventListener('keydown', (e) => { if ((e.key === 'Enter' || e.key === ' ') && e.target === p) { e.preventDefault(); open(p); } });
-    if (window.matchMedia('(hover: hover)').matches) p.addEventListener('mouseenter', () => open(p));
+    // opens on click only (owner), not on hover; same opening animation
   });
 });
 
