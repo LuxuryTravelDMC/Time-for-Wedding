@@ -22,7 +22,7 @@ const groups = DESTINATIONS.filter((d) => !only || d === only)
 const first = (groups.find((g) => g.venues.length > 0) ?? groups[0])?.slug;
 ---
 {groups.length > 0 && (
-  <div data-tabs data-tabs-anim data-tabs-equal>
+  <div data-tabs data-tabs-anim>
     {groups.length > 1 && (
       <div class="pills" role="tablist" aria-label="Destination">
         {groups.map((g) => (

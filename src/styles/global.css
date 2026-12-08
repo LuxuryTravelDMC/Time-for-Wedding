@@ -693,7 +693,7 @@ img.request-cta__front { z-index: 2; pointer-events: none; }
 .svc--deluxe { grid-column: 2; grid-row: 1; min-height: var(--tall); }
 .svc--transport { grid-column: 1; grid-row: 1; min-height: var(--tall); }
 /* Title and the "Additional touches" button above the cards, centred on the background */
-.svc-head { display: flex; flex-direction: column; align-items: center; text-align: center; padding: clamp(110px, 10vw, 140px) var(--gutter) clamp(32px, 4vw, 56px); }
+.svc-head { display: flex; flex-direction: column; align-items: center; text-align: center; padding: clamp(32px, 4vw, 56px) var(--gutter) clamp(32px, 4vw, 56px); } /* same distance from the menu as Destinations */
 .svc-head .h1 { margin: 0 0 clamp(20px, 2.5vw, 32px); }
 .svc-more { width: 100%; max-width: 760px; }
 .svc-more > summary { list-style: none; cursor: pointer; transition: background 0.2s var(--ease); }
@@ -1141,7 +1141,7 @@ html:has(.lightbox.is-open) { background: var(--cream); } /* the reserved scroll
    the original's big arc sits behind, in the cream of the cards. */
 .about-hero-wrap { position: relative; overflow: hidden; isolation: isolate; }
 .about-hero__arc { position: absolute; z-index: -1; left: 50%; bottom: -124vw; width: 150vw; height: 150vw; border-radius: 50%; background: var(--paper); transform: translateX(-50%); pointer-events: none; }
-.about-hero { display: flex; flex-direction: column; align-items: center; text-align: center; padding: clamp(40px, 5vw, 72px) var(--gutter) clamp(48px, 6vw, 88px); }
+.about-hero { display: flex; flex-direction: column; align-items: center; text-align: center; padding: clamp(32px, 4vw, 56px) var(--gutter) clamp(48px, 6vw, 88px); }
 .about-hero .kicker { margin-bottom: 10px; }
 .about-hero__title { position: relative; z-index: 3; margin: 0 0 -0.3em; }
 .about-hero__media { position: relative; width: min(520px, 62vw); aspect-ratio: 3 / 4; }
@@ -1285,3 +1285,6 @@ img.about-hero__front { z-index: 1; pointer-events: none; }
 section:has(> .container > .irina-card) { padding-bottom: 0; overflow: visible; }
 main .irina-card { position: relative; z-index: 2; margin-bottom: calc(-1 * var(--card-ovl)); }
 main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp(32px, 4vw, 56px)); }
+
+/* Destinations: less space between the venues and "How to Choose…" (owner) */
+#venues { padding-bottom: calc(var(--section-space) * 0.4); }
