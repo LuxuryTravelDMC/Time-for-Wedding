@@ -1554,3 +1554,104 @@ body { font-size: 1rem; line-height: 1.5; }
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 body { font-synthesis: none; }
+
+/* ==========================================================================
+   Design system, whole site (owner's guide «Wedding by Luxury Travel»).
+   One place for the colours and type of every page. Values: see the guide.
+   ========================================================================== */
+:root {
+  --peach: #ecc4a7;        /* soft accent: active tab, thin lines, line art, hover */
+  --sand: #f5e5d9;         /* alternate sections, inactive tabs (= --beige) */
+  --espresso: #4c392b;     /* the dark warm brown, only as a ground */
+  --terracotta: #b05d41;   /* = --brown */
+  --ink: #1a1a1a;          /* every text: titles, body, meta */
+  --text: #1a1a1a;
+  /* retired colours now point to the guide's ones */
+  --rose: var(--peach);
+  --gold: var(--peach);
+  --brown-dark: var(--espresso);
+  --shadow-soft: none;     /* the guide has no shadows */
+}
+/* grounds that used the retired rose: sand (the guide's alternate section colour) */
+.section--rose, .intro-frame, .intro-frame__card, .svc-note { background: var(--sand); }
+a.svc-note:hover { background: var(--peach); }
+.hero-slider { background: var(--espresso); }
+
+/* ---- Big Title: STIX Two Text Regular 64 (40 on a phone), the hero title ---- */
+.display, .hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.5rem, 4.45vw, 4rem); line-height: 1.1; }
+
+/* ---- H1: STIX Two Text Medium 48 (32 on a phone): page titles and section titles ---- */
+.h1, .h2, .request-cta__title, .blog-band__title, .place-hero__title {
+  font-family: var(--font-display); font-weight: 500; font-size: clamp(2rem, 3.35vw, 3rem); line-height: 1.15;
+}
+
+/* ---- H3 card: STIX Two Text Medium 32 (26 on a phone): titles of big cards ---- */
+.irina-card__title, .blog-feature__title, .post-story__title, .designer__name, .path__row h2,
+.types__overlay h3, .opt-half__title {
+  font-family: var(--font-display); font-weight: 500; font-size: clamp(1.6rem, 2.25vw, 2rem); line-height: 1.2;
+}
+
+/* ---- H4: STIX Two Text Medium 24 (22 on a phone): titles inside sections and cards ---- */
+.h3, .prose h2, .map__card h3, .venue-card__name, .info-card h3, .dest-list__item h3, .faq summary,
+.svc-note__title, .lightbox__name, .article-card h3, .dest-map__item h3, .choose-text h3, .blog-card__title,
+.svc-card__title, .wedding-card__name, .types__tab, .mobile-menu a:not(.btn), .deco-panel h3 {
+  font-family: var(--font-display); font-weight: 500; font-size: clamp(1.375rem, 1.7vw, 1.5rem); line-height: 1.25;
+}
+
+/* every STIX title in ink (titles on photos stay white: their own rules are more specific) */
+h1, h2, h3, h4 { color: var(--ink); }
+.display, .h1, .h2, .h3, .request-cta__title, .blog-band__title, .place-hero__title,
+.irina-card__title, .blog-feature__title, .post-story__title, .designer__name, .path__row h2,
+.venue-card__name, .lightbox__name, .blog-card__title, .svc-card__title, .svc-note__title,
+.mobile-menu a:not(.btn), .deco-panel h3, .dest-title__h1, .irina-card__name, .faq summary { color: var(--ink); }
+.irina-card__name { font-weight: 500; }
+.dest-mark text { font-weight: 500; fill: var(--ink); }
+.dest-mark a:hover text, .dest-mark a:focus-visible text { fill: var(--brown); }
+.info-card__num { color: var(--brown); }   /* numbers: terracotta, allowed from 24px */
+
+/* ---- H2 subtitle: Open Sans Regular 22 (18 on a phone), in ink ---- */
+.slogan, .subheading, .hero__slogan, .place-hero__subtitle, .request-cta__lead, .designer__role,
+.about-hero__intro, .intro-frame__text, .portfolio-hero__intro, .testimonials__kicker, .site-footer__brand p {
+  font-family: var(--font-body); font-weight: 400; font-size: clamp(1.15rem, 1.55vw, 1.375rem); line-height: 1.35;
+}
+.slogan, .subheading, .place-hero__subtitle, .request-cta__lead, .designer__role,
+.about-hero__intro, .intro-frame__text, .portfolio-hero__intro { color: var(--ink); }
+
+/* ---- small: Open Sans Regular 13, ink: meta, dates, counts, captions ---- */
+.wedding-card__count, .couple-meta, .lightbox__meta, .lightbox__count, .venue-card__types, .carousel__count,
+.site-footer__bottom, .blog-card__chip, .testimonials__place {
+  font-family: var(--font-body); font-weight: 400; font-size: 0.8125rem; line-height: 1.55; letter-spacing: normal; text-transform: none;
+}
+.wedding-card__meta { font-size: 0.8125rem; }
+.couple-meta, .lightbox__meta, .lightbox__count, .carousel__count, .venue-card__types, .blog-card__chip { color: var(--ink); }
+
+/* ---- kicker: Open Sans Regular 13, uppercase, tracking 0.18em, terracotta ---- */
+.kicker, .book__kicker, .post-story__label {
+  font-family: var(--font-body); font-weight: 400; font-size: 0.8125rem; line-height: 1.55; letter-spacing: 0.18em; text-transform: uppercase;
+}
+
+/* ---- button: Open Sans Regular 16, uppercase, normal tracking; padding 8px / 20px ---- */
+.btn, .nav__cta, .footer-form .btn, .svc-more--below > summary.btn,
+.link-arrow, .svc__more, .post-story__link, .photo-card .link-arrow, .venue-card .link-arrow, .article-card .link-arrow {
+  font-family: var(--font-body); font-weight: 400; font-size: 1rem; letter-spacing: normal; text-transform: uppercase;
+}
+.btn, .footer-form .btn, .svc-more--below > summary.btn { padding: 8px 20px; line-height: 1.2; }
+.nav__cta { padding: 0 20px; }
+.pill, .lightbox__close { font-weight: 400; letter-spacing: normal; }
+
+/* ---- card title on a photo: Open Sans SemiBold 16, uppercase, white ---- */
+.photo-card__title, .svc__title, .svc-stack__title, .testimonials__name {
+  font-family: var(--font-body); font-weight: 600; font-size: 1rem; line-height: 1.35; letter-spacing: normal; text-transform: uppercase;
+}
+
+/* ---- menu: Open Sans Regular 13, uppercase, ink; map labels Regular 13 ---- */
+.nav__link { color: var(--ink); }
+.nav__link:hover { color: var(--brown-text); }
+.map__pin span { font-weight: 400; font-size: 0.8125rem; }
+
+/* ---- no shadows (the guide has none): cards sit flat on the page ---- */
+.carousel[data-center] .carousel__track > .is-center, .svc:hover, .svc:focus-visible,
+.blog-feature__card, .post-story__card, .blog-card:hover, .path__row img { box-shadow: none; }
+.testimonials__kicker { color: var(--white); } /* subtitle on the dark band: white reads, peach did not */
+.blog-band--0 { background: var(--sand); } /* blog groups alternate sand / cream / paper, as the guide says */
+.blog-jump span, .blog-band__count { color: var(--ink); font-size: 0.8125rem; } /* small: 13px, ink (no grey in the guide) */
