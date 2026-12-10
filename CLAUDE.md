@@ -43,6 +43,7 @@ The guide «Wedding by Luxury Travel» (https://claude.ai/artifact/Tj223C77abSMd
 - STIX Two Text (titles, never bold, Medium at most): Big Title Regular 64 (hero), H1 Medium 48, card title Medium 32, in-section title Medium 24. Every STIX text in terracotta #b05d41 (white on photos).
 - Open Sans: subtitle Regular 22, body Regular 16/1.5, small Regular 13, kicker Regular 13 uppercase 0.18em, button Medium 500 13 uppercase (padding 8px / 20px), arrow link Medium 500 13 uppercase (no frame), card title on a photo SemiBold 16 uppercase, menu Regular 13 uppercase in terracotta, map label Regular 13 uppercase in terracotta, also on hover.
 - No italic anywhere; normal letter spacing except the kicker.
+- Footer: lined up with the Irina card (same 840px width, side padding and columns: the logo centred under Irina's photo, the contact column where the card text starts). Slogan in body (Open Sans 16). No email field: only the Plan Your Wedding button.
 
 ## Commands
 

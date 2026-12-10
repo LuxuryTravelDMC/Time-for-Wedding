@@ -1,6 +1,6 @@
 ---
 // Dark footer so it stands apart from the page, with white text.
-// The email field now asks for an email, and the button leads to the full form.
+// Only the main button, leading to the full form (owner).
 import Icon from './Icon.astro';
 import { site, cta } from '../data/site';
 const social = Object.entries(site.social).filter(([, url]) => url);
@@ -24,13 +24,7 @@ const year = new Date().getFullYear();
             {social.map(([name, url]) => <a href={url} rel="noopener" aria-label={name}><Icon name={name} /></a>)}
           </div>
         )}
-        <form class="footer-form" action="/en/contact" method="get">
-          <label for="footer-email">Start planning: leave your email and we'll take it from there.</label>
-          <div class="footer-form__row">
-            <input id="footer-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required />
-            <button class="btn" type="submit">{cta.label}</button>
-          </div>
-        </form>
+        <a class="btn footer-cta" href={cta.href}>{cta.label}</a>
       </div>
     </div>
     <div class="site-footer__bottom">

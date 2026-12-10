@@ -1665,3 +1665,21 @@ h1, h2, h3, h4 { color: var(--brown); }
 .map__pin span, .map__pin:hover span, .map__pin:focus-visible span, .map__pin[aria-expanded="true"] span { color: var(--brown); }
 /* arrow links («Explore →», «Wedding in Greece →»): Open Sans Medium 13, like the buttons, no frame (owner) */
 .link-arrow, .svc__more, .post-story__link, .photo-card .link-arrow, .venue-card .link-arrow, .article-card .link-arrow { font-size: 0.8125rem; font-weight: 500; }
+/* Footer lined up with the Irina card (owner): same width, side padding and columns,
+   so the logo sits under Irina's photo and the contact column starts where the card text starts. */
+.irina-card { --irina-col: 264px; }
+@media (min-width: 901px) {
+  .irina-card { grid-template-columns: var(--irina-col) minmax(0, 1fr); } /* the width it already had, now fixed */
+  .site-footer__grid {
+    max-width: 840px; margin-inline: auto; padding-inline: clamp(22px, 3.4vw, 48px);
+    grid-template-columns: 264px minmax(0, 1fr); column-gap: clamp(24px, 3.4vw, 48px);
+  }
+  .site-footer__brand { display: flex; width: 100%; }
+  .site-footer__bottom { max-width: 840px; margin-inline: auto; padding-inline: clamp(22px, 3.4vw, 48px); }
+}
+/* footer slogan: body text, Open Sans Regular 16 (owner) */
+.site-footer__brand p, .home .site-footer__brand p { font-family: var(--font-body); font-weight: 400; font-size: 1rem; line-height: 1.5; text-align: center; }
+/* the footer button: white line on the terracotta, like before */
+.footer-cta { margin-top: 6px; border-color: rgba(255, 255, 255, 0.6); color: var(--white); }
+.site-footer a.footer-cta:hover { background: var(--white); border-color: var(--white); color: var(--brown-text); }
+@media (min-width: 901px) { .site-footer__brand p { white-space: nowrap; margin-top: 16px; } } /* the slogan on one line, centred under the logo */
