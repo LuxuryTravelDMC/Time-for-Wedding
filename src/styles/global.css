@@ -1659,3 +1659,7 @@ h1, h2, h3, h4 { color: var(--brown); }
 
 /* every CTA button 13px (owner); arrow links stay 16px */
 .btn, .nav__cta, .footer-form .btn, .svc-more--below > summary.btn { font-size: 0.8125rem; }
+/* CTA buttons in Open Sans Medium 500 (owner) */
+.btn, .nav__cta, .footer-form .btn, .svc-more--below > summary.btn { font-weight: 500; }
+/* map: destination names stay terracotta on hover, click and focus (owner) */
+.map__pin span, .map__pin:hover span, .map__pin:focus-visible span, .map__pin[aria-expanded="true"] span { color: var(--brown); }
