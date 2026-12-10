@@ -17,30 +17,25 @@ const budgets = ['Approximately €1,500', '€2,000 – €2,500', '€3,000 �
 ---
 <Base title={s.title} description={s.description}>
   <section class="page-intro page-intro--close contact-intro">
-    <div class="container container--narrow">
+    <div class="container">
       <h1 class="h1">Contact Us</h1>
-      <div class="contact-intro__card">
-        <p>Tell us about the wedding you are dreaming of, and let&rsquo;s start planning it together.</p>
-        <p>Whether you already know the destination, the date and the guest list, or you are only starting to imagine your day in Greece, we would love to hear from you. Fill in the form below with as much as you know, or simply write to us. We reply to every request within two working days.</p>
-        <p>Our team will guide you through every choice: the place, the ceremony, the venue and every detail in between.</p>
-        <p class="contact-intro__links"><a href={`mailto:${site.email}`}>{site.email}</a> <span aria-hidden="true">·</span> <a href={site.phoneHref}>{site.phoneDisplay}</a> <span aria-hidden="true">·</span> <a href="/en/wedding/faq">Frequently asked questions</a></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:0">
-    <div class="container contact-grid">
-      <div data-reveal>
-        <h2 class="h3">Our Office</h2>
-        <ul class="contact-list">
-          <li><a href={site.phoneHref}><Icon name="phone" />{site.phoneDisplay}</a></li>
-          <li><a href={`mailto:${site.email}`}><Icon name="mail" />{site.email}</a></li>
-          <li><a href={site.mapsUrl} rel="noopener"><Icon name="pin" />{site.address}</a></li>
-        </ul>
-        <a class="link-arrow" href={site.mapsUrl} rel="noopener">Open in Google Maps <Icon name="arrow" class="arrow" /></a>
-      </div>
-      <div class="contact-map" data-reveal>
-        <iframe src="https://maps.google.com/maps?q=Danaidon%209%2C%2054626%20Thessaloniki%2C%20Greece&z=16&output=embed" title="Map: Danaidon 9, Thessaloniki" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <!-- Two cards of the same size: the text with the office details | the map (owner) -->
+      <div class="contact-cards">
+        <div class="contact-intro__card">
+          <p>Tell us about the wedding you are dreaming of, and let&rsquo;s start planning it together.</p>
+          <p>Whether you already know the destination, the date and the guest list, or you are only starting to imagine your day in Greece, we would love to hear from you. Fill in the form below with as much as you know, or simply write to us. We reply to every request within two working days.</p>
+          <p>Our team will guide you through every choice: the place, the ceremony, the venue and every detail in between.</p>
+          <h2 class="h3 contact-office__title">Our Office</h2>
+          <ul class="contact-list">
+            <li><a href={site.phoneHref}><Icon name="phone" />{site.phoneDisplay}</a></li>
+            <li><a href={`mailto:${site.email}`}><Icon name="mail" />{site.email}</a></li>
+            <li><a href={site.mapsUrl} rel="noopener"><Icon name="pin" />{site.address}</a></li>
+          </ul>
+          <a class="link-arrow" href={site.mapsUrl} rel="noopener">Open in Google Maps <Icon name="arrow" class="arrow" /></a>
+        </div>
+        <div class="contact-map">
+          <iframe src="https://maps.google.com/maps?q=Danaidon%209%2C%2054626%20Thessaloniki%2C%20Greece&z=16&output=embed" title="Map: Danaidon 9, Thessaloniki" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
       </div>
     </div>
   </section>

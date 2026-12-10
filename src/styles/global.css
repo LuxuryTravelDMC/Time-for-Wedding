@@ -1722,3 +1722,13 @@ h1, h2, h3, h4 { color: var(--brown); }
 }
 /* Blog cards without category and reading time (owner): the card ends with the text */
 .blog-card__text { margin-bottom: 0; }
+/* Contact: two cards of the same size side by side, the text with Our Office | the map (owner) */
+.contact-cards { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(16px, 2vw, 24px); margin-top: 28px; align-items: stretch; }
+.contact-cards .contact-intro__card { max-width: none; margin: 0; text-align: left; padding: clamp(24px, 3.4vw, 48px); }
+.contact-cards .contact-intro__card p { max-width: none; }
+.contact-office__title { margin: 28px 0 16px; }
+.contact-cards .contact-list { margin-bottom: 20px; gap: 12px; }
+.contact-cards .contact-list a { font-size: 1rem; }
+.contact-cards .contact-map { min-height: 0; height: 100%; }
+.contact-cards .contact-map iframe { height: 100%; min-height: 320px; }
+@media (max-width: 860px) { .contact-cards { grid-template-columns: 1fr; } }
