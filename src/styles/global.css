@@ -1519,3 +1519,14 @@ body { font-size: 1rem; line-height: 1.5; }
 /* version3, every button (owner): padding 8px top/bottom, 16px left/right; line spacing 1.2 inside the button so the 8px is real */
 .btn, .footer-form .btn, .svc-more--below > summary.btn { padding: 8px 16px; line-height: 1.2; min-height: 0; }
 .nav__cta { padding: 0 16px; }
+/* version3: destination names on the map 13px (owner) */
+.map__pin span { font-size: 0.8125rem; }
+/* version3: no lines under the title and the text of the service pages (owner) */
+.svc-intro__title::after, .svc-intro__copy::after { display: none; }
+/* version3: "More for your wedding" cards show only the title; text and Explore appear on hover (owner) */
+@media (hover: hover) {
+  .more-card .photo-card__text, .more-card .link-arrow { display: block; max-height: 0; opacity: 0; overflow: hidden; margin: 0; transition: max-height 0.45s var(--ease), opacity 0.35s var(--ease), margin 0.45s var(--ease); }
+  .more-card .link-arrow { display: inline-flex; }
+  .more-card:hover .photo-card__text, .more-card:focus-visible .photo-card__text { max-height: 10em; opacity: 1; margin-top: 6px; }
+  .more-card:hover .link-arrow, .more-card:focus-visible .link-arrow { max-height: 2em; opacity: 1; margin-top: 10px; }
+}
