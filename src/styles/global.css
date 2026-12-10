@@ -1537,3 +1537,8 @@ body { font-size: 1rem; line-height: 1.5; }
 @media (min-width: 1181px) {
   .nav__list { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); } /* in the exact middle of the page */
 }
+/* version3: the text of each service page in 2 columns, 1240px wide in total (owner) */
+.svc-intro__copy { width: min(100%, 1240px); max-width: none; column-count: 2; column-gap: 56px; }
+.svc-intro__copy > *:first-child { margin-top: 0; }
+@media (max-width: 860px) { .svc-intro__copy { column-count: 1; } }
+.svc-intro > .container { max-width: calc(1240px + 2 * var(--gutter)); } /* so the two columns can be 1240px */
