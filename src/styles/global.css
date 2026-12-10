@@ -1503,3 +1503,16 @@ main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp
 /* homepage: the "We believe…" title starts at the top of the W (owner) */
 .home .story { align-items: start; }
 .home .story .h2 { margin-top: 0.55em; } /* the top of the letters level with the top of the W */
+
+/* version3, whole site (owner): every body text like the homepage body text:
+   Open Sans Regular 16px, #1a1a1a, line spacing 1.5 */
+:root { --text: #1a1a1a; }
+body { font-size: 1rem; line-height: 1.5; }
+.lead, .intro, .prose p, .prose li, .info-card p, .dest-map__item p, .article-card__body p, .teaser__body p,
+.venue-notes p, .svc-card__text, .blog-card__text, .ctypes__panel p, .path__row p, .banner__card p,
+.svc-intro__copy p, .svc-more__text p:not(.slogan), .contact-intro__card p, .title-band .lead, .faq__item p, .faq__item li {
+  font-family: var(--font-body); font-weight: 400; font-size: 1rem; line-height: 1.5;
+}
+.intro, .path__row p { color: var(--text); }
+.prose p.intro, .container p.intro, p.intro { font-size: 1rem; line-height: 1.5; color: var(--text); }
+.dest-list__item p { font-size: 1rem; line-height: 1.5; }
