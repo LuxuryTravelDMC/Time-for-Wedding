@@ -25,7 +25,7 @@ Static website built with Astro, rebuilt from the old ASP.NET + Umbraco site (ti
 ## Design rules from the review (keep them)
 
 - One radius for all buttons and form fields: `--radius-btn: 3px`.
-- Body text 17px (16px on phones); never below 14px. Menu items weight 400 with generous spacing.
+- Body text 16px; small text 13px (the design system guide). Menu items weight 400 with generous spacing.
 - H1 with the page keyword above the fold on every page.
 - Text never sits on faces: on phones text goes on a solid card below the photo.
 - Sliders and tabs with changing text keep a fixed height (stack all texts in one grid cell).
@@ -34,6 +34,15 @@ Static website built with Astro, rebuilt from the old ASP.NET + Umbraco site (ti
 - Footer dark (`--ink`) with white text. Icons in brand colours, never orange.
 - The euro sign goes before the amount (€1,500).
 - Check new layouts at 1440 px and 390 px wide; nothing may scroll sideways on a phone.
+
+## Design system (the owner's guide, version3 onward)
+
+The guide «Wedding by Luxury Travel» (https://claude.ai/artifact/Tj223C77abSMdbsrkRkF6g) is the source for colours and type on every page; its rules are at the end of `src/styles/global.css`.
+
+- Colours: paper #fffaf6 (cards), cream #f9eee8 (page), sand #f5e5d9 (alternate sections), peach #ecc4a7 (decoration only: active tab, lines), terracotta #b05d41 (buttons, icons, titles 24px+), ink #1a1a1a (all text), white (on photos). No grey text and no shadows.
+- STIX Two Text (titles, never bold, Medium at most): Big Title Regular 64 (hero), H1 Medium 48, card title Medium 32, in-section title Medium 24. Titles in ink.
+- Open Sans: subtitle Regular 22, body Regular 16/1.5, small Regular 13, kicker Regular 13 uppercase 0.18em, button and arrow link Regular 16 uppercase (padding 8px / 20px), card title on a photo SemiBold 16 uppercase, menu Regular 13 uppercase, map label Regular 13 uppercase.
+- No italic anywhere; normal letter spacing except the kicker.
 
 ## Commands
 
