@@ -1720,3 +1720,5 @@ h1, h2, h3, h4 { color: var(--brown); }
   .more-card .photo-card__title { margin-bottom: 0; }
   .more-card .link-arrow { display: flex; width: max-content; }
 }
+/* Blog cards without category and reading time (owner): the card ends with the text */
+.blog-card__text { margin-bottom: 0; }
