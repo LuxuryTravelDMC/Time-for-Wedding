@@ -29,7 +29,7 @@ Static website built with Astro, rebuilt from the old ASP.NET + Umbraco site (ti
 - H1 with the page keyword above the fold on every page.
 - Text never sits on faces: on phones text goes on a solid card below the photo.
 - Sliders and tabs with changing text keep a fixed height (stack all texts in one grid cell).
-- No accordions for normal content; FAQ lists are fine.
+- No accordions for normal content; FAQ lists are fine, with one answer open at a time.
 - Don't repeat a section with the same design on several pages; each page should add information.
 - Footer dark (`--ink`) with white text. Icons in brand colours, never orange.
 - The euro sign goes before the amount (€1,500).

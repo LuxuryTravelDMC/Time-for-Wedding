@@ -1700,3 +1700,12 @@ h1, h2, h3, h4 { color: var(--brown); }
   .services-grid { grid-template-columns: minmax(0, 300fr) minmax(0, 842fr); }
   .services-grid__row--top { grid-template-columns: 260px minmax(0, 1fr); }
 }
+/* Ceremony pages: the intro text alone, no card and no W (owner) */
+.intro-frame, .intro-frame__card { background: none; border: 0; padding: 0; }
+.intro-frame { margin-top: 20px; }
+/* Ceremony pages, destination tabs: every photo the same size, as Mykonos (527 × 395 at 1440px, 4:3) (owner) */
+@media (min-width: 761px) {
+  .teaser { align-items: start; }
+  .teaser__media { aspect-ratio: 4 / 3; }
+  .teaser__media img { min-height: 0; height: 100%; }
+}

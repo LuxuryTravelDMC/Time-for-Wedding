@@ -641,3 +641,13 @@ document.querySelectorAll<HTMLElement>('[data-dest-poster]').forEach((root) => {
   });
 });
 
+
+// FAQ lists: opening one answer closes the one already open (owner).
+// The details share a name (browsers that know it do this themselves); this covers the rest.
+document.querySelectorAll<HTMLElement>('[data-faq-single]').forEach((list) => {
+  list.addEventListener('toggle', (e) => {
+    const opened = e.target as HTMLDetailsElement;
+    if (!(opened instanceof HTMLDetailsElement) || !opened.open) return;
+    list.querySelectorAll<HTMLDetailsElement>('details[open]').forEach((d) => { if (d !== opened) d.open = false; });
+  }, true);
+});
