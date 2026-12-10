@@ -1516,3 +1516,6 @@ body { font-size: 1rem; line-height: 1.5; }
 .intro, .path__row p { color: var(--text); }
 .prose p.intro, .container p.intro, p.intro { font-size: 1rem; line-height: 1.5; color: var(--text); }
 .dest-list__item p { font-size: 1rem; line-height: 1.5; }
+/* version3, every button (owner): padding 8px top/bottom, 16px left/right; line spacing 1.2 inside the button so the 8px is real */
+.btn, .footer-form .btn, .svc-more--below > summary.btn { padding: 8px 16px; line-height: 1.2; min-height: 0; }
+.nav__cta { padding: 0 16px; }
