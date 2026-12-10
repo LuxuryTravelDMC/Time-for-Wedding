@@ -1490,3 +1490,8 @@ main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp
 .home main .section-head .h2, .home main .story .h2 { margin-bottom: 0.15em; }
 .home .hero h1 { margin-bottom: 0.15em; }
 .home main .story .slogan { margin-top: 0; }
+
+/* version3 (owner): no italic anywhere on the site */
+*, *::before, *::after { font-style: normal !important; }
+/* Irina card title: STIX Two Text Medium 32px, on every page (owner) */
+.irina-card__title, .home main .irina-card__title { font-family: 'STIX Two Text', Georgia, serif; font-weight: 500; font-size: clamp(1.6rem, 2.25vw, 2rem); line-height: 1.2; }
