@@ -1530,3 +1530,5 @@ body { font-size: 1rem; line-height: 1.5; }
   .more-card:hover .photo-card__text, .more-card:focus-visible .photo-card__text { max-height: 10em; opacity: 1; margin-top: 6px; }
   .more-card:hover .link-arrow, .more-card:focus-visible .link-arrow { max-height: 2em; opacity: 1; margin-top: 10px; }
 }
+/* version3: titles of the service photo cards 16px, normal letter spacing (owner) */
+.photo-card__title, .svc__title { font-size: 1rem; letter-spacing: normal; }
