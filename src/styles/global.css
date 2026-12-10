@@ -1495,3 +1495,6 @@ main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp
 *, *::before, *::after { font-style: normal !important; }
 /* Irina card title: STIX Two Text Medium 32px, on every page (owner) */
 .irina-card__title, .home main .irina-card__title { font-family: 'STIX Two Text', Georgia, serif; font-weight: 500; font-size: clamp(1.6rem, 2.25vw, 2rem); line-height: 1.2; }
+/* version3, every button (owner): padding 10px top/bottom, 12px left/right; normal letter spacing, like Word */
+.btn, .nav__cta, .footer-form .btn, .svc-more--below > summary.btn { padding: 10px 12px; letter-spacing: normal; }
+.nav__cta { padding-top: 0; padding-bottom: 0; } /* the menu button keeps its fixed 34px height */
