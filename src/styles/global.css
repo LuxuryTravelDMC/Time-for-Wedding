@@ -1598,15 +1598,16 @@ a.svc-note:hover { background: var(--peach); }
   font-family: var(--font-display); font-weight: 500; font-size: clamp(1.375rem, 1.7vw, 1.5rem); line-height: 1.25;
 }
 
-/* every STIX title in ink (titles on photos stay white: their own rules are more specific) */
-h1, h2, h3, h4 { color: var(--ink); }
+/* every STIX Two Text in terracotta (owner); on photos it stays white: those rules are more specific */
+h1, h2, h3, h4 { color: var(--brown); }
 .display, .h1, .h2, .h3, .request-cta__title, .blog-band__title, .place-hero__title,
 .irina-card__title, .blog-feature__title, .post-story__title, .designer__name, .path__row h2,
 .venue-card__name, .lightbox__name, .blog-card__title, .svc-card__title, .svc-note__title,
-.mobile-menu a:not(.btn), .deco-panel h3, .dest-title__h1, .irina-card__name, .faq summary { color: var(--ink); }
+.mobile-menu a:not(.btn), .deco-panel h3, .dest-title__h1, .irina-card__name, .faq summary,
+.map__card h3, .info-card h3, .dest-list__item h3, .article-card h3, .dest-map__item h3, .choose-text h3, .types__tab, .prose h2 { color: var(--brown); }
 .irina-card__name { font-weight: 500; }
-.dest-mark text { font-weight: 500; fill: var(--ink); }
-.dest-mark a:hover text, .dest-mark a:focus-visible text { fill: var(--brown); }
+.dest-mark text { font-weight: 500; fill: var(--brown); }
+.dest-mark a:hover text, .dest-mark a:focus-visible text { fill: var(--espresso); }
 .info-card__num { color: var(--brown); }   /* numbers: terracotta, allowed from 24px */
 
 /* ---- H2 subtitle: Open Sans Regular 22 (18 on a phone), in ink ---- */
