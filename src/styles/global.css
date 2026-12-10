@@ -1474,3 +1474,22 @@ main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp
 .home main .lead,
 .home main .irina-card__text { font-family: var(--font-body); font-weight: 400; font-size: 1rem; color: var(--v3-text); }
 .home main .types__overlay p { font-family: var(--font-body); font-weight: 400; font-size: 1rem; }
+
+.home { --v3-title: 'STIX Two Text', Georgia, 'Times New Roman', serif; }
+/* body text: tighter line spacing (owner) */
+.home main .lead, .home main .irina-card__text, .home main .types__overlay p { line-height: 1.5; }
+/* menu items 16px (homepage) */
+.home .nav__link { font-size: 1rem; }
+/* Big Title: STIX Two Text Regular 64 (hero) */
+.home .hero h1 { font-family: var(--v3-title); font-style: normal; font-weight: 400; font-size: clamp(2.5rem, 4.45vw, 4rem); line-height: 1.1; }
+/* H1 (titles): STIX Two Text Medium 48, every section title */
+.home main .section-head .h2, .home main .story .h2, .home main .irina-card__title { font-family: var(--v3-title); font-style: normal; font-weight: 500; font-size: clamp(2rem, 3.35vw, 3rem); line-height: 1.15; }
+/* H2 (subtitles): Open Sans Regular 24 */
+.home main .subheading, .home main .slogan, .home .hero__slogan { font-family: var(--font-body); font-style: normal; font-weight: 400; font-size: clamp(1.2rem, 1.7vw, 1.5rem); line-height: 1.4; }
+/* the 16px menu needs more room: a little less letter spacing, and the burger menu takes over below 1360px (homepage) */
+.home .nav__link { letter-spacing: 0.08em; }
+.home .nav__list { gap: clamp(16px, 1.7vw, 28px); }
+@media (max-width: 1360px) {
+  .home .nav__list, .home .nav__cta--desktop { display: none; }
+  .home .menu-toggle { display: block; }
+}
