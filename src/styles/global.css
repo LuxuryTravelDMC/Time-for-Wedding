@@ -1663,3 +1663,5 @@ h1, h2, h3, h4 { color: var(--brown); }
 .btn, .nav__cta, .footer-form .btn, .svc-more--below > summary.btn { font-weight: 500; }
 /* map: destination names stay terracotta on hover, click and focus (owner) */
 .map__pin span, .map__pin:hover span, .map__pin:focus-visible span, .map__pin[aria-expanded="true"] span { color: var(--brown); }
+/* arrow links («Explore →», «Wedding in Greece →»): Open Sans Medium 13, like the buttons, no frame (owner) */
+.link-arrow, .svc__more, .post-story__link, .photo-card .link-arrow, .venue-card .link-arrow, .article-card .link-arrow { font-size: 0.8125rem; font-weight: 500; }
