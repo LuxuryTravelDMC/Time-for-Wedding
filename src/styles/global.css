@@ -1712,3 +1712,6 @@ h1, h2, h3, h4 { color: var(--brown); }
 /* Ceremony pages: the intro text on 2 lines instead of 3 (owner) */
 .title-band .intro-frame { max-width: 1080px; }
 .title-band .intro-frame__text { max-width: none; text-wrap: balance; }
+/* "More for Your Wedding" cards lower (owner; were 340px): 270px where the text shows on hover;
+   on touch screens the text is always visible, so the cards keep the height it needs */
+@media (hover: hover) { .more-card { min-height: 270px; } }
