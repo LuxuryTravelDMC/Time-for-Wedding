@@ -1692,3 +1692,10 @@ h1, h2, h3, h4 { color: var(--brown); }
   .site-footer__brand { width: auto; }
 }
 @media (min-width: 901px) { .site-footer__grid { position: relative; left: -11px; } } /* optical centre: the logo file has empty space on its left */
+/* Tailored Services (homepage, owner): Concierge a square (260 × 260), Premium Transport 15% narrower,
+   the same 18px gaps; the space gained goes to the Tailor-made Tours card.
+   At 1440px: Tours 346px, Concierge 260px, Transport 518px (was 209 / 305 / 610). */
+@media (min-width: 861px) {
+  .services-grid { grid-template-columns: minmax(0, 346fr) minmax(0, 796fr); }
+  .services-grid__row--top { grid-template-columns: 260px minmax(0, 1fr); }
+}
