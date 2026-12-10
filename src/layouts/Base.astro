@@ -17,8 +17,9 @@ interface Props {
   image?: string;          // photo name for sharing previews
   overlayHeader?: boolean; // menu inside the first photo (homepage)
   preload?: string;        // photo name of the first big photo, loaded first
+  pageClass?: string;      // a class on <body> for page-only rules (e.g. 'home', version3)
 }
-const { title, description, image, overlayHeader = false, preload } = Astro.props;
+const { title, description, image, overlayHeader = false, preload, pageClass } = Astro.props;
 const canonical = new URL(Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/en', site.url).href;
 const imgMeta = (n?: string) => (n ? (images as Record<string, { widths: number[] }>)[n] : undefined);
 const share = image && imgMeta(image) ? new URL(`/img/${image}-${imgMeta(image)!.widths.find((w) => w >= 960) ?? imgMeta(image)!.widths.at(-1)}.webp`, site.url).href : undefined;
@@ -47,7 +48,7 @@ const pre = imgMeta(preload);
         imagesrcset={pre.widths.map((w) => `/img/${preload}-${w}.webp ${w}w`).join(', ')} imagesizes="100vw" />
     )}
   </head>
-  <body>
+  <body class={pageClass}>
     <a class="skip-link" href="#main">Skip to content</a>
     <Header overlay={overlayHeader} />
     <main id="main">

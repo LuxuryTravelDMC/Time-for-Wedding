@@ -1467,3 +1467,10 @@ main:has(.irina-card) + .site-footer { padding-top: calc(var(--card-ovl) + clamp
 @media (max-width: 860px) {
   .ctypes__art img { width: 260%; margin-left: -80%; }
 }
+
+/* ---------- version3, homepage only: new type rules from the owner's design (Home.pdf) ---------- */
+/* Paragraph (body text): Open Sans Regular 16px, #1a1a1a (white stays white on photos) */
+.home { --v3-text: #1a1a1a; }
+.home main .lead,
+.home main .irina-card__text { font-family: var(--font-body); font-weight: 400; font-size: 1rem; color: var(--v3-text); }
+.home main .types__overlay p { font-family: var(--font-body); font-weight: 400; font-size: 1rem; }
