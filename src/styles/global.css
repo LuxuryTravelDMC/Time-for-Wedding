@@ -1532,3 +1532,8 @@ body { font-size: 1rem; line-height: 1.5; }
 }
 /* version3: titles of the service photo cards 16px, normal letter spacing (owner) */
 .photo-card__title, .svc__title { font-size: 1rem; letter-spacing: normal; }
+/* version3: the menu items in the middle of the bar, between the logo and the button (owner) */
+.site-header__inner { position: relative; }
+@media (min-width: 1181px) {
+  .nav__list { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); } /* in the exact middle of the page */
+}
