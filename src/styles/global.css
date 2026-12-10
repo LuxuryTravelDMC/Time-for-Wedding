@@ -1646,8 +1646,8 @@ h1, h2, h3, h4 { color: var(--brown); }
 }
 
 /* ---- menu: Open Sans Regular 13, uppercase, ink; map labels Regular 13 ---- */
-.nav__link { color: var(--ink); }
-.nav__link:hover { color: var(--brown-text); }
+.nav__link { color: var(--brown); }   /* menu titles in terracotta (owner); white over the hero photo */
+.nav__link:hover { color: var(--brown); }
 .map__pin span { font-weight: 400; font-size: 0.8125rem; }
 
 /* ---- no shadows (the guide has none): cards sit flat on the page ---- */
@@ -1656,3 +1656,6 @@ h1, h2, h3, h4 { color: var(--brown); }
 .testimonials__kicker { color: var(--white); } /* subtitle on the dark band: white reads, peach did not */
 .blog-band--0 { background: var(--sand); } /* blog groups alternate sand / cream / paper, as the guide says */
 .blog-jump span, .blog-band__count { color: var(--ink); font-size: 0.8125rem; } /* small: 13px, ink (no grey in the guide) */
+
+/* every CTA button 13px (owner); arrow links stay 16px */
+.btn, .nav__cta, .footer-form .btn, .svc-more--below > summary.btn { font-size: 0.8125rem; }
