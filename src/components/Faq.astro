@@ -3,11 +3,10 @@
 // Only one answer open at a time: opening one closes the other (owner).
 interface Props { items: { q: string; a: string }[]; open?: boolean }
 const { items, open = true } = Astro.props;
-const group = `faq-${Math.random().toString(36).slice(2, 8)}`; // details with the same name close each other
 ---
 <div class="faq" data-faq-single>
   {items.map((it, i) => (
-    <details name={group} open={open && i === 0}>
+    <details open={open && i === 0}>
       <summary>{it.q}</summary>
       <div class="prose" set:html={it.a} />
     </details>

@@ -1709,3 +1709,6 @@ h1, h2, h3, h4 { color: var(--brown); }
   .teaser__media { aspect-ratio: 4 / 3; }
   .teaser__media img { min-height: 0; height: 100%; }
 }
+/* Ceremony pages: the intro text on 2 lines instead of 3 (owner) */
+.title-band .intro-frame { max-width: 1080px; }
+.title-band .intro-frame__text { max-width: none; text-wrap: balance; }

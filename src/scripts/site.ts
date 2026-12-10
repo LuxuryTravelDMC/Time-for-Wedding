@@ -642,12 +642,32 @@ document.querySelectorAll<HTMLElement>('[data-dest-poster]').forEach((root) => {
 });
 
 
-// FAQ lists: opening one answer closes the one already open (owner).
-// The details share a name (browsers that know it do this themselves); this covers the rest.
-document.querySelectorAll<HTMLElement>('[data-faq-single]').forEach((list) => {
-  list.addEventListener('toggle', (e) => {
-    const opened = e.target as HTMLDetailsElement;
-    if (!(opened instanceof HTMLDetailsElement) || !opened.open) return;
-    list.querySelectorAll<HTMLDetailsElement>('details[open]').forEach((d) => { if (d !== opened) d.open = false; });
-  }, true);
-});
+// FAQ lists: answers open and close smoothly, and opening one closes the one already open (owner).
+// Each <details> grows or shrinks between the height of its question and its full height.
+(() => {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const running = new WeakMap<HTMLDetailsElement, Animation>();
+  const slide = (d: HTMLDetailsElement, open: boolean) => {
+    const summary = d.querySelector('summary') as HTMLElement;
+    const from = d.getBoundingClientRect().height; // the height right now, also mid-animation
+    running.get(d)?.cancel();
+    if (reduce) { d.open = open; return; }
+    if (open) d.open = true;
+    const to = open ? d.scrollHeight : summary.offsetHeight;
+    d.style.overflow = 'hidden';
+    const a = d.animate({ height: [`${from}px`, `${to}px`] }, { duration: 420, easing: 'cubic-bezier(0.22, 0.61, 0.36, 1)' });
+    running.set(d, a);
+    a.onfinish = () => { if (!open) d.open = false; d.style.overflow = ''; running.delete(d); };
+    a.oncancel = () => { d.style.overflow = ''; };
+  };
+  document.querySelectorAll<HTMLElement>('[data-faq-single]').forEach((list) => {
+    list.querySelectorAll<HTMLDetailsElement>('details').forEach((d) => {
+      d.querySelector('summary')?.addEventListener('click', (e) => {
+        e.preventDefault();
+        if (d.open) { slide(d, false); return; }
+        list.querySelectorAll<HTMLDetailsElement>('details[open]').forEach((o) => { if (o !== d) slide(o, false); });
+        slide(d, true);
+      });
+    });
+  });
+})();
