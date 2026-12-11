@@ -1857,3 +1857,6 @@ html:has(.lightbox.is-open) { background: var(--cream); }
 }
 /* Wedding page: the band around Irina's card in the colour of the section above (sand), no white strip (owner) */
 .designer-on-sand { background: var(--sand); }
+/* Wedding page, "Where to Say I Do": no divider under the last row (owner) */
+.dest-list__item:last-child { border-bottom: 0; }
+@media (min-width: 761px) { .dest-list__item:nth-last-child(2):nth-child(odd) { border-bottom: 0; } }
