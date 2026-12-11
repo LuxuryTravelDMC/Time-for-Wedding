@@ -1748,3 +1748,6 @@ h1, h2, h3, h4 { color: var(--brown); }
 /* Portfolio: the closing text on the page colour, no white band (owner); the same space above and below it */
 .portfolio-outro { padding-top: 0; padding-bottom: calc(var(--section-space) * 0.5); }
 .portfolio-top { padding-bottom: calc(var(--section-space) * 0.5); }
+/* Services page: 1 service per row on phones (owner) */
+@media (max-width: 640px) { .svc-grid { grid-template-columns: minmax(0, 1fr); } }
+.svc-card__more { font-weight: 500; letter-spacing: normal; } /* arrow link of the guide: Medium 13, normal spacing */
