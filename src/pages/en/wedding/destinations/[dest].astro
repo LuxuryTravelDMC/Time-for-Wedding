@@ -20,8 +20,6 @@ const weddings = couples.filter((c) => c.destSlug === d.slug).slice(0, 6);
 const cardHref = (c: string) => destCeremony.some((x) => x.destination === d.slug && x.ceremony === c)
   ? `/en/wedding/destinations/${d.slug}/${c}` : `/en/contact?ceremony=${c}&destination=${d.slug}#request`;
 const destVenues = venuesFor(d.slug);
-// a short text for each venue card: the start of the venue's own text
-const excerpt = (html: string) => { const t = String(html || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); return t.length > 170 ? t.slice(0, t.lastIndexOf(' ', 170)) + '…' : t; };
 const hasVenuePage = destVenues.length > 0; // the venue texts live on /en/wedding/places/<dest> when it exists
 const title = d.title || `Wedding in ${d.name} | Wedding by Luxury Travel`;
 ---
@@ -57,7 +55,6 @@ const title = d.title || `Wedding in ${d.name} | Wedding by Luxury Travel`;
                 <span class="svc-card__body">
                   <span class="svc-card__title">{v.name}</span>
                   <span class="venue-grid__types">{venueTypes(v).join(' · ')}</span>
-                  <span class="svc-card__text">{excerpt(v.body)}</span>
                   <span class="svc-card__more">Explore <Icon name="arrow" class="arrow" /></span>
                 </span>
               </a>
