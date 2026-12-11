@@ -1741,3 +1741,7 @@ h1, h2, h3, h4 { color: var(--brown); }
 .dest-list__item:hover h3, .dest-list__item:focus-visible h3 { color: var(--brown); background-size: 100% 1px; }
 /* Blog: the group links on one line from tablet width up (owner) */
 @media (min-width: 761px) { .blog-jump { flex-wrap: nowrap; white-space: nowrap; } }
+/* No shadows anywhere on the site (owner): box shadows, text shadows and drop shadows.
+   The active-panel marker on the service variations is a line, not a shadow, so it stays. */
+*:not(.svc-var__spine), *::before, *::after { box-shadow: none !important; text-shadow: none !important; }
+.map__pin svg { filter: none; }

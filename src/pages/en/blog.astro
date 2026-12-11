@@ -23,14 +23,6 @@ const pad = (n: number) => String(n).padStart(2, '0');
       </div>
     </div>
   </section>
-  <section class="page-intro blog-intro">
-    <div class="container container--narrow">
-      <p class="lead">Advice, Greek traditions and ideas for your wedding in Greece.</p>
-      <nav class="blog-jump" aria-label="Article groups">
-        {cats.map((c) => <a href={`#${c.id}`}>{c.name}</a>)}
-      </nav>
-    </div>
-  </section>
 
   {cats.map((c, ci) => {
     const posts = blog.filter((b) => b.category === c.id);
