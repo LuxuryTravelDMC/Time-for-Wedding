@@ -10,31 +10,38 @@ const items = [
   { quote: 'Our wedding in Crete was elegant, personal, and flawlessly organised. We would relive every moment in a heartbeat.', names: 'Anna & David', place: 'Germany', img: 'homepage/events-wedding' },
 ];
 ---
-<section class="testimonials" aria-roledescription="carousel" aria-label="Testimonials" data-slider data-interval="7000">
-  {items.map((t, i) => (
-    <div class:list={['testimonials__slide', { 'is-active': i === 0 }]} data-slide>
-      <Img name={t.img} alt="" sizes="100vw" />
-    </div>
-  ))}
-  <div class="testimonials__inner">
-    <p class="testimonials__kicker">Stories from couples who lived their dream in Greece</p>
-    <img class="testimonials__icon" src="/img/logos/quotationsicon.svg" alt="" width="46" height="39" loading="lazy" />
-    <div class="testimonials__quotes" data-slide-linked>
+{/* Design B (owner, Dec 2026): a sand band, the photo on the left rising above it, the quote on
+    the right in STIX italic under the quotation mark; the couple's name as before (W, name, country);
+    the original arrows and dots. */}
+<section class="testimonials tb" aria-roledescription="carousel" aria-label="Testimonials" data-slider data-interval="7000">
+  <div class="container tb__grid">
+    <div class="tb__photo">
       {items.map((t, i) => (
-        <figure class:list={['testimonials__item', { 'is-active': i === 0 }]} data-index={i} aria-roledescription="slide" aria-label={`${i + 1} of ${items.length}`}>
-          <blockquote><p class="testimonials__quote">{t.quote}</p></blockquote>
-          <div class="divider"><img src="/img/logos/wlogo.svg" alt="" width="22" height="14" loading="lazy" /></div>
-          <figcaption>
-            <p class="testimonials__name">{t.names}</p>
-            <p class="testimonials__place">{t.place}</p>
-          </figcaption>
-        </figure>
+        <div class:list={['testimonials__slide', { 'is-active': i === 0 }]} data-slide>
+          <Img name={t.img} alt="" sizes="(max-width: 860px) 92vw, 520px" />
+        </div>
       ))}
     </div>
-  </div>
-  <div class="slider-controls">
-    <button class="slider-arrow" type="button" data-prev aria-label="Previous testimonial"><Icon name="arrow-left" /></button>
-    <div class="slider-dots">{items.map((_, i) => <button type="button" data-dot aria-label={`Testimonial ${i + 1}`}></button>)}</div>
-    <button class="slider-arrow" type="button" data-next aria-label="Next testimonial"><Icon name="arrow" /></button>
+    <div class="tb__text">
+      <p class="tb__kicker">Stories from couples who lived their dream in Greece</p>
+      <img class="testimonials__icon" src="/img/logos/quotationsicon.svg" alt="" width="46" height="39" loading="lazy" />
+      <div class="testimonials__quotes" data-slide-linked>
+        {items.map((t, i) => (
+          <figure class:list={['testimonials__item', { 'is-active': i === 0 }]} data-index={i} aria-roledescription="slide" aria-label={`${i + 1} of ${items.length}`}>
+            <blockquote><p class="testimonials__quote">{t.quote}</p></blockquote>
+            <div class="divider"><img src="/img/logos/wlogo.svg" alt="" width="22" height="14" loading="lazy" /></div>
+            <figcaption>
+              <p class="testimonials__name">{t.names}</p>
+              <p class="testimonials__place">{t.place}</p>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+      <div class="slider-controls">
+        <button class="slider-arrow" type="button" data-prev aria-label="Previous testimonial"><Icon name="arrow-left" /></button>
+        <div class="slider-dots">{items.map((_, i) => <button type="button" data-dot aria-label={`Testimonial ${i + 1}`}></button>)}</div>
+        <button class="slider-arrow" type="button" data-next aria-label="Next testimonial"><Icon name="arrow" /></button>
+      </div>
+    </div>
   </div>
 </section>

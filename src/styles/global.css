@@ -1860,3 +1860,28 @@ html:has(.lightbox.is-open) { background: var(--cream); }
 /* Wedding page, "Where to Say I Do": no divider under the last row (owner) */
 .dest-list__item:last-child { border-bottom: 0; }
 @media (min-width: 761px) { .dest-list__item:nth-last-child(2):nth-child(odd) { border-bottom: 0; } }
+/* ===== Testimonials, design B (owner): sand band, photo left rising above it, text right ===== */
+.tb { display: block; overflow: visible; color: var(--ink); background: linear-gradient(to bottom, transparent clamp(48px, 6vw, 80px), var(--sand) clamp(48px, 6vw, 80px)); padding-bottom: clamp(48px, 6vw, 80px); margin-top: clamp(24px, 3vw, 40px); }
+.tb__grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(32px, 5vw, 72px); align-items: start; }
+.tb__photo { position: relative; aspect-ratio: 4 / 5; border-radius: var(--radius-card); overflow: hidden; }
+.tb .testimonials__slide { z-index: 0; }
+.tb .testimonials__slide::after { display: none; }
+.tb__text { padding-top: clamp(80px, 9vw, 128px); text-align: center; }
+.tb__kicker { margin: 0 0 18px; font-size: 0.8125rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--brown-text); }
+.tb .testimonials__icon { filter: none; opacity: 1; margin: 0 auto 10px; }
+.tb .testimonials__quote { font-family: var(--font-display); font-style: italic !important; font-weight: 400; font-size: clamp(1.25rem, 1.9vw, 1.6rem); line-height: 1.5; color: var(--brown); }
+.tb .divider { color: var(--brown); margin: 18px auto 14px; }
+.tb .divider img { filter: none; }
+.tb .testimonials__name { color: var(--ink); }
+.tb .testimonials__place { color: var(--brown-text); font-size: 0.8125rem; }
+.tb .slider-controls { position: static; margin-top: 24px; }
+.tb .slider-arrow { border-color: var(--brown); color: var(--brown); }
+.tb .slider-arrow:hover { background: var(--brown); color: var(--white); }
+.tb .slider-dots button { border-color: var(--brown); }
+.tb .slider-dots button[aria-current="true"] { background: var(--brown); }
+@media (max-width: 860px) {
+  .tb { background: linear-gradient(to bottom, transparent 120px, var(--sand) 120px); }
+  .tb__grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .tb__photo { aspect-ratio: 4 / 3; }
+  .tb__text { padding-top: 0; }
+}
