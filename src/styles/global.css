@@ -1831,3 +1831,5 @@ html:has(.lightbox.is-open) { background: var(--cream); }
 .venue-choose { margin-top: clamp(48px, 6vw, 80px); }
 .venue-choose__title { margin: 0 0 0.6em; text-align: center; font-family: var(--font-display); font-weight: 500; font-size: clamp(1.75rem, 2.5vw, 2.25rem); line-height: 1.17; color: var(--brown); }
 .venue-choose .venue-notes { margin-top: 0; }
+/* Destinations page: the three "How to choose" topics as FAQ items (owner) */
+.choose-faq { margin-top: clamp(20px, 2.4vw, 32px); }

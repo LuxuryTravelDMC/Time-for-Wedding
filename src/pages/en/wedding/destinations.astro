@@ -7,7 +7,7 @@ import Base from '../../../layouts/Base.astro';
 import Img from '../../../components/Img.astro';
 import Icon from '../../../components/Icon.astro';
 import SectionHead from '../../../components/SectionHead.astro';
-import VenuesByDestination from '../../../components/VenuesByDestination.astro';
+import Faq from '../../../components/Faq.astro';
 import CtaBand from '../../../components/CtaBand.astro';
 import page from '../../../data/destinations_page.json';
 import { destinations, seo } from '../../../lib/content';
@@ -15,6 +15,9 @@ const s = seo['/en/wedding/destinations'];
 const book = destinations.filter((d) => d.short);
 const active = 'santorini';
 const WORDS = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve'];
+// "How to choose": the opening paragraphs stay open; each <h3> topic becomes a FAQ item
+const [chooseIntro, ...chooseRest] = String(page.choose).split('<h3>');
+const chooseTopics = chooseRest.map((part) => { const [q, a] = part.split('</h3>'); return { q, a }; });
 ---
 <Base title={s.title} description={s.description} image={book[0].image}>
   <section class="page-intro page-intro--close" style="padding-bottom: 32px">
@@ -57,18 +60,13 @@ const WORDS = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'E
     </div>
   </section>
 
-  <section class="section section--paper" id="venues">
-    <div class="container">
-      <SectionHead title="Wedding Venues" subtitle="Choose a setting that reflects your unique love story" />
-      <VenuesByDestination />
-    </div>
-  </section>
-
   <!-- The main SEO text, whole and visible -->
   <section class="section" id="how-to-choose">
     <div class="container container--narrow">
       <h2 class="h2" data-reveal>{page.choose_title}</h2>
-      <div class="prose choose-text" data-reveal set:html={page.choose} />
+      <div class="prose choose-text" data-reveal set:html={chooseIntro} />
+      {/* the three topics open and close like the FAQ, one at a time (owner, Dec 2026) */}
+      <div class="choose-faq" data-reveal><Faq items={chooseTopics} /></div>
     </div>
   </section>
 
