@@ -1760,3 +1760,6 @@ h1, h2, h3, h4 { color: var(--brown); }
 .svc-card--static:hover .svc-card__media img { transform: none; filter: none; }
 .svc-card--static .svc-card__title { margin: 0; }
 .svc-card--static .svc-card__text { margin-bottom: 0; display: block; -webkit-line-clamp: unset; overflow: visible; }
+/* Service pages: the options title closer to the text above it (owner) */
+.svc-intro:has(+ .opt-split-wrap) { padding-bottom: 0; }
+.svc-intro + .opt-split-wrap { padding-top: clamp(40px, 4vw, 56px); }
