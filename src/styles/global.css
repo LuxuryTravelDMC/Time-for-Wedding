@@ -1792,6 +1792,6 @@ h1, h2, h3, h4 { color: var(--brown); }
   .lightbox .lightbox__next { right: 8px; }
   .lightbox .lightbox__nav svg, .lightbox .lightbox__close svg { width: 18px; height: 18px; }
 }
-/* Photo viewer ground: peach #ECC4A7 at 50%, so the page shows through (owner) */
-.lightbox { background: rgba(236, 196, 167, 0.5); }
+/* Photo viewer ground: sand #F5E5D9 at 50%, so the page shows through (owner) */
+.lightbox { background: rgba(245, 229, 217, 0.5); }
 html:has(.lightbox.is-open) { background: var(--cream); }
