@@ -1833,3 +1833,13 @@ html:has(.lightbox.is-open) { background: var(--cream); }
 .venue-choose .venue-notes { margin-top: 0; }
 /* Destinations page: the three "How to choose" topics as FAQ items (owner) */
 .choose-faq { margin-top: clamp(20px, 2.4vw, 32px); }
+/* Destinations page (owner): the destination panels 1240px wide; the "Wedding Destinations" text in 2 columns, 1240px; tighter spacing */
+.dest-book-wrap, .dest-about .container { max-width: calc(1240px + 2 * var(--gutter)); }
+.dest-about { padding-top: clamp(48px, 5vw, 72px); padding-bottom: clamp(24px, 3vw, 40px); }
+.dest-about .stack-text { display: block; }
+.dest-about .h2 { text-align: center; margin-bottom: clamp(20px, 2.4vw, 32px); }
+.dest-about .prose { max-width: none; column-count: 2; column-gap: 56px; }
+.dest-about .prose > :first-child { margin-top: 0; }
+.dest-about .prose p { break-inside: avoid-column; }
+@media (max-width: 860px) { .dest-about .prose { column-count: 1; } }
+.dest-about + #how-to-choose { padding-top: clamp(32px, 4vw, 56px); }

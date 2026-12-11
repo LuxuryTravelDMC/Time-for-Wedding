@@ -29,7 +29,7 @@ const chooseTopics = chooseRest.map((part) => { const [q, a] = part.split('</h3>
 
   <!-- Kept as it was: one panel per destination, the active one opens -->
   <section>
-    <div class="container">
+    <div class="container dest-book-wrap">
       <div class="book" data-book>
         {book.map((d) => (
           <div class:list={['book__panel', { 'is-active': d.slug === active }]} data-book-panel tabindex="0" role="button" aria-expanded={String(d.slug === active)} aria-label={`Wedding in ${d.name}`}>
@@ -48,7 +48,7 @@ const chooseTopics = chooseRest.map((part) => { const [q, a] = part.split('</h3>
   </section>
 
   <!-- The whole text, no "Discover more" button -->
-  <section class="section">
+  <section class="section dest-about">
     <div class="container stack-text">
       <div data-reveal>
         <h2 class="h2">{page.intro_title}</h2>
