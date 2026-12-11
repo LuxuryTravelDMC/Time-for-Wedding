@@ -1908,8 +1908,6 @@ html:has(.lightbox.is-open) { background: var(--cream); }
 .tb .testimonials__name { color: var(--brown); }
 .tb figcaption { margin-top: 24px; }
 @media (min-width: 861px) { .tb figcaption { margin-top: 55px; } } /* + 8px below the quote = 63 */
-/* Testimonials B: the band in peach instead of sand; on desktop the quotation mark moved down,
+/* Testimonials B: on desktop the quotation mark moved down,
    close to the quote (Stories 68 › mark 20 › quote) (owner, Dec 2026). */
-.tb { background: linear-gradient(to bottom, transparent clamp(48px, 6vw, 80px), var(--peach) clamp(48px, 6vw, 80px)); }
-@media (max-width: 860px) { .tb { background: linear-gradient(to bottom, transparent 120px, var(--peach) 120px); } }
 @media (min-width: 861px) { .tb .testimonials__icon { margin-top: 44px; margin-bottom: 2px; } } /* 24 + 44 = 68; 2 + the quote's 18 = 20 */
