@@ -1843,3 +1843,15 @@ html:has(.lightbox.is-open) { background: var(--cream); }
 .dest-about .prose p { break-inside: avoid-column; }
 @media (max-width: 860px) { .dest-about .prose { column-count: 1; } }
 .dest-about + #how-to-choose { padding-top: clamp(32px, 4vw, 56px); }
+/* Wedding page, "The Art of Wedding Planning": the whole section fits one screen (owner):
+   the section is one screen high and the card is wider, so the text needs fewer lines */
+@media (min-width: 861px) {
+  .banner { min-height: calc(100svh - var(--header-h)); max-height: 960px; }
+  .banner > .container { padding-block: clamp(24px, 4vh, 48px); }
+  .banner__card { width: min(780px, 58%); padding: clamp(24px, 2.4vw, 36px) clamp(24px, 2.8vw, 40px); }
+  .banner__card .h2 { font-size: clamp(2rem, 3.35vw, 3rem); margin-bottom: 0.4em; }
+}
+@media (min-width: 861px) {
+  .banner__card { width: min(700px, 50%); }
+  .banner__media img { object-position: 100% 50%; } /* the couple to the right, clear of the card (text never on faces) */
+}
