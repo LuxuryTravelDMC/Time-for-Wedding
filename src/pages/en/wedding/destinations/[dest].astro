@@ -57,8 +57,8 @@ const title = d.title || `Wedding in ${d.name} | Wedding by Luxury Travel`;
     <section class="section">
       <div class="container">
         <SectionHead title={`Your Wedding in ${d.name}`} subtitle="Explore every way to make it yours" />
-        <div class:list={['dest-map', { 'dest-map--nomap': !d.map }]}>
-          {d.map && <div class="dest-map__img" data-reveal><img src={`/img/${d.map}`} alt={`Map of ${d.name}`} width="800" height="572" loading="lazy" /></div>}
+        {/* no map of the island (owner, Dec 2026): the ceremony cards in 2 columns */}
+        <div class="dest-map dest-map--nomap">
           <div class="dest-map__list">
             {d.pins.map((p) => (
               <div class="dest-map__item" data-reveal>
