@@ -27,7 +27,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
     <div class="container container--narrow">
       <p class="lead">Advice, Greek traditions and ideas for your wedding in Greece.</p>
       <nav class="blog-jump" aria-label="Article groups">
-        {cats.map((c) => <a href={`#${c.id}`}>{c.name} <span>({pad(blog.filter((b) => b.category === c.id).length)})</span></a>)}
+        {cats.map((c) => <a href={`#${c.id}`}>{c.name}</a>)}
       </nav>
     </div>
   </section>
@@ -38,7 +38,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
       <section class:list={['blog-band', `blog-band--${ci % 3}`]} id={c.id} aria-labelledby={`${c.id}-title`}>
         <div class="container">
           <div class="blog-band__head">
-            <h2 class="blog-band__title" id={`${c.id}-title`}>{c.name} <span class="blog-band__count">({pad(posts.length)})</span></h2>
+            <h2 class="blog-band__title" id={`${c.id}-title`}>{c.name}</h2>
             <p class="blog-band__sub">{c.subtitle}</p>
           </div>
           <div class="blog-row" data-row>

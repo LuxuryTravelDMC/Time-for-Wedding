@@ -1739,3 +1739,5 @@ h1, h2, h3, h4 { color: var(--brown); }
    and a thin line grows under it from the centre, as in the menu (owner) */
 .dest-list__item h3 { display: inline-block; padding-bottom: 2px; background: linear-gradient(currentColor, currentColor) 50% 100% / 0 1px no-repeat; transition: background-size 0.3s var(--ease); }
 .dest-list__item:hover h3, .dest-list__item:focus-visible h3 { color: var(--brown); background-size: 100% 1px; }
+/* Blog: the group links on one line from tablet width up (owner) */
+@media (min-width: 761px) { .blog-jump { flex-wrap: nowrap; white-space: nowrap; } }
