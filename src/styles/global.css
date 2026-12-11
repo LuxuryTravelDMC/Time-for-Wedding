@@ -1745,3 +1745,6 @@ h1, h2, h3, h4 { color: var(--brown); }
    The active-panel marker on the service variations is a line, not a shadow, so it stays. */
 *:not(.svc-var__spine), *::before, *::after { box-shadow: none !important; text-shadow: none !important; }
 .map__pin svg { filter: none; }
+/* Portfolio: the closing text on the page colour, no white band (owner); the same space above and below it */
+.portfolio-outro { padding-top: 0; padding-bottom: calc(var(--section-space) * 0.5); }
+.portfolio-top { padding-bottom: calc(var(--section-space) * 0.5); }
