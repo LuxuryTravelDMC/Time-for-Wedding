@@ -81,7 +81,7 @@ const label = c.h1.replace(/ in Greece$/i, '');
     <section class="section section--paper">
       <div class="container">
         <SectionHead title={c.portfolio_title || 'Portfolio'} subtitle="Love stories, beautifully brought to life by our team" />
-        <div class="portfolio-grid">{weddings.slice(0, 6).map((x) => <div data-reveal><WeddingCard couple={x!} /></div>)}</div>
+        <div class="portfolio-grid">{weddings.slice(0, 3).map((x) => <div data-reveal><WeddingCard couple={x!} /></div>)}</div>
         <p class="center" style="margin-top:40px"><a class="btn btn--outline" href={`/en/wedding/portfolio?type=${c.ceremony}`}>More {label.toLowerCase()}s <Icon name="arrow" class="arrow" /></a></p>
       </div>
     </section>

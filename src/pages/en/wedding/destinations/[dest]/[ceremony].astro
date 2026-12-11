@@ -7,8 +7,9 @@ import VenueList from '../../../../../components/VenueList.astro';
 import WeddingCard from '../../../../../components/WeddingCard.astro';
 import ServiceCarousel from '../../../../../components/ServiceCarousel.astro';
 import Faq from '../../../../../components/Faq.astro';
+import Icon from '../../../../../components/Icon.astro';
 import CtaBand from '../../../../../components/CtaBand.astro';
-import { destCeremony, venuesFor, venueTypes, coupleBySlug, DEST_NAMES, CEREMONY_NAMES, CEREMONY_SHORT } from '../../../../../lib/content';
+import { destCeremony, venuesFor, venueTypes, coupleBySlug, couples, DEST_NAMES, CEREMONY_NAMES, CEREMONY_SHORT } from '../../../../../lib/content';
 
 export function getStaticPaths() {
   return destCeremony.map((p) => ({ params: { dest: p.destination, ceremony: p.ceremony }, props: { p } }));
@@ -18,6 +19,8 @@ const name = DEST_NAMES[p.destination];
 const word = CEREMONY_SHORT[p.ceremony].toLowerCase();
 const venues = venuesFor(p.destination).filter((v) => venueTypes(v).some((t) => t.toLowerCase().includes(word)));
 const weddings = p.portfolio.map((s) => coupleBySlug(s)).filter((c) => c !== undefined);
+// The button shows only when the portfolio has more of these weddings than the three shown here
+const moreWeddings = couples.filter((c) => c.ceremony === p.ceremony && c.destSlug === p.destination).length > Math.min(3, weddings.length);
 const photos = p.hero.map((h) => h.src);
 const cta = `/en/contact?ceremony=${p.ceremony}&destination=${p.destination}#request`;
 ---
@@ -63,7 +66,8 @@ const cta = `/en/contact?ceremony=${p.ceremony}&destination=${p.destination}#req
     <section class="section section--paper">
       <div class="container">
         <SectionHead title={p.portfolio_title || 'Portfolio'} subtitle="Love stories, beautifully brought to life by our team" />
-        <div class="portfolio-grid">{weddings.slice(0, 6).map((c) => <div data-reveal><WeddingCard couple={c!} /></div>)}</div>
+        <div class="portfolio-grid">{weddings.slice(0, 3).map((c) => <div data-reveal><WeddingCard couple={c!} /></div>)}</div>
+        {moreWeddings && <p class="center" style="margin-top:40px"><a class="btn btn--outline" href={`/en/wedding/portfolio?type=${p.ceremony}&destination=${p.destination}`}>More {word} weddings in {name} <Icon name="arrow" class="arrow" /></a></p>}
       </div>
     </section>
   )}
