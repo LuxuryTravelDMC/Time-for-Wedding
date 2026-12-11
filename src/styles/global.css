@@ -1733,5 +1733,5 @@ h1, h2, h3, h4 { color: var(--brown); }
 .contact-cards .contact-map iframe { height: 100%; min-height: 320px; }
 @media (max-width: 860px) { .contact-cards { grid-template-columns: 1fr; } }
 /* Homepage, "We believe that every love story is unique": H2 Title (STIX Two Text Medium 32, 26 on a phone); colour unchanged (owner) */
-.home main .story .h2 { font-size: clamp(1.625rem, 2.25vw, 2rem); line-height: 1.2; font-weight: 500; }
-.home .story .h2 { margin-top: 0.95em; } /* the letters still level with the top of the W */
+.home main .story .h2 { font-size: clamp(1.75rem, 2.5vw, 2.25rem); line-height: 1.17; font-weight: 500; } /* H2 Title 36 (28 on a phone) */
+.home .story .h2 { margin-top: 0.85em; } /* the letters still level with the top of the W */
