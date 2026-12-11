@@ -35,23 +35,25 @@ const hero = s.hero || s.card_image;
     </div>
   </section>
 
-  {/* Two halves (owner, 3α): the one under the mouse opens to about 70% and shows its
-       text. Destinations block (the big W) removed (owner, Dec 2026). */}
+  {/* The options as cards, in the style of the services page, without Explore (owner, Dec 2026).
+       Destinations block (the big W) removed (owner, Dec 2026). */}
   {s.variations && (
     <section class="section opt-split-wrap" aria-labelledby="opt-title">
       <div class="container">
         <h2 id="opt-title" class="h2 center">{s.variations.heading}</h2>
-        <div class="opt-split">
+        <ul class="svc-grid opt-cards">
           {s.variations.tabs.map((t) => (
-            <article class="opt-half" tabindex="0">
-              <Img name={t.image || s.variations.background} alt="" sizes="(max-width: 768px) 92vw, 70vw" />
-              <div class="opt-half__body">
-                <h3 class="opt-half__title">{t.label.charAt(0) + t.label.slice(1).toLowerCase()}</h3>
-                <p class="opt-half__text">{t.text}</p>
+            <li>
+              <div class="svc-card svc-card--static">
+                <span class="svc-card__media"><Img name={t.image || s.variations.background} alt="" sizes="(max-width: 640px) 92vw, (max-width: 1240px) 46vw, 580px" /></span>
+                <span class="svc-card__body">
+                  <h3 class="svc-card__title">{t.label.charAt(0) + t.label.slice(1).toLowerCase()}</h3>
+                  <p class="svc-card__text">{t.text}</p>
+                </span>
               </div>
-            </article>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   )}

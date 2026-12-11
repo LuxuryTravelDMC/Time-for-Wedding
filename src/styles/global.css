@@ -1754,3 +1754,9 @@ h1, h2, h3, h4 { color: var(--brown); }
 /* Service pages: the title below the photo, not on it, above the slogan (owner) */
 .svc-intro { padding-top: clamp(32px, 4vw, 56px); }
 .svc-intro__h1 { margin: 0 0 0.25em; text-align: center; }
+/* Service pages: the options (e.g. For you / For your guests) as the services page cards, no Explore, not links (owner) */
+.opt-cards { margin-top: clamp(24px, 3vw, 40px); }
+.svc-card--static:hover { transform: none; }
+.svc-card--static:hover .svc-card__media img { transform: none; filter: none; }
+.svc-card--static .svc-card__title { margin: 0; }
+.svc-card--static .svc-card__text { margin-bottom: 0; display: block; -webkit-line-clamp: unset; overflow: visible; }
