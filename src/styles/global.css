@@ -1813,3 +1813,8 @@ html:has(.lightbox.is-open) { background: var(--cream); }
 .dest-title { margin-top: clamp(28px, 3.4vw, 48px); }
 .dest-title .container { margin-top: 0; }
 @media (max-width: 760px) { .dest-hero__img { height: clamp(260px, 58vh, 440px); } }
+/* Destination pages: "Wedding in X" in the centre of the page (owner) */
+.dest-title .container { justify-content: center; }
+.dest-title__h1 { justify-content: center; text-align: center; }
+/* Destination pages, "Weddings in X": no "1–3 / 6" between the arrows (owner) */
+.dest-weddings .carousel__count { display: none; }
