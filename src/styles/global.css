@@ -1798,3 +1798,11 @@ html:has(.lightbox.is-open) { background: var(--cream); }
 /* Destination pages: ceremony cards in 2 columns, the same height in a row, the link at the bottom (owner) */
 .dest-map--nomap .dest-map__item { display: flex; flex-direction: column; }
 .dest-map--nomap .dest-map__item .link-arrow { margin-top: auto; align-self: flex-start; }
+/* Destination pages: "Wedding in Rhodes" as the guide's H1 (STIX Medium 48, terracotta), on one line (owner) */
+.dest-title__h1 { flex-direction: row; flex-wrap: wrap; justify-content: flex-end; gap: 0 0.25em; font-size: clamp(2rem, 3.35vw, 3rem); line-height: 1.15; font-weight: 500; }
+.dest-title__lead, .dest-title__name { font-size: inherit; font-weight: 500; }
+.dest-title .container { margin-top: clamp(-56px, -3vw, -20px); }
+/* the intro text in 2 columns, 1240px, as on the service pages (owner) */
+.dest-intro { max-width: calc(1240px + 2 * var(--gutter)); column-count: 2; column-gap: 56px; text-align: left; }
+.dest-intro > :first-child { margin-top: 0; }
+@media (max-width: 860px) { .dest-intro { column-count: 1; } }

@@ -36,7 +36,7 @@ const title = d.title || `Wedding in ${d.name} | Wedding by Luxury Travel`;
 
   {(d.intro || d.short) && (
     <section class="section section--tight">
-      <div class="container container--narrow prose center lead" data-reveal set:html={d.intro || `<p>${d.short}</p>`} />
+      <div class="container prose lead dest-intro" data-reveal set:html={d.intro || `<p>${d.short}</p>`} />
     </section>
   )}
 
