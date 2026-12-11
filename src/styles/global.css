@@ -1827,3 +1827,7 @@ html:has(.lightbox.is-open) { background: var(--cream); }
 .venue-grid .svc-card__body { background: #fffaf6; }
 /* venue cards without body text (owner): name, ceremonies, Explore */
 .venue-grid .venue-grid__types { margin-bottom: 14px; }
+/* Destination pages: "Choosing Your Venue in X" below the venue cards (owner) */
+.venue-choose { margin-top: clamp(48px, 6vw, 80px); }
+.venue-choose__title { margin: 0 0 0.6em; text-align: center; font-family: var(--font-display); font-weight: 500; font-size: clamp(1.75rem, 2.5vw, 2.25rem); line-height: 1.17; color: var(--brown); }
+.venue-choose .venue-notes { margin-top: 0; }

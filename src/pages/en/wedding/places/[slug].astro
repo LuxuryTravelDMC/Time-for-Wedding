@@ -17,7 +17,10 @@ import { venues, venuesFor, destinations, DEST_NAMES, DESTINATIONS, seo } from '
 export function getStaticPaths() {
   const lists = DESTINATIONS.filter((d) => venuesFor(d).length > 0).map((d) => ({ params: { slug: d }, props: { kind: 'list', dest: d } }));
   const pages = venues.map((v) => ({ params: { slug: v.slug }, props: { kind: 'venue', venue: v } }));
-  return [...lists, ...pages];
+  // the venue-list pages (/en/wedding/places/rhodes …) are no longer built (owner, Dec 2026):
+  // their venues and text are on the destination pages now
+  void lists;
+  return pages;
 }
 const { kind, dest, venue } = Astro.props as any;
 const withVenues = DESTINATIONS.filter((d) => venuesFor(d).length > 0);

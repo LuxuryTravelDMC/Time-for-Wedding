@@ -20,7 +20,7 @@ const weddings = couples.filter((c) => c.destSlug === d.slug).slice(0, 6);
 const cardHref = (c: string) => destCeremony.some((x) => x.destination === d.slug && x.ceremony === c)
   ? `/en/wedding/destinations/${d.slug}/${c}` : `/en/contact?ceremony=${c}&destination=${d.slug}#request`;
 const destVenues = venuesFor(d.slug);
-const hasVenuePage = destVenues.length > 0; // the venue texts live on /en/wedding/places/<dest> when it exists
+const hasVenuePage = destVenues.length > 0;
 const title = d.title || `Wedding in ${d.name} | Wedding by Luxury Travel`;
 ---
 <Base title={title} description={d.description || d.short} image={d.hero || d.image}>
@@ -62,9 +62,13 @@ const title = d.title || `Wedding in ${d.name} | Wedding by Luxury Travel`;
           ))}
         </ul>
       ) : <VenuesByDestination only={d.slug} />}
-      {!hasVenuePage && d.venues_text && (
-        <div class="venue-notes" data-reveal>
-          {d.venues_text.map((t: string) => <p set:html={t} />)}
+      {/* "Choosing your venue" text, moved here from the old venue-list page (owner, Dec 2026) */}
+      {d.venues_text && (
+        <div class="venue-choose">
+          {hasVenuePage && <h3 class="venue-choose__title">Choosing Your Venue in {d.name}</h3>}
+          <div class="venue-notes" data-reveal>
+            {d.venues_text.map((t: string) => <p set:html={t} />)}
+          </div>
         </div>
       )}
     </div>

@@ -36,7 +36,7 @@ const first = (groups.find((g) => g.venues.length > 0) ?? groups[0])?.slug;
           <>
             <VenueList venues={g.venues} label={`Wedding venues in ${g.name}`} desktop="carousel" />
             <p class="center tab-cta">
-              <a class="btn btn--outline" href={`/en/wedding/places/${g.slug}`}>All venues in {g.name} <Icon name="arrow" class="arrow" /></a>
+              <a class="btn btn--outline" href={`/en/wedding/destinations/${g.slug}#venues`}>All venues in {g.name} <Icon name="arrow" class="arrow" /></a>
             </p>
           </>
         ) : (
