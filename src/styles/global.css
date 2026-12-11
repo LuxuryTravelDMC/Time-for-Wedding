@@ -1821,3 +1821,7 @@ html:has(.lightbox.is-open) { background: var(--cream); }
 /* Destination pages: all the venues as cards, like the services page (owner) */
 .venue-grid { margin-top: clamp(24px, 3vw, 40px); }
 .venue-grid__types { display: block; margin-top: 6px; font-size: 0.8125rem; color: var(--ink); }
+/* Destination venues: 3 per row on desktop; the text half in paper #FFFAF6 on the page's cream, so the card shows (owner) */
+@media (min-width: 1025px) { .venue-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+#venues:has(.venue-grid) { background: var(--cream); }
+.venue-grid .svc-card__body { background: #fffaf6; }
