@@ -1806,3 +1806,10 @@ html:has(.lightbox.is-open) { background: var(--cream); }
 .dest-intro { max-width: calc(1240px + 2 * var(--gutter)); column-count: 2; column-gap: 56px; text-align: left; }
 .dest-intro > :first-child { margin-top: 0; }
 @media (max-width: 860px) { .dest-intro { column-count: 1; } }
+/* Destination pages: the photo ends in a straight line, no white slanted edge (owner) */
+.dest-hero__frame { display: none; }
+.dest-hero__img { clip-path: none; height: clamp(320px, 66vh, 680px); }
+.dest-hero { margin-bottom: 0; }
+.dest-title { margin-top: clamp(28px, 3.4vw, 48px); }
+.dest-title .container { margin-top: 0; }
+@media (max-width: 760px) { .dest-hero__img { height: clamp(260px, 58vh, 440px); } }
