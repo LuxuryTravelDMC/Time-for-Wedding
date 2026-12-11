@@ -1890,3 +1890,17 @@ html:has(.lightbox.is-open) { background: var(--cream); }
   .tb__grid { grid-template-columns: minmax(0, 1.035fr) minmax(0, 0.965fr); align-items: center; }
   .tb__text { padding-top: clamp(48px, 6vw, 80px); } /* the band starts this far down the photo: the text centres within the band part */
 }
+/* Testimonials B, owner's Claude Design edits (Dec 2026): white quotation mark (#fffaf6, on every width);
+   on desktop a shorter photo (563 × 606 at 1440), the text block bottom-aligned with the photo,
+   wider spacing (Stories 24 › mark 64 › quote 63 › W 12 › name; arrows 34 below), less sand below. */
+@media (min-width: 861px) {
+  .tb { padding-bottom: clamp(56px, 6.4vw, 92px); }
+  .tb__grid { align-items: end; }
+  .tb__photo { aspect-ratio: 563 / 606; }
+  .tb__text { padding-top: 0; }
+  .tb__kicker { margin-bottom: 24px; }
+  .tb .testimonials__icon { margin-bottom: 46px; } /* + the quote's own 18px top space = 64 */
+  .tb .testimonials__quote { font-size: clamp(1.25rem, 1.74vw, 1.5625rem); } /* 25px at 1440, as in the design */
+  .tb .divider { margin: 55px auto 12px; } /* + 8px below the quote = 63 */
+  .tb .slider-controls { margin-top: 34px; }
+}
