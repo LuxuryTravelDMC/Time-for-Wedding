@@ -66,3 +66,7 @@ export function venueTypes(v: (typeof venuesRaw)[number]): string[] {
 export function plain(html: string) {
   return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 }
+
+// Couple names as shown on the site: "Romina & David" instead of "Romina and David" (owner).
+// The data keeps "and"; only the display changes.
+export const coupleName = (name: string) => name.replace(/\s+and\s+/gi, ' & ');

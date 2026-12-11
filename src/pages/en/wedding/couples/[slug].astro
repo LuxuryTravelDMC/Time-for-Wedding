@@ -12,7 +12,7 @@ import SectionHead from '../../../../components/SectionHead.astro';
 import Lightbox from '../../../../components/Lightbox.astro';
 import Designer from '../../../../components/Designer.astro';
 import images from '../../../../data/images.json';
-import { couples, CEREMONY_NAMES, DEST_NAMES } from '../../../../lib/content';
+import { couples, CEREMONY_NAMES, DEST_NAMES, coupleName } from '../../../../lib/content';
 
 export function getStaticPaths() {
   return couples.map((c) => ({ params: { slug: c.slug }, props: { c } }));
@@ -26,15 +26,15 @@ const cta = `/en/contact?ceremony=${c.ceremony}&destination=${c.destSlug}#reques
 <Base title={c.title || `${c.name} | Wedding by Luxury Travel`} description={c.description || c.story} image={c.photos[0]}>
   {/* no photo slider on top (owner): name, details and the gallery right away, so it is clear there is more to scroll */}
   <section class="title-band">
-    <h1 class="h1">{c.name}</h1>
-    <p class="couple-meta"><span>{CEREMONY_NAMES[c.ceremony]}</span><span>{dest}</span>{c.when && <span>{c.when}</span>}<span>{c.photos.length} photos</span></p>
+    <h1 class="h1">{coupleName(c.name)}</h1>
+    <p class="couple-meta"><span>{CEREMONY_NAMES[c.ceremony]}</span><span>{dest}</span>{c.when && <span>{c.when}</span>}</p>
     {c.story && <><hr class="thin-rule" /><p class="lead">{c.story}</p></>}
     <p style="margin-top:20px"><a class="btn" href={cta}>Plan a Similar Wedding</a></p>
   </section>
 
   <section class="section section--tight couple-gallery">
     <div class="container">
-      <div class="masonry" data-gallery data-gallery-title={c.name} data-gallery-meta={`${CEREMONY_NAMES[c.ceremony]} · ${dest}`}>
+      <div class="masonry" data-gallery data-gallery-title={coupleName(c.name)} data-gallery-meta={`${CEREMONY_NAMES[c.ceremony]} · ${dest}`}>
         {c.photos.map((ph, i) => (
           <button type="button" data-full={big(ph)} aria-label={`Open photo ${i + 1} of ${c.photos.length}`}>
             <Img name={ph} alt={`${c.name}, photo ${i + 1}`} sizes="(max-width: 700px) 92vw, 400px" />
