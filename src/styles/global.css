@@ -1735,3 +1735,7 @@ h1, h2, h3, h4 { color: var(--brown); }
 /* Homepage, "We believe that every love story is unique": H2 Title (STIX Two Text Medium 32, 26 on a phone); colour unchanged (owner) */
 .home main .story .h2 { font-size: clamp(1.75rem, 2.5vw, 2.25rem); line-height: 1.17; font-weight: 500; } /* H2 Title 36 (28 on a phone) */
 .home .story .h2 { margin-top: 0.85em; } /* the letters still level with the top of the W */
+/* Wedding page, "Where to Say I Do": on hover the destination name keeps its terracotta
+   and a thin line grows under it from the centre, as in the menu (owner) */
+.dest-list__item h3 { display: inline-block; padding-bottom: 2px; background: linear-gradient(currentColor, currentColor) 50% 100% / 0 1px no-repeat; transition: background-size 0.3s var(--ease); }
+.dest-list__item:hover h3, .dest-list__item:focus-visible h3 { color: var(--brown); background-size: 100% 1px; }
