@@ -1913,3 +1913,29 @@ html:has(.lightbox.is-open) { background: var(--cream); }
 @media (min-width: 861px) { .tb .testimonials__icon { margin-top: 44px; margin-bottom: 2px; } } /* 24 + 44 = 68; 2 + the quote's 18 = 20 */
 /* "Venues in X" card on destination pages without a venue list: white lower part (owner, Dec 2026) */
 .venue-card--soon { background: #ffffff; }
+
+/* ---------- Spacing between sections, evened out across the site (owner, Dec 2026) ----------
+   One rhythm: a section's content sits --section-space (80px at 1440, 48px on a phone) from the edge of
+   its own background; two sections on the same background are about 1.5 × --section-space apart. */
+/* a prose block's first heading does not add its own top margin to the section padding */
+.prose > :first-child { margin-top: 0; }
+/* the last thing in a section (text, button row) does not add its margin to the bottom padding */
+.section > .container > :last-child, .prose > :last-child { margin-bottom: 0; }
+/* every page title band starts at the same distance under the menu (as the pages that already had it) */
+.page-intro { padding-top: clamp(32px, 4vw, 56px); }
+/* same background after a title band or a band that is not a .section: the space is not doubled */
+.page-intro + .section:not(.section--paper):not(.section--rose),
+.svc-head + .section:not(.section--paper):not(.section--rose),
+.blog-band--1 + .section:not(.section--paper):not(.section--rose) { padding-top: calc(var(--section-space) * 0.5); }
+/* the "tight" sections now use the same space as every other section */
+.section--tight { padding: var(--section-space) 0; }
+.section--tight + .section:not(.section--paper):not(.section--rose) { padding-top: calc(var(--section-space) * 0.5); }
+/* homepage story: the photo has its own space around it, so the section padding is smaller (content still 80px from the next) */
+@media (min-width: 861px) { .section:has(> .container.story) { padding: clamp(24px, 3.4vw, 48px) 0; } }
+/* venue cards after the intro (cream on cream): not doubled */
+.section--tight + #venues:has(.venue-grid) { padding-top: calc(var(--section-space) * 0.5); }
+/* the designer card after a section with another background gets the full space */
+.section--paper + .section.designer, .section--rose + .section.designer, .section--paper + .section:has(> .container > .irina-card) { padding-top: var(--section-space); }
+/* blog article title starts at the same distance under the menu as every other page title */
+.article-head { padding-top: clamp(32px, 4vw, 56px); }
+.story > * > :last-child { margin-bottom: 0; }
