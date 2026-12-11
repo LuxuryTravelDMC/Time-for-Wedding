@@ -66,7 +66,7 @@ const chooseTopics = chooseRest.map((part) => { const [q, a] = part.split('</h3>
       <h2 class="h2" data-reveal>{page.choose_title}</h2>
       <div class="prose choose-text" data-reveal set:html={chooseIntro} />
       {/* the three topics open and close like the FAQ, one at a time (owner, Dec 2026) */}
-      <div class="choose-faq" data-reveal><Faq items={chooseTopics} /></div>
+      <div class="choose-faq" data-reveal><Faq items={chooseTopics} open={false} /></div>
     </div>
   </section>
 
