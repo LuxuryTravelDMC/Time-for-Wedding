@@ -1939,3 +1939,5 @@ html:has(.lightbox.is-open) { background: var(--cream); }
 /* blog article title starts at the same distance under the menu as every other page title */
 .article-head { padding-top: clamp(32px, 4vw, 56px); }
 .story > * > :last-child { margin-bottom: 0; }
+/* the designer card keeps hanging over the footer (the last-child margin reset above must not touch it) */
+main .section > .container > .irina-card:last-child { margin-bottom: calc(-1 * var(--card-ovl)); }

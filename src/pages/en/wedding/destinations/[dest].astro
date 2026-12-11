@@ -6,7 +6,6 @@ import Icon from '../../../../components/Icon.astro';
 import SectionHead from '../../../../components/SectionHead.astro';
 import VenuesByDestination from '../../../../components/VenuesByDestination.astro';
 import WeddingCard from '../../../../components/WeddingCard.astro';
-import Carousel from '../../../../components/Carousel.astro';
 import Designer from '../../../../components/Designer.astro';
 import { destinations, couples, destCeremony, venuesFor, venueTypes, CEREMONY_NAMES } from '../../../../lib/content';
 
@@ -98,13 +97,7 @@ const title = d.title || `Wedding in ${d.name} | Wedding by Luxury Travel`;
     <section class="section section--paper dest-weddings">
       <div class="container">
         <SectionHead title={`Weddings in ${d.name}`} subtitle="Love stories, beautifully brought to life by our team" />
-        {weddings.length === 1 ? (
-          <div class="portfolio-grid"><WeddingCard couple={weddings[0]} /></div>
-        ) : (
-          <Carousel label={`Weddings in ${d.name}`} count={weddings.length} item="weddings">
-            {weddings.map((c) => <WeddingCard couple={c} />)}
-          </Carousel>
-        )}
+        <div class="portfolio-grid">{weddings.slice(0, 3).map((c) => <div data-reveal><WeddingCard couple={c} /></div>)}</div>
         <p class="center" style="margin-top:40px"><a class="btn btn--outline" href={`/en/wedding/portfolio?destination=${d.slug}`}>All weddings in {d.name} <Icon name="arrow" class="arrow" /></a></p>
       </div>
     </section>
