@@ -1751,3 +1751,6 @@ h1, h2, h3, h4 { color: var(--brown); }
 /* Services page: 1 service per row on phones (owner) */
 @media (max-width: 640px) { .svc-grid { grid-template-columns: minmax(0, 1fr); } }
 .svc-card__more { font-weight: 500; letter-spacing: normal; } /* arrow link of the guide: Medium 13, normal spacing */
+/* Service pages: the title below the photo, not on it, above the slogan (owner) */
+.svc-intro { padding-top: clamp(32px, 4vw, 56px); }
+.svc-intro__h1 { margin: 0 0 0.25em; text-align: center; }

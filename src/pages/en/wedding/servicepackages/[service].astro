@@ -25,11 +25,11 @@ const hero = s.hero || s.card_image;
 <Base title={s.title} description={s.description || s.card_text} image={hero}>
   <section class="svc-hero">
     <Img name={hero} alt={s.hero_alt || s.h1} sizes="100vw" priority style={`object-position:${s.hero_pos || '50% 40%'}`} />
-    <div class="svc-hero__tab"><h1 class="h1">{s.h1}</h1></div>
   </section>
 
   <section class="svc-intro">
     <div class="container">
+      <h1 class="h1 svc-intro__h1">{s.h1}</h1>
       {s.intro_title && <p class="svc-intro__title slogan">{s.intro_title}</p>}
       <div class="svc-intro__copy prose" data-reveal set:html={s.intro} />
     </div>
