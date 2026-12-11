@@ -505,7 +505,8 @@ document.querySelectorAll<HTMLElement>('[data-gallery]').forEach((gallery) => {
   box.querySelector('[data-close]')!.addEventListener('click', close);
   box.querySelector('[data-prev]')!.addEventListener('click', () => show(i - 1));
   box.querySelector('[data-next]')!.addEventListener('click', () => show(i + 1));
-  box.addEventListener('click', (e) => { const t = e.target as HTMLElement; if (t === box || t.classList.contains('lightbox__stage')) close(); });
+  // a click anywhere outside the photo (and its buttons) closes the viewer (owner)
+  box.addEventListener('click', (e) => { if (!(e.target as HTMLElement).closest('.lightbox__pic')) close(); });
   document.addEventListener('keydown', (e) => {
     if (!box.classList.contains('is-open')) return;
     if (e.key === 'Escape') close();
