@@ -1911,3 +1911,5 @@ html:has(.lightbox.is-open) { background: var(--cream); }
 /* Testimonials B: on desktop the quotation mark moved down,
    close to the quote (Stories 68 › mark 20 › quote) (owner, Dec 2026). */
 @media (min-width: 861px) { .tb .testimonials__icon { margin-top: 44px; margin-bottom: 2px; } } /* 24 + 44 = 68; 2 + the quote's 18 = 20 */
+/* "Venues in X" card on destination pages without a venue list: white lower part (owner, Dec 2026) */
+.venue-card--soon { background: #ffffff; }
