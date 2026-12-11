@@ -36,7 +36,6 @@ const PAGE = 12;
           </select>
         </label>
         <button class="btn btn--outline" type="button" data-clear hidden>Clear filters</button>
-        <p class="filters__count" aria-live="polite" data-count></p>
       </form>
       <div class="portfolio-grid">
         {couples.map((c, i) => <div data-item data-ceremony={c.ceremony} data-destination={c.destSlug} hidden={i >= PAGE}><WeddingCard couple={c} /></div>)}
@@ -59,7 +58,6 @@ const PAGE = 12;
     const selects = [...root.querySelectorAll<HTMLSelectElement>('[data-filter]')];
     const more = root.querySelector<HTMLButtonElement>('[data-more]')!;
     const clear = root.querySelector<HTMLButtonElement>('[data-clear]')!;
-    const count = root.querySelector<HTMLElement>('[data-count]')!;
     let shown = step;
     const params = new URLSearchParams(location.search);
     const val = (k: string) => selects.find((s) => s.dataset.filter === k)!.value;
@@ -78,7 +76,6 @@ const PAGE = 12;
       more.dataset.mode = canMore ? 'more' : 'less';
       more.textContent = canMore ? 'See more' : 'See less';
       clear.hidden = !f.ceremony && !f.destination;
-      count.textContent = `${hits.length} ${hits.length === 1 ? 'wedding' : 'weddings'}`;
       // smart filter: grey out options that would give no weddings with the other filter
       for (const s of selects) {
         const other = { ...f, [s.dataset.filter!]: '' };
