@@ -1855,3 +1855,5 @@ html:has(.lightbox.is-open) { background: var(--cream); }
   .banner__card { width: min(700px, 50%); }
   .banner__media img { object-position: 100% 50%; } /* the couple to the right, clear of the card (text never on faces) */
 }
+/* Wedding page: the band around Irina's card in the colour of the section above (sand), no white strip (owner) */
+.designer-on-sand { background: var(--sand); }
