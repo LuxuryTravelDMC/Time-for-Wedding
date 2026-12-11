@@ -1904,3 +1904,7 @@ html:has(.lightbox.is-open) { background: var(--cream); }
   .tb .divider { margin: 55px auto 12px; } /* + 8px below the quote = 63 */
   .tb .slider-controls { margin-top: 34px; }
 }
+/* Testimonials B: no W above the names; names in terracotta (owner, Dec 2026). Quote → name 63px on desktop, 24px on a phone. */
+.tb .testimonials__name { color: var(--brown); }
+.tb figcaption { margin-top: 24px; }
+@media (min-width: 861px) { .tb figcaption { margin-top: 55px; } } /* + 8px below the quote = 63 */

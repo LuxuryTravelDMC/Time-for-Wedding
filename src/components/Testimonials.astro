@@ -29,7 +29,6 @@ const items = [
         {items.map((t, i) => (
           <figure class:list={['testimonials__item', { 'is-active': i === 0 }]} data-index={i} aria-roledescription="slide" aria-label={`${i + 1} of ${items.length}`}>
             <blockquote><p class="testimonials__quote">{t.quote}</p></blockquote>
-            <div class="divider"><img src="/img/logos/wlogo.svg" alt="" width="22" height="14" loading="lazy" /></div>
             <figcaption>
               <p class="testimonials__name">{t.names}</p>
               <p class="testimonials__place">{t.place}</p>
