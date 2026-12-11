@@ -1885,3 +1885,8 @@ html:has(.lightbox.is-open) { background: var(--cream); }
   .tb__photo { aspect-ratio: 4 / 3; }
   .tb__text { padding-top: 0; }
 }
+/* Testimonials B: the photo 15% wider; the text block (Stories … arrows) centred in height beside it (owner) */
+@media (min-width: 861px) {
+  .tb__grid { grid-template-columns: minmax(0, 1.035fr) minmax(0, 0.965fr); align-items: center; }
+  .tb__text { padding-top: clamp(48px, 6vw, 80px); } /* the band starts this far down the photo: the text centres within the band part */
+}
