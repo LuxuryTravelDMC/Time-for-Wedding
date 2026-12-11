@@ -6,17 +6,23 @@
 import Icon from './Icon.astro';
 ---
 <div class="lightbox" data-lightbox role="dialog" aria-modal="true" aria-label="Photo viewer">
-  <div class="lightbox__top">
+  {/* Only the photo (owner, Dec 2026): no name, ceremony, W, counter or thumbnails on screen;
+      the arrows and the close button sit inside the photo. The name and counter stay for
+      screen readers only. */}
+  <div class="lightbox__top sr-only">
     <div class="lightbox__title"><p class="lightbox__name" data-lb-title></p><p class="lightbox__meta" data-lb-meta></p></div>
-    <img class="lightbox__logo" src="/img/logos/wlogo.svg" alt="" width="58" height="38" />
-    <button class="lightbox__close" type="button" data-close>Close <Icon name="close" /></button>
   </div>
   <div class="lightbox__stage">
-    <button class="lightbox__nav lightbox__prev" type="button" data-prev aria-label="Previous photo"><Icon name="arrow-left" /></button>
-    <figure class="lightbox__frame"><img src="" alt="" data-lb-img /></figure>
-    <button class="lightbox__nav lightbox__next" type="button" data-next aria-label="Next photo"><Icon name="arrow" /></button>
+    <figure class="lightbox__frame">
+      <div class="lightbox__pic">
+        <img src="" alt="" data-lb-img />
+        <button class="lightbox__close" type="button" data-close aria-label="Close"><Icon name="close" /></button>
+        <button class="lightbox__nav lightbox__prev" type="button" data-prev aria-label="Previous photo"><Icon name="arrow-left" /></button>
+        <button class="lightbox__nav lightbox__next" type="button" data-next aria-label="Next photo"><Icon name="arrow" /></button>
+      </div>
+    </figure>
   </div>
-  <div class="lightbox__bottom">
+  <div class="lightbox__bottom sr-only">
     <p class="lightbox__count" data-count aria-live="polite"></p>
     <div class="lightbox__thumbs" data-thumbs></div>
   </div>

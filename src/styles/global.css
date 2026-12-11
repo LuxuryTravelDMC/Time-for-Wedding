@@ -1763,3 +1763,32 @@ h1, h2, h3, h4 { color: var(--brown); }
 /* Service pages: the options title closer to the text above it (owner) */
 .svc-intro:has(+ .opt-split-wrap) { padding-bottom: 0; }
 .svc-intro + .opt-split-wrap { padding-top: clamp(40px, 4vw, 56px); }
+/* Photo viewer: only the photo, with the arrows and the close button inside it (owner) */
+.lightbox { grid-template-rows: minmax(0, 1fr); }
+.lightbox__thumbs { display: none; }
+.lightbox .lightbox__stage { grid-template-columns: minmax(0, 1fr); padding: clamp(16px, 3vw, 40px); }
+.lightbox .lightbox__frame { padding: 0; }
+.lightbox__pic { position: relative; display: inline-block; max-width: 100%; line-height: 0; }
+.lightbox .lightbox__frame img { display: block; max-width: 100%; max-height: calc(100dvh - 2 * clamp(16px, 3vw, 40px)); outline: none; border-radius: var(--radius-card); }
+.lightbox .lightbox__close, .lightbox .lightbox__nav {
+  position: absolute; z-index: 1; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; gap: 0;
+  border: 0; border-radius: 50%; background: rgba(26, 26, 26, 0.38); color: var(--white); opacity: 1; cursor: pointer;
+  font-size: 0; transition: background 0.25s var(--ease), translate 0.25s var(--ease);
+}
+.lightbox .lightbox__close:hover, .lightbox .lightbox__nav:hover { background: rgba(26, 26, 26, 0.6); color: var(--white); }
+.lightbox .lightbox__close { top: 14px; right: 14px; justify-self: auto; }
+.lightbox .lightbox__close svg { width: 20px; height: 20px; }
+.lightbox .lightbox__nav { top: 50%; bottom: auto; margin-top: -22px; }
+.lightbox .lightbox__nav svg { width: 22px; height: 22px; stroke-width: 1.5; }
+.lightbox .lightbox__prev { left: 14px; right: auto; }
+.lightbox .lightbox__next { right: 14px; left: auto; }
+.lightbox .lightbox__prev:hover { translate: -3px 0; }
+.lightbox .lightbox__next:hover { translate: 3px 0; }
+@media (max-width: 760px) {
+  .lightbox .lightbox__close, .lightbox .lightbox__nav { width: 36px; height: 36px; }
+  .lightbox .lightbox__nav { margin-top: -18px; }
+  .lightbox .lightbox__close { top: 8px; right: 8px; }
+  .lightbox .lightbox__prev { left: 8px; }
+  .lightbox .lightbox__next { right: 8px; }
+  .lightbox .lightbox__nav svg, .lightbox .lightbox__close svg { width: 18px; height: 18px; }
+}
