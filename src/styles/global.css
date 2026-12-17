@@ -2165,3 +2165,16 @@ main .container:not(.container--narrow) { max-width: calc(1240px + 2 * var(--gut
 .place-title .h1 { margin: 0; }
 .place-title .subheading { margin: 0.35em 0 0; }
 .place-title + .section { padding-top: clamp(40px, 5vw, 64px); }
+
+/* ---------- Contrast (Impeccable audit, Dec 2026) ----------
+   Terracotta text under 24px uses the deep terracotta --brown-text #9a4f37 (5.2:1 on cream, 4.8:1 on sand);
+   titles 24px and over keep #b05d41. WCAG AA: 4.5:1 for text under 24px. */
+.types--desktop .types__tab, .types--desktop .types__label { color: var(--brown-text); }
+.map__pin span, .map__pin:hover span { color: var(--brown-text); }
+.tb .testimonials__name { color: var(--brown-text); }
+@media (max-width: 860px) { .tb .testimonials__quote { color: var(--brown-text); } }
+.faq__item summary, .faq summary, details > summary { color: var(--brown-text); }
+.kicker a, .kicker a:hover { color: inherit; }
+.article-head .kicker, .article-head .kicker a { color: var(--brown-text); }
+@media (max-width: 860px) { .prose h2, .prose .h2 { color: var(--brown-text); } } /* these titles drop under 24px on phones */
+.blog-hero .kicker { color: var(--white); } /* on the photo: white, as every text on photos (peach was ~2:1 there) */
