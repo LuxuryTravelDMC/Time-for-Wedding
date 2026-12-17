@@ -2018,3 +2018,10 @@ main .section > .container > .irina-card:last-child { margin-bottom: calc(-1 * v
 /* Where to Say "I Do" on /en/wedding: the panels 1/5 shorter than on the Destinations page (owner, Dec 2026) */
 .book--short { height: min(57.6vh, 496px); }
 @media (max-width: 860px) { .book--short { height: auto; } .book--short .book__panel.is-active { height: 336px; } }
+/* Wedding types, more compact (owner, Dec 2026): 1240 wide, the text takes 2/3 and the line drawing 1/3,
+   so the text runs in fewer lines and the open card is lower */
+.wtypes-wrap { max-width: calc(1240px + 2 * var(--gutter)); }
+.wtype__panel { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); padding: clamp(28px, 3.4vw, 48px) clamp(28px, 4vw, 58px); }
+.wtype__title { margin-bottom: 0.45em; }
+.wtype__text p { margin-bottom: 22px; }
+@media (max-width: 760px) { .wtype__panel { grid-template-columns: minmax(0, 1fr); } }
