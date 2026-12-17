@@ -2086,11 +2086,15 @@ main .cdest__sub { line-height: 1.3; }
 }
 /* Homepage wedding types (desktop tabs): paper #fffaf6, peach #ecc4a7 on hover, as the open one (owner, Dec 2026) */
 .types--desktop .types__nav { background: var(--paper); }
-/* names in Open Sans SemiBold 14; no colour on the box: the chosen name is underlined like the menu
-   titles (1px line growing from the middle), also on hover (owner, Dec 2026) */
+/* Wedding type names as a plain list on the page (owner, Dec 2026): no boxes, no arrows, no underline;
+   peach dividers between them. Open Sans 14: Regular, the chosen one SemiBold. */
+.types--desktop { background: transparent; box-shadow: none; border-radius: 0; overflow: visible; column-gap: clamp(28px, 3vw, 48px); grid-template-columns: 220px 1fr; }
+.types--desktop .types__nav { background: transparent; justify-content: center; }
+.types--desktop .types__stage { border-radius: 20px; overflow: hidden; }
 .types--desktop .types__tab, .types--desktop .types__tab:hover, .types--desktop .types__tab[aria-selected="true"] { background: transparent; }
-.types--desktop .types__tab { font-family: var(--font-body); font-style: normal; font-weight: 600; font-size: 0.875rem; line-height: 1.3; }
-.types--desktop .types__label { position: relative; padding: 4px 0; }
-.types--desktop .types__label::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: currentColor; transform: scaleX(0); transition: transform 0.3s var(--ease); }
-.types--desktop .types__tab:hover .types__label::after, .types--desktop .types__tab[aria-selected="true"] .types__label::after { transform: scaleX(1); }
+.types--desktop .types__tab { flex: 0 0 auto; padding: 22px 0; border-bottom: 1px solid var(--peach);
+  font-family: var(--font-body); font-style: normal; font-weight: 400; font-size: 0.875rem; line-height: 1.3; letter-spacing: 0.02em; }
+.types--desktop .types__tab:last-child { border-bottom: 0; }
+.types--desktop .types__tab[aria-selected="true"] { font-weight: 600; }
+.types--desktop .types__tab svg { display: none; }
 .types--desktop .types__tab:hover svg { opacity: 1; }
