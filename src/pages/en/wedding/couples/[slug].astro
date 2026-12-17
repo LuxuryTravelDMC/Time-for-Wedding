@@ -29,7 +29,7 @@ const cta = `/en/contact?ceremony=${c.ceremony}&destination=${c.destSlug}#reques
     <h1 class="h1">{coupleName(c.name)}</h1>
     <p class="couple-meta"><span>{CEREMONY_NAMES[c.ceremony]}</span><span>{dest}</span>{c.when && <span>{c.when}</span>}</p>
     {c.story && <><hr class="thin-rule" /><p class="lead">{c.story}</p></>}
-    <p style="margin-top:20px"><a class="btn" href={cta}>Plan a Similar Wedding</a></p>
+    <p class="card-cta"><a class="btn" href={cta}>Plan a Similar Wedding</a></p>
   </section>
 
   <section class="section section--tight couple-gallery">
@@ -49,7 +49,7 @@ const cta = `/en/contact?ceremony=${c.ceremony}&destination=${c.destSlug}#reques
       <div class="container">
         <SectionHead title="More Love Stories" />
         <div class="portfolio-grid">{related.map((r) => <WeddingCard couple={r} />)}</div>
-        <p class="center" style="margin-top:36px"><a class="btn btn--outline" href="/en/wedding/portfolio">Back to the portfolio <Icon name="arrow" class="arrow" /></a></p>
+        <p class="center section-cta"><a class="btn btn--outline" href="/en/wedding/portfolio">Back to the portfolio <Icon name="arrow" class="arrow" /></a></p>
       </div>
     </section>
   )}

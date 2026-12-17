@@ -2227,3 +2227,66 @@ p, li, dd { text-wrap: pretty; }
 
 /* Section titles (H2) take the one H2 style, 32/26 (h2-title and h3-card merged, owner Dec 2026); only the page's H1 is 48/32, so it stands out (owner, Dec 2026) */
 main h2.h2, main .h2:not(h1), main .blog-band__title, .home main .section-head .h2, .home main .story .h2 { font-size: clamp(26px, 23.7714px + 0.57143vw, 32px); line-height: 1.15; }
+
+/* ---------- Layout (Impeccable, Dec 2026): one spacing scale ----------
+   Scale 4 · 8 · 12 · 16 · 24 · 32 · 48 · 64 · 80. Roles (desktop / phone), values in between grow with the screen.
+   #main in front so these win over the older per-page rules. */
+:root {
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px; --sp-7: 48px; --sp-8: 64px; --sp-9: 80px;
+  --sp-section: clamp(48px, 36.1143px + 3.04762vw, 80px);  /* section top and bottom 80 / 48 */
+  --sp-tight: clamp(32px, 26.0571px + 1.52381vw, 48px);    /* tight sections (page intros, title bands, stats, blog bands) and same-ground neighbours 48 / 32 */
+  --sp-head: clamp(32px, 26.0571px + 1.52381vw, 48px);     /* section title block -> content, content -> closing button 48 / 32 */
+  --sp-sub: clamp(8px, 6.5143px + 0.38095vw, 12px);       /* title -> subtitle or text 12 / 8 */
+  --sp-action: clamp(16px, 13.0286px + 0.76190vw, 24px);   /* text -> link or button inside a card 24 / 16 */
+  --sp-card-lg: clamp(24px, 15.0857px + 2.28571vw, 48px);  /* padding of large cards 48 / 24 */
+  --sp-cols: clamp(32px, 26.0571px + 1.52381vw, 48px);     /* gap between columns 48 / 32 */
+  --section-space: var(--sp-section);
+}
+/* sections */
+.section:not(.section--paper):not(.section--rose) + .section:not(.section--paper):not(.section--rose),
+.section.designer, .page-intro + .section:not(.section--paper):not(.section--rose),
+.svc-head + .section:not(.section--paper):not(.section--rose),
+.blog-band--1 + .section:not(.section--paper):not(.section--rose), .portfolio-outro { padding-top: var(--sp-tight); }
+.portfolio-outro { padding-bottom: var(--sp-tight); }
+#main :is(.page-intro, .title-band, .svc-head, .svc-intro, .about-stats, .blog-band) { padding-top: var(--sp-tight); padding-bottom: var(--sp-tight); }
+#main .place-title { padding-top: var(--sp-tight); }
+#main .place-title + .section { padding-top: var(--sp-tight); }
+#main .testimonials.tb { padding-bottom: var(--sp-section); }
+#main .opt-split-wrap { padding-top: var(--sp-section); }
+#venues { padding-bottom: var(--sp-6); }
+/* title -> subtitle / text: 12 / 8 */
+#main :is(h1, h2, h3, h4, .h1, .h2, .h3):has(+ :is(p, ul, ol, dl, .subheading, .slogan, .lead, .intro, .intro-frame)) { margin-bottom: var(--sp-sub); }
+#main :is(h1, h2, h3, h4, .h1, .h2, .h3) + :is(p, ul, ol, dl, .subheading, .slogan, .lead, .intro, .intro-frame) { margin-top: 0; }
+#main :is(.blog-card__title, .svc-card__title, .wedding-card__name) + :is(.blog-card__text, .svc-card__text, .wedding-card__meta) { margin-top: var(--sp-sub); }
+/* section title block -> content, content -> closing button: 48 / 32 */
+#main .section-head { margin-bottom: var(--sp-head); }
+#main .section-head > :last-child { margin-bottom: 0; }
+#main h2.h2.center:has(+ :is(.article-grid, .portfolio-grid, .services-grid, .venue-grid)) { margin-bottom: var(--sp-head); }
+#main .section-cta { margin-top: var(--sp-head); margin-bottom: 0; }
+/* paragraphs: 16 */
+#main :is(p, ul, ol):has(+ :is(p, ul, ol)) { margin-bottom: var(--sp-4); }
+#main :is(p, ul, ol) + :is(p, ul, ol) { margin-top: 0; }
+/* inside cards: photo -> title 16, text -> link or button 24 / 16 */
+#main :is(.blog-card__media, .irina-card__photo) { margin-bottom: var(--sp-4); }
+#main .blog-card__media { margin: calc(-1 * var(--sp-5)) calc(-1 * var(--sp-5)) var(--sp-4); } /* photo to the card edges with the 24 padding */
+#main :is(.blog-card__media, .irina-card__photo) + * { margin-top: 0; }
+#main :is(p, .photo-card__text, .book__text, .irina-card__text):not(:is(.venue-card, .article-card, .dest-map__item, .types--swipe, .svc-card) *):has(+ :is(.btn, .link-arrow)) { margin-bottom: 0; }
+/* cards whose link sits at the bottom (margin-top: auto): at least 24 / 16 above it */
+#main :is(.venue-card, .article-card, .dest-map__item, .types--swipe, .svc-card) :is(p, span):has(+ :is(.btn, .link-arrow, .svc-card__more)) { margin-bottom: var(--sp-action); }
+#main .contact-list:has(+ .link-arrow) { margin-bottom: var(--sp-action); }
+#main :is(p, .photo-card__text, .book__text, .irina-card__text) + :is(.btn, .link-arrow):not(:is(.venue-card, .article-card, .dest-map__item, .types--swipe) *) { margin-top: var(--sp-action); }
+#main .card-cta { margin-top: var(--sp-action); }
+/* card padding: small 24, large 48 / 24 */
+#main :is(.article-card__body, .wedding-card__body, .svc-card__body, .info-card) { padding: var(--sp-5); }
+#main :is(.irina-card, .book__body, .contact-intro__card, .about-tile__text, .types__overlay) { padding: var(--sp-card-lg); }
+#main .types--art .types__panel { padding: var(--sp-card-lg); }
+/* gaps: between cards 24, between columns 48 / 32 */
+#main :is(.portfolio-grid, .services-grid, .services-grid__rows, .blog-row__track, .carousel__track) { gap: var(--sp-5); }
+#main :is(.split, .art-plan__cols, .venue-notes, .tb__grid) { column-gap: var(--sp-cols); }
+#main .dest-intro { column-gap: var(--sp-cols); }
+
+#main :is(.services-grid__row, .venue-grid, .contact-cards) { gap: var(--sp-5); }
+#main :is(.steps-list) { gap: var(--sp-5); }
+#main a.blog-card { padding: var(--sp-5); }
+#main .dest-about { padding-top: var(--sp-section); padding-bottom: var(--sp-tight); }
+#main .portfolio-top { padding-top: var(--sp-tight); padding-bottom: var(--sp-tight); }

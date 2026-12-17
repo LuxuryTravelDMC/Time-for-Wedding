@@ -98,7 +98,7 @@ const title = d.title || `Wedding in ${d.name} | Wedding by Luxury Travel`;
       <div class="container">
         <SectionHead title={`Weddings in ${d.name}`} subtitle="Love stories, beautifully brought to life by our team" />
         <div class="portfolio-grid">{weddings.slice(0, 3).map((c) => <div data-reveal><WeddingCard couple={c} /></div>)}</div>
-        <p class="center" style="margin-top:40px"><a class="btn btn--outline" href={`/en/wedding/portfolio?destination=${d.slug}`}>All weddings in {d.name} <Icon name="arrow" class="arrow" /></a></p>
+        <p class="center section-cta"><a class="btn btn--outline" href={`/en/wedding/portfolio?destination=${d.slug}`}>All weddings in {d.name} <Icon name="arrow" class="arrow" /></a></p>
       </div>
     </section>
   )}
