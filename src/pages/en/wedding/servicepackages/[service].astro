@@ -22,7 +22,7 @@ const { s } = Astro.props;
 
 const hero = s.hero || s.card_image;
 ---
-<Base title={s.title} description={s.description || s.card_text} image={hero}>
+<Base title={s.title} description={s.description || s.card_text} image={hero} pageClass="svc-page">
   <section class="svc-hero">
     <Img name={hero} alt={s.hero_alt || s.h1} sizes="100vw" priority style={`object-position:${s.hero_pos || '50% 40%'}`} />
   </section>

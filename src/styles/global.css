@@ -2149,3 +2149,5 @@ main .cdest__sub { line-height: 1.3; }
 .container:has(> .masonry[data-gallery]) { max-width: calc(1240px + 2 * var(--gutter)); }
 /* Services page: the service cards 1240 wide (owner, Dec 2026) */
 .svc-grid-wrap > .container { max-width: calc(1240px + 2 * var(--gutter)); }
+/* every service page: text, options and "More for Your Wedding" 1240 wide (owner, Dec 2026) */
+.svc-page main .container:not(.container--narrow) { max-width: calc(1240px + 2 * var(--gutter)); }
