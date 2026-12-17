@@ -2086,5 +2086,5 @@ main .cdest__sub { line-height: 1.3; }
 }
 /* Homepage wedding types (desktop tabs): paper #fffaf6, peach #ecc4a7 on hover, as the open one (owner, Dec 2026) */
 .types--desktop .types__nav { background: var(--paper); }
-.types--desktop .types__tab:hover, .types--desktop .types__tab[aria-selected="true"] { background: var(--peach); }
+.types--desktop .types__tab:hover, .types--desktop .types__tab[aria-selected="true"] { background: var(--sand, #f5e5d9); } /* sand instead of peach (owner) */
 .types--desktop .types__tab:hover svg { opacity: 1; }
