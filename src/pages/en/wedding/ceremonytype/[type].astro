@@ -34,9 +34,8 @@ const label = c.h1.replace(/ in Greece$/i, '');
     )}
   </section>
 
-  {/* Civil only (owner, Dec 2026): the destinations in the panel design of "Where to Say I Do"
-      on /en/wedding; the other ceremonies keep the tabs */}
-  {dests.length > 0 && c.ceremony === 'official' && (
+  {/* Every ceremony (owner, Dec 2026): the destinations in the panel design of "Where to Say I Do" on /en/wedding */}
+  {dests.length > 0 && (
     <section class="section">
       <div class="container dest-book-wrap">
         <SectionHead title={c.dest_title} subtitle={c.dest_subtitle || undefined} />
@@ -58,31 +57,6 @@ const label = c.h1.replace(/ in Greece$/i, '');
     </section>
   )}
 
-  {dests.length > 0 && c.ceremony !== 'official' && (
-    <section class="section">
-      <div class="container">
-        <SectionHead title={c.dest_title} subtitle={c.dest_subtitle} />
-        <div data-tabs>
-          <div class="pills" role="tablist" aria-label="Destination">
-            {dests.map((d) => <button class="pill" type="button" role="tab" data-tab={d.destination} aria-selected={String(d.destination === first)} tabindex={d.destination === first ? 0 : -1}>{DEST_NAMES[d.destination]}</button>)}
-          </div>
-          {dests.map((d) => (
-            <div data-tab-panel={d.destination} role="tabpanel" hidden={d.destination !== first}>
-              <div class="teaser">
-                <div class="teaser__media">{d.image && <Img name={d.image} alt={`${label} in ${DEST_NAMES[d.destination]}`} sizes="(max-width: 760px) 100vw, 520px" />}</div>
-                <div class="teaser__body">
-                  <p class="kicker">{label} in</p>
-                  <h3 class="h3">{DEST_NAMES[d.destination]}</h3>
-                  <p>{d.text}</p>
-                  <a class="link-arrow" href={`/en/wedding/destinations/${d.destination}/${c.ceremony}`}>Explore <Icon name="arrow" class="arrow" /></a>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  )}
 
   {c.planning.length > 0 && (
     <section class="section section--paper">
