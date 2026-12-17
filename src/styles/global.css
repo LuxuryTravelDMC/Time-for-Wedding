@@ -2135,3 +2135,5 @@ main .cdest__sub { line-height: 1.3; }
 /* contact: the two cards 1240 wide together (owner, Dec 2026) */
 .contact-intro .container { max-width: calc(1240px + 2 * var(--gutter)); }
 .contact-cards { max-width: 1240px; margin-left: auto; margin-right: auto; }
+/* About: numbers and "How … Began / What Guides Us" 1240 wide (owner, Dec 2026) */
+.about-wide { max-width: calc(1240px + 2 * var(--gutter)); }
