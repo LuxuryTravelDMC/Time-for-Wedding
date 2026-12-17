@@ -113,9 +113,9 @@ const ess = venue ? Object.entries(venue.essentials as Record<string, string | s
         <section class="section">
           <div class="container">
             <SectionHead title={`More Venues in ${DEST_NAMES[venue.destination]}`} />
-            {/* the venue cards of the destination pages (owner, Dec 2026) */}
+            {/* the venue cards of the destination pages, every other venue of the destination (owner, Dec 2026) */}
             <ul class="svc-grid venue-grid">
-              {venuesFor(venue.destination).filter((v) => v.slug !== venue.slug).slice(0, 3).map((v) => (
+              {venuesFor(venue.destination).filter((v) => v.slug !== venue.slug).map((v) => (
                 <li>
                   <a class="svc-card" href={`/en/wedding/places/${v.slug}`}>
                     <span class="svc-card__media"><Img name={v.photos[0]} alt={v.name} sizes="(max-width: 640px) 92vw, (max-width: 1240px) 46vw, 400px" /></span>
