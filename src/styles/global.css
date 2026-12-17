@@ -2290,3 +2290,6 @@ main h2.h2, main .h2:not(h1), main .blog-band__title, .home main .section-head .
 #main a.blog-card { padding: var(--sp-5); }
 #main .dest-about { padding-top: var(--sp-section); padding-bottom: var(--sp-tight); }
 #main .portfolio-top { padding-top: var(--sp-tight); padding-bottom: var(--sp-tight); }
+/* Destinations, "How to Choose…": title, text and topics in one centred 600px column; title centred (owner, Dec 2026) */
+#main #how-to-choose .container--narrow > * { max-width: 600px; margin-inline: auto; }
+#main #how-to-choose .h2 { text-align: center; }
