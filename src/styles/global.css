@@ -2061,3 +2061,19 @@ main .section > .container > .irina-card:last-child { margin-bottom: calc(-1 * v
   .types__swipe-ctrl .slider-arrow { width: 40px; height: 40px; border-color: var(--brown); color: var(--brown); }
   .types__swipe-ctrl .carousel__count { min-width: 4.5em; }
 }
+
+/* Body text line spacing 1.2 everywhere (owner, Dec 2026; was 1.5). One value, --lh-body. */
+:root { --lh-body: 1.2; }
+body { line-height: var(--lh-body); }
+.lead, .intro, p.intro, .prose p, .prose li, .info-card p, .dest-map__item p, .article-card__body p, .teaser__body p,
+.venue-notes p, .svc-card__text, .blog-card__text, .ctypes__panel p, .path__row p, .banner__card p,
+.svc-intro__copy p, .svc-more__text p:not(.slogan), .contact-intro__card p, .title-band .lead, .faq__item p, .faq__item li,
+.dest-list__item p, .home main .lead, .home main .irina-card__text, .home main .types__overlay p, .types__overlay p,
+.art-plan__cols p, .cdest__text, .wtype__text p, .irina-card__text, .book__text, main li, main p { line-height: var(--lh-body); }
+/* ...but the other styles keep their own spacing: subtitle 1.35, small/kicker 1.55, quote 1.5, names 1.35 */
+main .subheading, main .slogan, main .hero__slogan, main .intro-frame__text, main .about-hero__intro, main .svc-intro__title { line-height: 1.35; }
+main .kicker, main .couple-meta, main .venue-card__types, main .testimonials__place, main .tb__kicker { line-height: 1.55; }
+main .testimonials__quote { line-height: 1.5; }
+main .testimonials__name { line-height: 1.35; }
+main .cdest__sub { line-height: 1.3; }
+.prose p.intro, .container p.intro, main p.intro, main .photo-card__text { line-height: var(--lh-body); }
