@@ -2224,3 +2224,6 @@ p, li, dd { text-wrap: pretty; }
 .prose > :is(p, ul, ol, dl, blockquote, h2, h3, h4), .lead:not(.container), p.intro { max-width: 600px; }
 :is(.container.prose, .container--narrow > .prose, .container--narrow.prose) > :is(p, ul, ol, dl, blockquote, h2, h3, h4) { margin-inline: auto; }
 .lead:not(.container), .center p.intro { margin-inline: auto; }
+
+/* Section titles (H2) are H2 Title 36/28; only the page's H1 is 48/32, so it stands out (owner, Dec 2026) */
+main h2.h2, main .h2:not(h1), main .blog-band__title, .home main .section-head .h2, .home main .story .h2 { font-size: clamp(28px, 25.0286px + 0.76190vw, 36px); line-height: 1.15; }
