@@ -2132,3 +2132,6 @@ main .cdest__sub { line-height: 1.3; }
 @media (max-width: 860px) { .about-tiles { padding: 48px var(--gutter); } }
 /* menu bar: logo to button 1240px wide, as the page content (owner, Dec 2026) */
 .site-header__inner { max-width: calc(1240px + 2 * var(--gutter)); }
+/* contact: the two cards 1240 wide together (owner, Dec 2026) */
+.contact-intro .container { max-width: calc(1240px + 2 * var(--gutter)); }
+.contact-cards { max-width: 1240px; margin-left: auto; margin-right: auto; }
