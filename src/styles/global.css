@@ -2178,3 +2178,14 @@ main .container:not(.container--narrow) { max-width: calc(1240px + 2 * var(--gut
 .article-head .kicker, .article-head .kicker a { color: var(--brown-text); }
 @media (max-width: 860px) { .prose h2, .prose .h2 { color: var(--brown-text); } } /* these titles drop under 24px on phones */
 .blog-hero .kicker { color: var(--white); } /* on the photo: white, as every text on photos (peach was ~2:1 there) */
+
+/* ---------- Layout consistency (Impeccable layout, Dec 2026) ---------- */
+/* every carousel: arrows with "1 / n" between them */
+.blog-row__nav { align-items: center; }
+/* Wedding in Greece, desktop: the homepage list on the left, the open ceremony as a paper card
+   with title, text and button | the line drawing (in place of the homepage photo) */
+.types--art .types__stage { background: var(--paper); min-height: 0; display: grid; }
+/* all four in one grid cell: the card keeps the height of the longest text, nothing jumps */
+.types--art .types__panel { position: relative; inset: auto; grid-area: 1 / 1; }
+.types--art .types__panel { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 3fr); gap: clamp(32px, 4vw, 48px); align-items: center; padding: clamp(28px, 4vw, 58px); }
+.types--art .types__art-text p { margin: 0 0 28px; }

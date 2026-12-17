@@ -12,7 +12,7 @@ const items = [
 ---
 {/* Design B (owner, Dec 2026): a sand band, the photo on the left rising above it, the quote on
     the right in STIX italic under the quotation mark; the couple's name as before (W, name, country);
-    the original arrows and dots. */}
+    the arrows and a "1 / n" count, like every carousel. */}
 <section class="testimonials tb" aria-roledescription="carousel" aria-label="Testimonials" data-slider data-interval="7000">
   <div class="container tb__grid">
     <div class="tb__photo">
@@ -38,7 +38,7 @@ const items = [
       </div>
       <div class="slider-controls">
         <button class="slider-arrow" type="button" data-prev aria-label="Previous testimonial"><Icon name="arrow-left" /></button>
-        <div class="slider-dots">{items.map((_, i) => <button type="button" data-dot aria-label={`Testimonial ${i + 1}`}></button>)}</div>
+        <span class="carousel__count" data-slide-count aria-hidden="true">1 / {items.length}</span>
         <button class="slider-arrow" type="button" data-next aria-label="Next testimonial"><Icon name="arrow" /></button>
       </div>
     </div>

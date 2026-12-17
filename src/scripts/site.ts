@@ -592,9 +592,13 @@ document.querySelectorAll<HTMLElement>('[data-row]').forEach((row) => {
   const track = row.querySelector<HTMLElement>('[data-row-track]')!;
   const prev = row.querySelector<HTMLButtonElement>('[data-row-prev]')!;
   const next = row.querySelector<HTMLButtonElement>('[data-row-next]')!;
+  const count = row.querySelector<HTMLElement>('[data-row-count]');
+  const total = track.children.length;
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const ms = still ? 0 : 450;
   let busy = false;
+  // "1 / n": the number of the card that is first in the row now
+  const showCount = () => { if (count) count.textContent = `${(track.firstElementChild as HTMLElement).dataset.i} / ${total}`; };
   const step = () => (track.firstElementChild as HTMLElement).offsetWidth + parseFloat(getComputedStyle(track).columnGap || '0');
   const slide = (from: number, to: number, done: () => void) => {
     track.style.transition = 'none';
@@ -602,7 +606,7 @@ document.querySelectorAll<HTMLElement>('[data-row]').forEach((row) => {
     void track.offsetWidth;
     track.style.transition = ms ? `transform ${ms}ms cubic-bezier(0.22, 0.61, 0.36, 1)` : 'none';
     track.style.transform = `translateX(${to}px)`;
-    window.setTimeout(() => { done(); track.style.transition = 'none'; track.style.transform = ''; busy = false; }, ms + 20);
+    window.setTimeout(() => { done(); track.style.transition = 'none'; track.style.transform = ''; busy = false; showCount(); }, ms + 20);
   };
   next.addEventListener('click', () => {
     if (busy) return; busy = true;

@@ -17,6 +17,16 @@ const s = seo['/en/wedding'];
 // The proposal used to link to the request form; it has its own page.
 const shapeHref = (sh: { shape: string; href: string }) => (sh.shape === 'proposal' ? '/en/wedding/ceremonytype/proposal' : sh.href);
 const list = destinations.filter((d) => d.short);
+const types = shapes.map((sh) => {
+  const name = sh.title.replace(' in Greece', '');
+  return { key: sh.shape, bar: name, title: sh.title, text: sh.text, href: shapeHref(sh), button: `Explore ${name}` };
+});
+// line drawings of the ceremonies, and how far to move each so its figures sit in the middle (as in WeddingTypes)
+const art: Record<string, string> = {
+  civil: 'wedding/shapes-civil-wedding.svg', symbolic: 'wedding/shapes-symbolic-wedding.svg',
+  church: 'wedding/shapes-church-wedding.svg', proposal: 'wedding/shapes-wedding-proposal.svg',
+};
+const shift: Record<string, number> = { civil: -3.3, symbolic: 0.1, church: 4, proposal: 1.2 };
 // How we work, in 4 steps (owner). Every step comes from the FAQ answers 3, 4, 5, 6 and 9.
 const steps = [
   { n: '01', title: 'Tell us your plans', text: 'Share your preferred destination, wedding type and date through our request form or by email. Ideally around a year ahead, or at least four to six months before.' },
@@ -42,10 +52,32 @@ const steps = [
        Clicking another bar opens it and closes the one that was open. -->
   <section class="section" aria-label="Wedding ceremonies">
     <div class="container wtypes-wrap">
-      <WeddingTypes items={shapes.map((sh) => {
-        const name = sh.title.replace(' in Greece', '');
-        return { key: sh.shape, bar: name, title: sh.title, text: sh.text, href: shapeHref(sh), button: `Explore ${name}` };
-      })} />
+      <!-- Desktop (owner, Dec 2026): the same list as the homepage, with the line drawing in place of the photo -->
+      <div class="types types--desktop types--art" data-tabs data-active-class="is-active">
+        <div class="types__nav" role="tablist" aria-label="Wedding ceremony types">
+          {types.map((t, i) => (
+            <button class="types__tab" type="button" role="tab" data-tab={t.key} aria-selected={String(i === 0)} tabindex={i === 0 ? 0 : -1}>
+              <span class="types__label">{t.bar}</span><Icon name="arrow" />
+            </button>
+          ))}
+        </div>
+        <div class="types__stage">
+          {types.map((t, i) => (
+            <article class:list={['types__panel', { 'is-active': i === 0 }]} data-tab-panel={t.key} role="tabpanel">
+              <div class="types__art-text">
+                <h2 class="wtype__title">{t.title}</h2>
+                <p>{t.text}</p>
+                <a class="btn" href={t.href}>{t.button} <Icon name="arrow" class="arrow" /></a>
+              </div>
+              <div class="wtype__art"><img src={`/img/${art[t.key]}`} style={`--shift:${shift[t.key] ?? 0}%`} alt="" width="3264" height="556" loading="lazy" /></div>
+            </article>
+          ))}
+        </div>
+      </div>
+      <!-- Phones: the bars -->
+      <div class="types-mobile">
+        <WeddingTypes items={types} />
+      </div>
     </div>
   </section>
 
