@@ -2197,3 +2197,4 @@ main .container:not(.container--narrow) { max-width: calc(1240px + 2 * var(--gut
 .site-footer { --text-accent: var(--brown); --brown-text: #9a4f37; }
 /* every "1 / n" count (carousels, testimonials, blog rows, photo viewer) in brick, like the text (owner, Dec 2026) */
 .carousel__count, .lightbox__count, .lightbox__count span { color: var(--brick); }
+.form__actions { margin-top: 32px; } /* the fee notice above it was removed (owner, Dec 2026) */
