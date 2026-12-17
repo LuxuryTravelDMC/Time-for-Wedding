@@ -701,3 +701,18 @@ document.querySelectorAll<HTMLElement>('[data-wtypes]').forEach((root) => {
     });
   });
 });
+
+// ---------- Homepage wedding types on phones ([data-types-swipe]): cards in a row to swipe ----------
+document.querySelectorAll<HTMLElement>('[data-types-swipe]').forEach((root) => {
+  const stage = root.querySelector<HTMLElement>('.types__stage');
+  const count = root.querySelector<HTMLElement>('[data-types-count]');
+  if (!stage) return;
+  const cards = [...stage.querySelectorAll<HTMLElement>('.types__panel')];
+  const step = () => (cards[1] ? cards[1].offsetLeft - cards[0].offsetLeft : stage.clientWidth);
+  const current = () => Math.round(stage.scrollLeft / step());
+  const update = () => { if (count) count.textContent = `${Math.min(current(), cards.length - 1) + 1} / ${cards.length}`; };
+  stage.addEventListener('scroll', update, { passive: true });
+  const go = (d: number) => stage.scrollTo({ left: (current() + d) * step(), behavior: reduceMotion ? 'auto' : 'smooth' });
+  root.querySelector('[data-types-prev]')?.addEventListener('click', () => go(-1));
+  root.querySelector('[data-types-next]')?.addEventListener('click', () => go(1));
+});

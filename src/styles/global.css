@@ -2034,3 +2034,25 @@ main .section > .container > .irina-card:last-child { margin-bottom: calc(-1 * v
   .wtype__panel:has(.wtype__photo) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .wtype__photo { aspect-ratio: auto; height: clamp(260px, 24vw, 346px); }
 }
+
+/* ---------- Homepage wedding types on phones: option A (owner, Dec 2026) ----------
+   One card per ceremony (photo, title, text, Explore) in a row to swipe, the next card peeking in
+   at the edge; arrows and a 1 / 4 count below. Desktop keeps the tabs. */
+.types__swipe-ctrl { display: none; }
+@media (max-width: 860px) {
+  .types--swipe { display: block; background: none; border-radius: 0; box-shadow: none; overflow: visible; }
+  .types--swipe .types__nav { display: none; }
+  .types--swipe .types__stage { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+    margin: 0 calc(-1 * var(--gutter)); padding: 0 var(--gutter); scroll-padding: 0 var(--gutter); overscroll-behavior-x: contain; }
+  .types--swipe .types__stage::-webkit-scrollbar { display: none; }
+  .types--swipe .types__panel { display: flex; flex-direction: column; flex: 0 0 82%; position: relative; inset: auto; opacity: 1; visibility: visible;
+    scroll-snap-align: start; background: var(--paper); border-radius: var(--radius-card); overflow: hidden; transition: none; }
+  .types--swipe .types__panel > img { height: auto; aspect-ratio: 4 / 3; flex: none; }
+  .types--swipe .types__overlay { position: static; flex: 1; display: flex; flex-direction: column; justify-content: flex-start; background: none; color: var(--ink); padding: 18px 18px 22px; }
+  .types--swipe .types__overlay h3 { color: var(--brown); font-style: normal; font-size: 1.5rem; margin: 0 0 8px; }
+  .types--swipe .types__overlay p { color: var(--ink); margin: 0 0 14px; }
+  .types--swipe .types__overlay .link-arrow { color: var(--brown); margin-top: auto; }
+  .types__swipe-ctrl { display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 20px; }
+  .types__swipe-ctrl .slider-arrow { width: 40px; height: 40px; border-color: var(--brown); color: var(--brown); }
+  .types__swipe-ctrl .carousel__count { min-width: 4.5em; }
+}

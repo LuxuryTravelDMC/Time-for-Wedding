@@ -63,7 +63,7 @@ const s = seo['/en'];
   <section class="section section--tight">
     <div class="container">
       <SectionHead title="Wedding in Greece" subtitle="Four beautiful options to celebrate your love" />
-      <div class="types" data-tabs data-active-class="is-active" data-reveal>
+      <div class="types types--swipe" data-tabs data-active-class="is-active" data-types-swipe data-reveal>
         <div class="types__nav" role="tablist" aria-label="Wedding ceremony types">
           {types.map((t, i) => (
             <button class="types__tab" type="button" role="tab" data-tab={t.key} aria-selected={String(i === 0)} tabindex={i === 0 ? 0 : -1}>
@@ -82,6 +82,12 @@ const s = seo['/en'];
               </div>
             </article>
           ))}
+        </div>
+        <!-- phones only (option A, owner, Dec 2026): the panels become cards in a row to swipe, the next one peeking in -->
+        <div class="types__swipe-ctrl" aria-hidden="true">
+          <button class="slider-arrow" type="button" data-types-prev tabindex="-1"><Icon name="arrow-left" /></button>
+          <span class="carousel__count" data-types-count>1 / {types.length}</span>
+          <button class="slider-arrow" type="button" data-types-next tabindex="-1"><Icon name="arrow" /></button>
         </div>
       </div>
     </div>
