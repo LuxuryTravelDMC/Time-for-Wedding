@@ -2114,3 +2114,5 @@ main .cdest__sub { line-height: 1.3; }
 .types--desktop .types__tab svg { display: block; flex: none; width: 18px; height: 18px; opacity: 0.4; transition: transform 0.35s var(--ease), opacity 0.35s var(--ease); }
 .types--desktop .types__tab:hover svg, .types--desktop .types__tab[aria-selected="true"] svg { opacity: 1; transform: translateX(4px); }
 .types--desktop .types__tab { padding-right: 26px; } /* arrows 10px further left (owner) */
+/* destination panels: the kicker ("Wedding in", "Civil wedding in") in white (owner, Dec 2026) */
+.book__kicker, .book .book__kicker { color: var(--white); }
