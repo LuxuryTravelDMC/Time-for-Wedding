@@ -22,7 +22,7 @@ const destVenues = venuesFor(d.slug);
 const hasVenuePage = destVenues.length > 0;
 const title = d.title || `Wedding in ${d.name} | Wedding by Luxury Travel`;
 ---
-<Base title={title} description={d.description || d.short} image={d.hero || d.image}>
+<Base title={title} description={d.description || d.short} image={d.hero || d.image} pageClass="dest-page">
   {/* As on the old site: the photo ends in a slant over a white edge, and the title sits on the right, rising into the slant */}
   <section class="dest-hero">
     <div class="dest-hero__frame" aria-hidden="true"></div>

@@ -2151,3 +2151,5 @@ main .cdest__sub { line-height: 1.3; }
 .svc-grid-wrap > .container { max-width: calc(1240px + 2 * var(--gutter)); }
 /* every service page: text, options and "More for Your Wedding" 1240 wide (owner, Dec 2026) */
 .svc-page main .container:not(.container--narrow) { max-width: calc(1240px + 2 * var(--gutter)); }
+/* every destination page: venues, "Choosing Your Venue", "Your Wedding in X" and the rest 1240 wide (owner, Dec 2026) */
+.dest-page main .container:not(.container--narrow) { max-width: calc(1240px + 2 * var(--gutter)); }
