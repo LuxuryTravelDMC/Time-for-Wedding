@@ -2123,3 +2123,10 @@ main .cdest__sub { line-height: 1.3; }
   .about-tile__media { aspect-ratio: 4 / 3; }
   .about-tile--flip .about-tile__media { order: 0; }
 }
+/* About story: 1240 wide, not edge to edge (owner) */
+.about-tiles { max-width: calc(1240px + 2 * var(--gutter)); margin: 0 auto; padding: clamp(48px, 6vw, 80px) var(--gutter); }
+.about-tiles > .about-tile:first-child { border-radius: var(--radius-card) var(--radius-card) 0 0; overflow: hidden; }
+.about-tiles > .about-tile:last-child { border-radius: 0 0 var(--radius-card) var(--radius-card); overflow: hidden; }
+.about-tile { min-height: clamp(340px, 30vw, 440px); }
+.about-tile__text { padding: clamp(36px, 5vw, 72px) clamp(28px, 5vw, 72px); }
+@media (max-width: 860px) { .about-tiles { padding: 48px var(--gutter); } }
