@@ -2009,3 +2009,9 @@ main .section > .container > .irina-card:last-child { margin-bottom: calc(-1 * v
   .wtype__art img { width: 235%; margin-left: -67%; }
   .wtype__title { font-size: 1.625rem; }
 }
+/* Wedding in Greece: "The Art of Wedding Planning" without the photo, title centred, text in two columns (owner, Dec 2026) */
+.art-plan .container { max-width: calc(1240px + 2 * var(--gutter)); }
+.art-plan .h2 { text-align: center; margin-bottom: clamp(20px, 2.4vw, 32px); }
+.art-plan__cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; }
+.art-plan__cols p { margin: 0; }
+@media (max-width: 860px) { .art-plan__cols { grid-template-columns: minmax(0, 1fr); gap: 16px; } }
