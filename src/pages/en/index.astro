@@ -26,8 +26,8 @@ const types = [
   { key: 'proposal', title: 'Wedding Proposal', tab: 'Wedding Proposal', img: 'ceremonytype/wedding-type-proposal', href: '/en/wedding/ceremonytype/proposal',
     text: 'Romantic wedding proposal planning in Greece, from breathtaking locations to flawless execution, creating unforgettable engagement moments.' },
 ];
-// the 6 most recent weddings that have a full gallery
-const featured = couples.filter((c) => c.photos.length >= 6).slice(0, 6);
+// the 3 most recent weddings that have a full gallery (owner, Dec 2026: 3 instead of 6)
+const featured = couples.filter((c) => c.photos.length >= 6).slice(0, 3);
 const s = seo['/en'];
 ---
 <Base title={s.title} description={s.description} image="homepage/destination-wedding-greek-islands-hero" overlayHeader preload="homepage/destination-wedding-greek-islands-hero" pageClass="home">
