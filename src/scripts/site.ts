@@ -507,7 +507,8 @@ document.querySelectorAll<HTMLElement>('[data-gallery]').forEach((gallery) => {
   box.querySelector('[data-prev]')!.addEventListener('click', () => show(i - 1));
   box.querySelector('[data-next]')!.addEventListener('click', () => show(i + 1));
   // a click anywhere outside the photo (and its buttons) closes the viewer (owner)
-  box.addEventListener('click', (e) => { if (!(e.target as HTMLElement).closest('.lightbox__pic')) close(); });
+  // a click on the empty ground (not on the photo, a button or a thumbnail) closes the viewer
+  box.addEventListener('click', (e) => { const t = e.target as HTMLElement; if (!t.closest('.lightbox__pic, button, .lightbox__title, .lightbox__count')) close(); });
   document.addEventListener('keydown', (e) => {
     if (!box.classList.contains('is-open')) return;
     if (e.key === 'Escape') close();
