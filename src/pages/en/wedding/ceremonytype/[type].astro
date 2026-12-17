@@ -35,7 +35,43 @@ const label = c.h1.replace(/ in Greece$/i, '');
     )}
   </section>
 
-  {dests.length > 0 && (
+  {/* Civil only, a trial of the owner's design (Dec 2026): text on the left with arrows and dots,
+      the photo on the right rising above a cream band. The other ceremonies keep the tabs. */}
+  {dests.length > 0 && c.ceremony === 'official' && (
+    <section class="cdest" aria-roledescription="carousel" aria-label={c.dest_title} data-slider>
+      <div class="cdest__grid">
+        <div class="cdest__head">
+          <h2 class="cdest__title">{c.dest_title}</h2>
+          {c.dest_subtitle && <p class="cdest__sub">{c.dest_subtitle}</p>}
+        </div>
+        <div class="cdest__ctrl">
+          <button class="slider-arrow" type="button" data-prev aria-label="Previous destination"><Icon name="arrow-left" /></button>
+          <button class="slider-arrow" type="button" data-next aria-label="Next destination"><Icon name="arrow" /></button>
+        </div>
+        <div class="cdest__body">
+          <div class="slider-dots cdest__dots">{dests.map((d) => <button type="button" data-dot aria-label={DEST_NAMES[d.destination]}></button>)}</div>
+          <div class="cdest__items" data-slide-linked>
+            {dests.map((d, i) => (
+              <div class:list={['cdest__item', { 'is-active': i === 0 }]} data-index={i} aria-roledescription="slide" aria-label={`${i + 1} of ${dests.length}`}>
+                <h3 class="cdest__name">{DEST_NAMES[d.destination]}</h3>
+                <p class="cdest__text">{d.text}</p>
+                <a class="link-arrow" href={`/en/wedding/destinations/${d.destination}/${c.ceremony}`}>Explore <Icon name="arrow" class="arrow" /></a>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div class="cdest__photo">
+          {dests.map((d, i) => (
+            <div class:list={['cdest__slide', { 'is-active': i === 0 }]} data-slide>
+              {d.image && <Img name={d.image} alt={`${label} in ${DEST_NAMES[d.destination]}`} sizes="(max-width: 860px) 92vw, 440px" />}
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {dests.length > 0 && c.ceremony !== 'official' && (
     <section class="section">
       <div class="container">
         <SectionHead title={c.dest_title} subtitle={c.dest_subtitle} />
