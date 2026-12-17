@@ -2103,3 +2103,23 @@ main .cdest__sub { line-height: 1.3; }
 }
 /* with the title bar and thumbnails back, the ground is solid sand: at 80% the menu and page showed through the texts */
 .lightbox { background: var(--sand); }
+
+/* ---------- About, new design (owner, Dec 2026) ---------- */
+.about-intro2 .container { text-align: center; }
+.about-intro2 .kicker { margin: 0 0 10px; }
+.about-intro2__text { max-width: 40em; margin: 0.4em auto 0; }
+/* story: photo | text panel, edge to edge, sides swapped on every second row */
+.about-tile { display: grid; grid-template-columns: 1fr 1fr; min-height: clamp(380px, 34vw, 520px); }
+.about-tile__media { position: relative; overflow: hidden; }
+.about-tile__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.about-tile__text { display: flex; flex-direction: column; justify-content: center; padding: clamp(40px, 6vw, 96px) clamp(28px, 6vw, 100px); background: var(--sand); }
+.about-tile--flip .about-tile__media { order: 2; }
+.about-tile--flip .about-tile__text { background: var(--paper); }
+.about-tile__text .kicker { margin: 0 0 12px; }
+.about-tile__title { margin: 0 0 14px; font-family: var(--font-display); font-weight: 500; font-size: clamp(1.75rem, 2.6vw, 2.25rem); line-height: 1.17; color: var(--brown); }
+.about-tile__text p:last-child { margin: 0; max-width: 32em; }
+@media (max-width: 860px) {
+  .about-tile { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .about-tile__media { aspect-ratio: 4 / 3; }
+  .about-tile--flip .about-tile__media { order: 0; }
+}
