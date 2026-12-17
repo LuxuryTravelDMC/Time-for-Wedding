@@ -1562,20 +1562,20 @@ body { font-synthesis: none; }
 :root {
   --peach: #ecc4a7;        /* soft accent: active tab, thin lines, line art, hover */
   --sand: #f5e5d9;         /* alternate sections, inactive tabs (= --beige) */
-  --espresso: #4c392b;     /* the dark warm brown, only as a ground */
+  --brick: #a65033;        /* the text colour that was terracotta, and the warm dark ground (owner, Dec 2026; replaces espresso) */
   --terracotta: #b05d41;   /* = --brown */
   --ink: #1a1a1a;          /* every text: titles, body, meta */
   --text: #1a1a1a;
   /* retired colours now point to the guide's ones */
   --rose: var(--peach);
   --gold: var(--peach);
-  --brown-dark: var(--espresso);
+  --brown-dark: var(--brick);
   --shadow-soft: none;     /* the guide has no shadows */
 }
 /* grounds that used the retired rose: sand (the guide's alternate section colour) */
 .section--rose, .intro-frame, .intro-frame__card, .svc-note { background: var(--sand); }
 a.svc-note:hover { background: var(--peach); }
-.hero-slider { background: var(--espresso); }
+.hero-slider { background: var(--brick); }
 
 /* ---- Big Title: STIX Two Text Regular 64 (40 on a phone), the hero title ---- */
 .display, .hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.5rem, 4.45vw, 4rem); line-height: 1.1; }
@@ -1607,7 +1607,7 @@ h1, h2, h3, h4 { color: var(--text-accent); }
 .map__card h3, .info-card h3, .dest-list__item h3, .article-card h3, .dest-map__item h3, .choose-text h3, .types__tab, .prose h2 { color: var(--text-accent); }
 .irina-card__name { font-weight: 500; }
 .dest-mark text { font-weight: 500; fill: var(--brown); }
-.dest-mark a:hover text, .dest-mark a:focus-visible text { fill: var(--espresso); }
+.dest-mark a:hover text, .dest-mark a:focus-visible text { fill: var(--brick); }
 .info-card__num { color: var(--text-accent); }   /* numbers: terracotta, allowed from 24px */
 
 /* ---- H2 subtitle: Open Sans Regular 22 (18 on a phone), in ink ---- */
@@ -2191,7 +2191,7 @@ main .container:not(.container--narrow) { max-width: calc(1240px + 2 * var(--gut
 .types--art .types__art-text p { margin: 0 0 28px; }
 
 /* ---------- Espresso text (owner, Dec 2026) ----------
-   Every text that was terracotta (titles, kickers, menu, links, map names, button labels) is espresso #4c392b.
+   Every text that was terracotta (titles, kickers, menu, links, map names, button labels) is brick #a65033 (was espresso #4c392b).
    Terracotta stays for icons, arrows, button borders, lines and fills. The footer keeps its colours. */
-:root { --text-accent: var(--espresso, #4c392b); --brown-text: var(--espresso, #4c392b); }
+:root { --text-accent: var(--brick); --brown-text: var(--brick); }
 .site-footer { --text-accent: var(--brown); --brown-text: #9a4f37; }
