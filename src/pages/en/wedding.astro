@@ -87,7 +87,7 @@ const steps = [
     <div class="container dest-book-wrap">
       <SectionHead title="Where to Say “I Do”" subtitle="Our wedding destinations at a glance" />
       <!-- The design of the Destinations page (owner, Dec 2026): one panel per destination, the open one shows its text -->
-      <div class="book" data-book>
+      <div class="book book--short" data-book>
         {list.map((d) => (
           <div class:list={['book__panel', { 'is-active': d.slug === 'santorini' }]} data-book-panel tabindex="0" role="button" aria-expanded={String(d.slug === 'santorini')} aria-label={`Wedding in ${d.name}`}>
             <Img name={d.image} alt="" sizes="(max-width: 860px) 100vw, 1100px" />
