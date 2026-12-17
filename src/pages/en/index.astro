@@ -68,7 +68,7 @@ const s = seo['/en'];
         <div class="types__nav" role="tablist" aria-label="Wedding ceremony types">
           {types.map((t, i) => (
             <button class="types__tab" type="button" role="tab" data-tab={t.key} aria-selected={String(i === 0)} tabindex={i === 0 ? 0 : -1}>
-              {t.tab}<Icon name="arrow" />
+              <span class="types__label">{t.tab}</span><Icon name="arrow" />
             </button>
           ))}
         </div>
