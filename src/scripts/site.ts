@@ -189,6 +189,7 @@ document.querySelectorAll<HTMLElement>('[data-slider]').forEach((root) => {
     i = (n + slides.length) % slides.length;
     slides.forEach((s, k) => { s.classList.toggle('is-active', k === i); s.setAttribute('aria-hidden', String(k !== i)); });
     dots.forEach((d, k) => d.setAttribute('aria-current', String(k === i)));
+    root.querySelectorAll<HTMLElement>('[data-slide-count]').forEach((c) => { c.textContent = `${i + 1} / ${slides.length}`; });
     linked.forEach((el) => el.querySelectorAll<HTMLElement>('[data-index]').forEach((x) => {
       const on = Number(x.dataset.index) === i;
       x.classList.toggle('is-active', on);
