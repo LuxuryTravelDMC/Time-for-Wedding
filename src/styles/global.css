@@ -2130,3 +2130,5 @@ main .cdest__sub { line-height: 1.3; }
 .about-tile { min-height: clamp(340px, 30vw, 440px); }
 .about-tile__text { padding: clamp(36px, 5vw, 72px) clamp(28px, 5vw, 72px); }
 @media (max-width: 860px) { .about-tiles { padding: 48px var(--gutter); } }
+/* menu bar: logo to button 1240px wide, as the page content (owner, Dec 2026) */
+.site-header__inner { max-width: calc(1240px + 2 * var(--gutter)); }
