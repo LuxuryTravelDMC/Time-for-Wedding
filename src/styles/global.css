@@ -1985,17 +1985,19 @@ main .section > .container > .irina-card:last-child { margin-bottom: calc(-1 * v
    Four paper bars (Open Sans SemiBold 14, caps, terracotta); the open one is a card:
    title STIX Medium 32, text, button | the line drawing. */
 .wtypes { display: grid; gap: 4px; }
-.wtype { background: var(--paper); border-radius: var(--radius-card); }
-.wtype__bar { display: block; width: 100%; text-align: left; background: none; border: 0; cursor: pointer;
-  padding: 16px clamp(20px, 2.4vw, 29px); font-family: var(--font-body); font-weight: 600; font-size: 0.875rem; line-height: 1.3;
-  letter-spacing: 0.04em; text-transform: uppercase; color: var(--brown); border-radius: inherit; }
+/* Opening as on the Destinations page: the open card grows smoothly (0.7s), the bar's name fades out
+   and the card's content fades in rising 12px, a little later (0.5s after 0.2s). */
+.wtype { --bar-h: 52px; position: relative; overflow: hidden; height: var(--bar-h); background: var(--paper); border-radius: var(--radius-card); transition: height 0.7s var(--ease); }
+.wtype.is-open { height: auto; }
+.wtype__bar { position: absolute; inset: 0 0 auto 0; z-index: 1; height: var(--bar-h); display: flex; align-items: center; width: 100%; text-align: left; background: none; border: 0; cursor: pointer;
+  padding: 0 clamp(20px, 2.4vw, 29px); font-family: var(--font-body); font-weight: 600; font-size: 0.875rem; line-height: 1.3;
+  letter-spacing: 0.04em; text-transform: uppercase; color: var(--brown); border-radius: inherit; transition: opacity 0.3s, visibility 0.3s, background 0.25s; }
 .wtype__bar:hover { background: var(--sand); }
-.wtype.is-open .wtype__bar { display: none; }
-.wtype__panel { display: none; grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr); gap: clamp(32px, 4vw, 48px); align-items: center;
-  padding: clamp(28px, 4vw, 58px); }
-.wtype.is-open .wtype__panel { display: grid; animation: wtypeIn 0.45s var(--ease); }
-@keyframes wtypeIn { from { opacity: 0; } to { opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { .wtype.is-open .wtype__panel { animation: none; } }
+.wtype.is-open .wtype__bar { opacity: 0; visibility: hidden; }
+.wtype__panel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr); gap: clamp(32px, 4vw, 48px); align-items: center;
+  padding: clamp(28px, 4vw, 58px); opacity: 0; visibility: hidden; transform: translateY(12px); transition: opacity 0.5s, transform 0.5s, visibility 0.5s; }
+.wtype.is-open .wtype__panel { opacity: 1; visibility: visible; transform: none; transition-delay: 0.2s; }
+@media (prefers-reduced-motion: reduce) { .wtype, .wtype__bar, .wtype__panel { transition: none; } }
 .wtype__title { margin: 0 0 0.6em; font-family: var(--font-display); font-weight: 500; font-size: 2rem; line-height: 1.2; color: var(--brown); outline: none; }
 .wtype__text p { margin: 0 0 28px; }
 .wtype__art { overflow: hidden; }

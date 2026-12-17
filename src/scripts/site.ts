@@ -675,15 +675,28 @@ document.querySelectorAll<HTMLElement>('[data-dest-poster]').forEach((root) => {
 })();
 
 // ---------- Wedding types on /en/wedding ([data-wtypes]): one bar open at a time ----------
+// The opening card grows from the bar's height to its full height and the closing one shrinks
+// back, at the same time (height can only be animated between numbers, so both get one).
 document.querySelectorAll<HTMLElement>('[data-wtypes]').forEach((root) => {
   const items = [...root.querySelectorAll<HTMLElement>('[data-wtype]')];
   items.forEach((item) => {
     item.querySelector('.wtype__bar')?.addEventListener('click', () => {
+      const old = items.find((x) => x.classList.contains('is-open'));
+      if (old === item) return;
+      const panel = item.querySelector<HTMLElement>('.wtype__panel')!;
+      const target = panel.offsetHeight; // measured before anything changes (auto cannot be animated)
+      if (old) old.style.height = `${old.offsetHeight}px`;
+      item.style.height = `${item.offsetHeight}px`;
+      void root.offsetHeight; // start from these heights
       items.forEach((x) => {
         const on = x === item;
         x.classList.toggle('is-open', on);
         x.querySelector('.wtype__bar')?.setAttribute('aria-expanded', String(on));
       });
+      if (old) old.style.height = ''; // back to the bar's height, animated
+      item.style.height = `${target}px`; // from the bar's height to the card's, animated
+      const done = (e: TransitionEvent) => { if (e.propertyName === 'height') { item.style.height = ''; item.removeEventListener('transitionend', done); } };
+      if (reduceMotion) item.style.height = ''; else item.addEventListener('transitionend', done);
       item.querySelector<HTMLElement>('.wtype__title')?.focus({ preventScroll: true });
     });
   });
