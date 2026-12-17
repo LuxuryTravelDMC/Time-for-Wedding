@@ -2198,3 +2198,29 @@ main .container:not(.container--narrow) { max-width: calc(1240px + 2 * var(--gut
 /* every "1 / n" count (carousels, testimonials, blog rows, photo viewer) in brick, like the text (owner, Dec 2026) */
 .carousel__count, .lightbox__count, .lightbox__count span { color: var(--brick); }
 .form__actions { margin-top: 32px; } /* the fee notice above it was removed (owner, Dec 2026) */
+
+/* ---------- Typeset (Impeccable, Dec 2026): one type scale ----------
+   Desktop / phone sizes per role of the guide; values in between grow with the screen.
+   Big title 64/40 · H1 48/32 · H2 36/28 · card title 32/26 · in-section title 24/22 · signature 18 (STIX Regular)
+   subtitle 22/18 · body 16 · small 13 · kicker 13 · destination name on a panel: Open Sans Light 300, 51/32.
+   Title line spacing: 1.15 from 32px up, 1.25 for 24px titles. */
+main .h1, main h1.h1, .blog-hero__text .h1 { font-size: clamp(32px, 26.0571px + 1.52381vw, 48px); line-height: 1.15; }
+.home main .story .h2, .about-stats__list strong, .svc-more--below .svc-more__text .h2, .svc-more__text .h2, .about-tile__title, .venue-choose__title { font-size: clamp(28px, 25.0286px + 0.76190vw, 36px); line-height: 1.15; }
+.irina-card__title, .home main .irina-card__title, .wtype__title { font-size: clamp(26px, 23.7714px + 0.57143vw, 32px); line-height: 1.15; }
+.h3, h2.h3, main .article-card .h3, .tb .testimonials__quote { font-size: clamp(22px, 21.2571px + 0.19048vw, 24px); line-height: 1.25; }
+.irina-card__name, .irina-card__role { font-size: 18px; line-height: 1.3; }
+.subheading, .slogan, .hero__slogan, .home .hero__slogan, main .subheading, .home main .subheading, .home main .slogan, main .intro-frame__text { font-size: clamp(18px, 16.5143px + 0.38095vw, 22px); }
+.home .hero h1, .display, .types__overlay h3 { line-height: 1.15; }
+/* Open Sans off the scale: 15px and 12px join body 16 and small 13 */
+.form label, .field label, .optional, .photo-card__text { font-size: 16px; }
+.about-stats__list span { font-size: 13px; letter-spacing: 0.18em; } /* a kicker */
+/* no faux bold: Bold 700 is not loaded, SemiBold 600 is */
+strong, b { font-weight: 600; }
+.about-stats__list strong { font-weight: 400; }
+/* line breaks: titles balanced (no lone last word), text without a lone last word */
+h1, h2, h3, h4, .display, .h1, .h2, .h3, .subheading, .lead, summary { text-wrap: balance; }
+p, li, dd { text-wrap: pretty; }
+/* reading measure: text columns at most 600px (about 70 characters a line) */
+.prose > :is(p, ul, ol, dl, blockquote, h2, h3, h4), .lead:not(.container), p.intro { max-width: 600px; }
+:is(.container.prose, .container--narrow > .prose, .container--narrow.prose) > :is(p, ul, ol, dl, blockquote, h2, h3, h4) { margin-inline: auto; }
+.lead:not(.container), .center p.intro { margin-inline: auto; }

@@ -28,7 +28,7 @@ const img: Record<string, [string, string]> = {
           <a class="article-card" href={img[sh.shape][1]} data-reveal>
             <Img name={img[sh.shape][0]} alt="" sizes="(max-width: 640px) 92vw, 300px" />
             <span class="article-card__body">
-              <h2 class="h3" style="font-size:1.45rem">{sh.title}</h2>
+              <h2 class="h3">{sh.title}</h2>
               <p>{sh.text}</p>
               <span class="link-arrow">Explore <Icon name="arrow" class="arrow" /></span>
             </span>
