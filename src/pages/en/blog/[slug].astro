@@ -23,7 +23,7 @@ const more = [...blog.filter((b) => b.slug !== a.slug && b.category === a.catego
       <h1 class="h1">{a.h1}</h1>
     </div>
   </header>
-  {a.hero && <div class="container"><div class="article-cover"><Img name={a.hero} alt={a.hero_alt} sizes="(max-width: 1240px) 92vw, 1160px" priority /></div></div>}
+  {a.hero && <div class="container article-cover-wrap"><div class="article-cover"><Img name={a.hero} alt={a.hero_alt} sizes="(max-width: 1240px) 92vw, 1240px" priority /></div></div>}
   <article class="article-body">
     <div class="container container--narrow prose">
       <Fragment set:html={a.body} />
@@ -31,7 +31,7 @@ const more = [...blog.filter((b) => b.slug !== a.slug && b.category === a.catego
     </div>
   </article>
   <section class="section section--paper">
-    <div class="container">
+    <div class="container article-cover-wrap">
       <h2 class="h2 center" style="margin-bottom:36px">{cat ? `More in ${cat.name}` : 'More from the Blog'}</h2>
       <div class="article-grid">{more.map((m) => <ArticleCard a={m} />)}</div>
     </div>
