@@ -2195,3 +2195,5 @@ main .container:not(.container--narrow) { max-width: calc(1240px + 2 * var(--gut
    Terracotta stays for icons, arrows, button borders, lines and fills. The footer keeps its colours. */
 :root { --text-accent: var(--brick); --brown-text: var(--brick); }
 .site-footer { --text-accent: var(--brown); --brown-text: #9a4f37; }
+/* every "1 / n" count (carousels, testimonials, blog rows, photo viewer) in brick, like the text (owner, Dec 2026) */
+.carousel__count, .lightbox__count, .lightbox__count span { color: var(--brick); }
