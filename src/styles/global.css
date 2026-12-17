@@ -2062,8 +2062,8 @@ main .section > .container > .irina-card:last-child { margin-bottom: calc(-1 * v
   .types__swipe-ctrl .carousel__count { min-width: 4.5em; }
 }
 
-/* Body text line spacing 1.2 everywhere (owner, Dec 2026; was 1.5). One value, --lh-body. */
-:root { --lh-body: 1.2; }
+/* Body text line spacing 1.3 everywhere (owner, Dec 2026; was 1.5). One value, --lh-body. */
+:root { --lh-body: 1.3; } /* 1.2 at first, then 1.3 (owner) */
 body { line-height: var(--lh-body); }
 .lead, .intro, p.intro, .prose p, .prose li, .info-card p, .dest-map__item p, .article-card__body p, .teaser__body p,
 .venue-notes p, .svc-card__text, .blog-card__text, .ctypes__panel p, .path__row p, .banner__card p,
@@ -2077,3 +2077,10 @@ main .testimonials__quote { line-height: 1.5; }
 main .testimonials__name { line-height: 1.35; }
 main .cdest__sub { line-height: 1.3; }
 .prose p.intro, .container p.intro, main p.intro, main .photo-card__text { line-height: var(--lh-body); }
+/* Homepage wedding types: the original tabs on desktop; on phones option B, the bars of the
+   Wedding in Greece page with the photo on top of the open card (owner, Dec 2026) */
+.types-mobile { display: none; }
+@media (max-width: 860px) {
+  .types--desktop { display: none; }
+  .types-mobile { display: block; }
+}

@@ -12,6 +12,7 @@ import ServicesGrid from '../../components/ServicesGrid.astro';
 import Testimonials from '../../components/Testimonials.astro';
 import WeddingCard from '../../components/WeddingCard.astro';
 import Designer from '../../components/Designer.astro';
+import WeddingTypes from '../../components/WeddingTypes.astro';
 import { couples, seo } from '../../lib/content';
 import { cta } from '../../data/site';
 
@@ -63,7 +64,7 @@ const s = seo['/en'];
   <section class="section section--tight">
     <div class="container">
       <SectionHead title="Wedding in Greece" subtitle="Four beautiful options to celebrate your love" />
-      <div class="types types--swipe" data-tabs data-active-class="is-active" data-types-swipe data-reveal>
+      <div class="types types--desktop" data-tabs data-active-class="is-active" data-reveal>
         <div class="types__nav" role="tablist" aria-label="Wedding ceremony types">
           {types.map((t, i) => (
             <button class="types__tab" type="button" role="tab" data-tab={t.key} aria-selected={String(i === 0)} tabindex={i === 0 ? 0 : -1}>
@@ -83,12 +84,10 @@ const s = seo['/en'];
             </article>
           ))}
         </div>
-        <!-- the panels are cards: four in a row on desktop; on phones a row to swipe (option A, owner, Dec 2026); these controls show on phones only -->
-        <div class="types__swipe-ctrl" aria-hidden="true">
-          <button class="slider-arrow" type="button" data-types-prev tabindex="-1"><Icon name="arrow-left" /></button>
-          <span class="carousel__count" data-types-count>1 / {types.length}</span>
-          <button class="slider-arrow" type="button" data-types-next tabindex="-1"><Icon name="arrow" /></button>
-        </div>
+      </div>
+      <!-- Phones only (option B, owner, Dec 2026): bars, the open one a card with the photo on top -->
+      <div class="types-mobile">
+        <WeddingTypes heading="h3" items={types.map((t) => ({ key: t.key, bar: t.tab, title: t.title, text: t.text, href: t.href, button: 'Explore', img: t.img }))} />
       </div>
     </div>
   </section>
