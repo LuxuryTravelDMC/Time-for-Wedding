@@ -2098,3 +2098,6 @@ main .cdest__sub { line-height: 1.3; }
 .types--desktop .types__tab[aria-selected="true"] { font-weight: 600; }
 .types--desktop .types__tab svg { display: none; }
 .types--desktop .types__tab:hover svg { opacity: 1; }
+/* the dividers run up to the photo; the name turns SemiBold on hover too (owner, Dec 2026) */
+.types--desktop { column-gap: 0; grid-template-columns: calc(220px + clamp(28px, 3vw, 48px)) 1fr; }
+.types--desktop .types__tab:hover { font-weight: 600; }
