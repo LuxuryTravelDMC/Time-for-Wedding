@@ -1980,3 +1980,30 @@ main .section > .container > .irina-card:last-child { margin-bottom: calc(-1 * v
   .cdest__photo { min-height: 0; aspect-ratio: 440 / 406; }
   .cdest__text { font-size: 1rem; }
 }
+
+/* ---------- Wedding types on /en/wedding (owner's design, Dec 2026) ----------
+   Four paper bars (Open Sans SemiBold 14, caps, terracotta); the open one is a card:
+   title STIX Medium 32, text, button | the line drawing. */
+.wtypes { display: grid; gap: 4px; }
+.wtype { background: var(--paper); border-radius: var(--radius-card); }
+.wtype__bar { display: block; width: 100%; text-align: left; background: none; border: 0; cursor: pointer;
+  padding: 16px clamp(20px, 2.4vw, 29px); font-family: var(--font-body); font-weight: 600; font-size: 0.875rem; line-height: 1.3;
+  letter-spacing: 0.04em; text-transform: uppercase; color: var(--brown); border-radius: inherit; }
+.wtype__bar:hover { background: var(--sand); }
+.wtype.is-open .wtype__bar { display: none; }
+.wtype__panel { display: none; grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr); gap: clamp(32px, 4vw, 48px); align-items: center;
+  padding: clamp(28px, 4vw, 58px); }
+.wtype.is-open .wtype__panel { display: grid; animation: wtypeIn 0.45s var(--ease); }
+@keyframes wtypeIn { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .wtype.is-open .wtype__panel { animation: none; } }
+.wtype__title { margin: 0 0 0.6em; font-family: var(--font-display); font-weight: 500; font-size: 2rem; line-height: 1.2; color: var(--brown); outline: none; }
+.wtype__text p { margin: 0 0 28px; }
+.wtype__art { overflow: hidden; }
+.wtype__art img { display: block; width: 290%; max-width: none; height: auto; margin-left: -95%; transform: translateX(var(--shift, 0%)); }
+@media (max-width: 760px) {
+  .wtype__panel { grid-template-columns: minmax(0, 1fr); }
+  .wtype__art { order: -1; margin: 0 calc(-1 * clamp(28px, 4vw, 58px)); }
+  .wtype__art { padding-top: 12px; }
+  .wtype__art img { width: 235%; margin-left: -67%; }
+  .wtype__title { font-size: 1.625rem; }
+}

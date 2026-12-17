@@ -44,30 +44,28 @@ const steps = [
     </div>
   </section>
 
-  <!-- Ceremony types: the names are the only switch (no arrows). All texts share one
-       fixed-height area (as tall as the longest text), so the button never moves. -->
-  <!-- Ceremony types (owner, Dec 2026): the structure of the homepage section, the types
-       in a column on the left, on the right the line drawing with the full text -->
+  <!-- Ceremony types (owner's design, Dec 2026): a stack of four bars; one is open as a card
+       with the title, the text and the button on the left and the line drawing on the right.
+       Clicking another bar opens it and closes the one that was open. -->
   <section class="section" aria-label="Wedding ceremonies">
     <div class="container">
-      <div class="types ctypes" data-tabs data-active-class="is-active">
-        <div class="types__nav" role="tablist" aria-label="Wedding ceremony types">
-          {shapes.map((sh, i) => (
-            <button class="types__tab" type="button" role="tab" data-tab={sh.shape} aria-selected={String(i === 0)} tabindex={i === 0 ? 0 : -1}>
-              {sh.title.replace(' in Greece', '')}<Icon name="arrow" />
-            </button>
-          ))}
-        </div>
-        <div class="ctypes__stage">
-          {shapes.map((sh, i) => (
-            <article class:list={['ctypes__panel', { 'is-active': i === 0 }]} data-tab-panel={sh.shape} role="tabpanel">
-              <div class="ctypes__art"><img src={`/img/${shapeImg[sh.shape]}`} style={`--shift:${shapeShift[sh.shape] ?? 0}%`} alt="" width="3264" height="556" loading="lazy" /></div>
-              <h2 class="h2">{sh.title}</h2>
-              <p>{sh.text}</p>
-              <a class="btn" href={shapeHref(sh)}>Explore {sh.title.replace(' in Greece', '')} <Icon name="arrow" class="arrow" /></a>
-            </article>
-          ))}
-        </div>
+      <div class="wtypes" data-wtypes>
+        {shapes.map((sh, i) => {
+          const name = sh.title.replace(' in Greece', '');
+          return (
+            <div class:list={['wtype', { 'is-open': i === 0 }]} data-wtype>
+              <button class="wtype__bar" type="button" aria-expanded={String(i === 0)} aria-controls={`wtype-${sh.shape}`}>{name}</button>
+              <div class="wtype__panel" id={`wtype-${sh.shape}`} role="region" aria-label={name}>
+                <div class="wtype__text">
+                  <h2 class="wtype__title" tabindex="-1">{sh.title}</h2>
+                  <p>{sh.text}</p>
+                  <a class="btn" href={shapeHref(sh)}>Explore {name} <Icon name="arrow" class="arrow" /></a>
+                </div>
+                <div class="wtype__art"><img src={`/img/${shapeImg[sh.shape]}`} style={`--shift:${shapeShift[sh.shape] ?? 0}%`} alt="" width="3264" height="556" loading="lazy" /></div>
+              </div>
+            </div>
+          );
+        })}
       </div>
     </div>
   </section>

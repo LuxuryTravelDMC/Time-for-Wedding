@@ -673,3 +673,18 @@ document.querySelectorAll<HTMLElement>('[data-dest-poster]').forEach((root) => {
     });
   });
 })();
+
+// ---------- Wedding types on /en/wedding ([data-wtypes]): one bar open at a time ----------
+document.querySelectorAll<HTMLElement>('[data-wtypes]').forEach((root) => {
+  const items = [...root.querySelectorAll<HTMLElement>('[data-wtype]')];
+  items.forEach((item) => {
+    item.querySelector('.wtype__bar')?.addEventListener('click', () => {
+      items.forEach((x) => {
+        const on = x === item;
+        x.classList.toggle('is-open', on);
+        x.querySelector('.wtype__bar')?.setAttribute('aria-expanded', String(on));
+      });
+      item.querySelector<HTMLElement>('.wtype__title')?.focus({ preventScroll: true });
+    });
+  });
+});
