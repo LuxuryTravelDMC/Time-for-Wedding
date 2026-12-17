@@ -2155,3 +2155,5 @@ main .cdest__sub { line-height: 1.3; }
 .dest-page main .container:not(.container--narrow) { max-width: calc(1240px + 2 * var(--gutter)); }
 /* Wedding in Greece page: every section 1240 wide, e.g. "How We Plan Your Wedding" (owner, Dec 2026) */
 .wig-page main .container:not(.container--narrow) { max-width: calc(1240px + 2 * var(--gutter)); }
+/* homepage: every section 1240 wide (story, wedding types, services, testimonials…) (owner, Dec 2026) */
+.home main .container:not(.container--narrow) { max-width: calc(1240px + 2 * var(--gutter)); }
