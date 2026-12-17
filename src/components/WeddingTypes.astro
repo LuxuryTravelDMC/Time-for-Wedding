@@ -3,7 +3,8 @@
 // the ceremony's line drawing on the right (3/7). One open at a time, with the opening animation
 // of the Destinations panels (src/scripts/site.ts, [data-wtypes]). Used on /en/wedding and the homepage.
 import Icon from './Icon.astro';
-interface Item { key: string; bar: string; title: string; text: string; href: string; button: string }
+import Img from './Img.astro';
+interface Item { key: string; bar: string; title: string; text: string; href: string; button: string; img?: string } // img: a photo instead of the drawing (homepage)
 interface Props { items: Item[]; heading?: 'h2' | 'h3' }
 const { items, heading = 'h2' } = Astro.props;
 const Heading = heading;
@@ -25,7 +26,9 @@ const shift: Record<string, number> = { civil: -3.3, symbolic: 0.1, church: 4, p
           <p>{t.text}</p>
           <a class="btn" href={t.href}>{t.button} <Icon name="arrow" class="arrow" /></a>
         </div>
-        <div class="wtype__art"><img src={`/img/${art[t.key]}`} style={`--shift:${shift[t.key] ?? 0}%`} alt="" width="3264" height="556" loading="lazy" /></div>
+        {t.img
+          ? <div class="wtype__photo"><Img name={t.img} alt="" sizes="(max-width: 760px) 92vw, 520px" /></div>
+          : <div class="wtype__art"><img src={`/img/${art[t.key]}`} style={`--shift:${shift[t.key] ?? 0}%`} alt="" width="3264" height="556" loading="lazy" /></div>}
       </div>
     </div>
   ))}
