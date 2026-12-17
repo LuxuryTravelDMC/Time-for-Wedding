@@ -8,14 +8,22 @@ import WeddingCard from '../../../../components/WeddingCard.astro';
 import ServicesGrid from '../../../../components/ServicesGrid.astro';
 import Designer from '../../../../components/Designer.astro';
 import Faq from '../../../../components/Faq.astro';
-import { ceremonies, coupleBySlug, destCeremony, DEST_NAMES } from '../../../../lib/content';
+import { ceremonies, coupleBySlug, destCeremony, destinations, DEST_NAMES } from '../../../../lib/content';
 
 export function getStaticPaths() {
   return ceremonies.map((c) => ({ params: { type: c.ceremony }, props: { c } }));
 }
 const { c } = Astro.props;
-// only destinations with a text, and a page for this ceremony
-const dests = c.destinations.filter((d) => d.text && destCeremony.some((x) => x.destination === d.destination && x.ceremony === c.ceremony));
+// Every destination of the Destinations page, in its order (owner, Dec 2026). Where this ceremony has
+// its own text and page (e.g. Civil Wedding in Crete) the panel uses them; the others (Peloponnese,
+// Thessaloniki) show the destination's own short text and link to the destination page.
+const own = c.destinations.filter((d) => d.text && destCeremony.some((x) => x.destination === d.destination && x.ceremony === c.ceremony));
+const dests = destinations.filter((d) => d.short).map((d) => {
+  const o = own.find((x) => x.destination === d.slug);
+  return o
+    ? { destination: d.slug, text: o.text, image: o.image || d.image, href: `/en/wedding/destinations/${d.slug}/${c.ceremony}` }
+    : { destination: d.slug, text: d.short, image: d.image, href: `/en/wedding/destinations/${d.slug}` };
+});
 const first = dests[0]?.destination;
 const weddings = c.portfolio.map((s) => coupleBySlug(s)).filter((x) => x !== undefined);
 const photos = c.hero.map((h) => h.src);
@@ -48,7 +56,7 @@ const label = c.h1.replace(/ in Greece$/i, '');
                 <span class="book__kicker">{label} in</span>
                 <span class="book__title" style="display:block">{DEST_NAMES[d.destination].toUpperCase()}</span>
                 <span class="book__text">{d.text}</span>
-                <a class="link-arrow link-arrow--light" href={`/en/wedding/destinations/${d.destination}/${c.ceremony}`}>Explore {DEST_NAMES[d.destination]} <Icon name="arrow" class="arrow" /></a>
+                <a class="link-arrow link-arrow--light" href={d.href}>Explore {DEST_NAMES[d.destination]} <Icon name="arrow" class="arrow" /></a>
               </span>
             </div>
           ))}
