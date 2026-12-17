@@ -2157,3 +2157,6 @@ main .cdest__sub { line-height: 1.3; }
 .wig-page main .container:not(.container--narrow) { max-width: calc(1240px + 2 * var(--gutter)); }
 /* homepage: every section 1240 wide (story, wedding types, services, testimonials…) (owner, Dec 2026) */
 .home main .container:not(.container--narrow) { max-width: calc(1240px + 2 * var(--gutter)); }
+/* the whole site: page content 1240 wide (owner, Dec 2026; the pages above were done one by one).
+   Narrow text blocks (.container--narrow) and blocks with their own width keep it. */
+main .container:not(.container--narrow) { max-width: calc(1240px + 2 * var(--gutter)); }
