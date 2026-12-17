@@ -2139,3 +2139,7 @@ main .cdest__sub { line-height: 1.3; }
 .about-wide { max-width: calc(1240px + 2 * var(--gutter)); }
 /* Blog: every group of articles 1240 wide (owner, Dec 2026) */
 .blog-band > .container { max-width: calc(1240px + 2 * var(--gutter)); }
+/* every grid of weddings (portfolio page, homepage, ceremony, destination and couple pages) 1240 wide (owner, Dec 2026) */
+.container:has(> .portfolio-grid), .container:has(> [data-portfolio] .portfolio-grid), .container:has(.portfolio-grid) { max-width: calc(1240px + 2 * var(--gutter)); }
+/* still three weddings in a row at 1240 (auto-fill would make four) */
+@media (min-width: 900px) { .portfolio-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
