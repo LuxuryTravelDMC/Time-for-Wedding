@@ -12,6 +12,7 @@ import ServicesGrid from '../../components/ServicesGrid.astro';
 import Testimonials from '../../components/Testimonials.astro';
 import WeddingCard from '../../components/WeddingCard.astro';
 import Designer from '../../components/Designer.astro';
+import WeddingTypes from '../../components/WeddingTypes.astro';
 import { couples, seo } from '../../lib/content';
 import { cta } from '../../data/site';
 
@@ -61,29 +62,10 @@ const s = seo['/en'];
   </section>
 
   <section class="section section--tight">
-    <div class="container">
+    <div class="container wtypes-wrap">
       <SectionHead title="Wedding in Greece" subtitle="Four beautiful options to celebrate your love" />
-      <div class="types" data-tabs data-active-class="is-active" data-reveal>
-        <div class="types__nav" role="tablist" aria-label="Wedding ceremony types">
-          {types.map((t, i) => (
-            <button class="types__tab" type="button" role="tab" data-tab={t.key} aria-selected={String(i === 0)} tabindex={i === 0 ? 0 : -1}>
-              {t.tab}<Icon name="arrow" />
-            </button>
-          ))}
-        </div>
-        <div class="types__stage">
-          {types.map((t, i) => (
-            <article class:list={['types__panel', { 'is-active': i === 0 }]} data-tab-panel={t.key} role="tabpanel">
-              <Img name={t.img} alt="" sizes="(max-width: 860px) 100vw, 980px" />
-              <div class="types__overlay">
-                <h3>{t.title}</h3>
-                <p>{t.text}</p>
-                <a class="link-arrow link-arrow--light" href={t.href}>Explore <Icon name="arrow" class="arrow" /></a>
-              </div>
-            </article>
-          ))}
-        </div>
-      </div>
+      <!-- The design of the Wedding in Greece page (owner, Dec 2026), with the homepage texts -->
+      <WeddingTypes heading="h3" items={types.map((t) => ({ key: t.key, bar: t.tab, title: t.title, text: t.text, href: t.href, button: 'Explore' }))} />
     </div>
   </section>
 
