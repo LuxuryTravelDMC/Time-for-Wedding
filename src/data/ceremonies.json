@@ -444,79 +444,87 @@
     "alt": "Proposal destination views in Rhodes"
    }
   ],
-  "intro": "Dreaming of celebrating a milestone, proposal, or anniversary in a truly romantic setting? Turn your special day into an extraordinary journey to a secret corner of Greece!",
-  "dest_title": "Proposal Wedding Destinations",
-  "dest_subtitle": "Explore Greece's most beautiful destinations for a proposal wedding",
+  "intro": "A wedding proposal in Greece should feel spontaneous, even when every detail is carefully planned. We arrange the venue, timing and discreet coordination behind the surprise.",
+  "dest_title": "Wedding Proposal Destinations",
+  "dest_subtitle": "Explore Greece’s most beautiful destinations for a wedding proposal",
   "destinations": [
    {
     "destination": "mykonos",
-    "text": "Mykonos is a special place with tailor-made holidays for it every visitor. Following this phylosophy wedding proposals in Mykonos are also specifically curated around your wishes and dreams. So, no samples, no pre-written scenarios, when it comes to wedding proposal on this magnificient destination we go solely with pure improvisation, making this special day full of surprises both for you and for us.",
+    "text": "Mykonos is made for couples who want a proposal that breaks the usual rules. Bold ideas feel at home here, surrounded by whitewashed lanes, old-world charm and picture-perfect corners at every turn. Add the island’s legendary energy, and even the most unexpected plan can feel completely natural.",
     "image": "cache/dest-book-24ab7dbde6b54965b64a539431264d21"
    },
    {
     "destination": "santorini",
-    "text": "Few places in the world rival the romance of Santorini, where breathtaking views and timeless beauty frame every love story.",
+    "text": "Few places make a proposal feel as cinematic as Santorini. Whitewashed villages, volcanic cliffs and sunsets over the caldera create a scene that hardly feels real. Add a private toast with local Vinsanto or a surprise on Perissa’s black-sand beach, and a wedding proposal in Santorini becomes a moment shaped by the island’s unmistakable character.",
     "image": "cache/dest-book-5aa9998532a849eab27b7e7075b2b292"
    },
    {
     "destination": "crete",
-    "text": "Wedding Proposal in Crete.... let us keep its features in secret. Use your imagination, and share your vision with our team. If good enough, wedding proposal in Crete imagined by you will be displayed right in this card.",
+    "text": "Crete’s Venetian character gives a wedding proposal here a charm all its own. In Chania and Rethymno, weathered façades, colorful shutters and narrow old-town streets create an endlessly romantic backdrop. Add the island’s ancient heritage, distinctive cuisine and deeply rooted traditions, and every proposal gains a character that feels uniquely connected to Crete.",
     "image": "cache/dest-book-05d76e88628c421dab9e732bfa7254d6"
    },
    {
     "destination": "corfu",
-    "text": "Wedding proposal in Corfu is a very romantic event. How romantic? Well, noone will give you a precise answer - you definetely need a personal experience of it to draw your personal conclusions.",
+    "text": "Corfu feels like Greece with an Italian accent: narrow streets, pastel façades, church bells and an unmistakable old-world charm. A wedding proposal here might unfold in the gardens once walked by Empress Sisi, overlooking the Ionian Sea, or after a quiet stroll through Corfu Town, gelato in hand and pigeons rising above the square.",
     "image": "cache/dest-book-6df0b5be5b3940d9b0de38a0b3a7f95c"
    },
    {
     "destination": "rhodes",
-    "text": "Historic venues, seaside locations and year-round sunshine make Rhodes one of Greece's most versatile wedding destinations.",
+    "text": "Rhodes was made for a proposal with a little drama. Wander through the medieval Old Town, surrounded by the legacy of the Knights of St John, or choose whitewashed Lindos beneath its ancient Acropolis. For something quieter, the shaded paths and cool waters of Seven Springs offer a completely different kind of romantic escape.",
     "image": "destinations/rhodes"
    },
    {
     "destination": "athens",
-    "text": "Beyond the Acropolis, Athens and Attica reveal elegant estates, luxury resorts and private beachfront properties for unforgettable celebrations.",
+    "text": "Athens gives a proposal the energy of a capital and the beauty of Greece in one place. Think private rooftop facing the Acropolis, elegant dinner in a neoclassical setting, or sunset on the Athens Riviera. With so many possibilities close at hand, the plan can feel polished, personal and completely effortless.",
     "image": "destinations/athens"
    },
    {
     "destination": "skopelos",
-    "text": "Pine-covered hills and quiet coves give Skopelos a gentler setting for an intimate destination wedding.",
+    "text": "If your idea of romance comes with a little movie magic, Skopelos already knows the soundtrack. Mamma Mia! was filmed here, its songs still drift from bars and cafés, and the island’s lush hills, turquoise water and secluded corners create endless possibilities for a wedding proposal that feels playful, cinematic and completely your own.",
     "image": "destinations/zakinthos"
    },
    {
     "destination": "halkidiki",
-    "text": "Fine beaches, luxury resorts and picturesque Byzantine chapels make Halkidiki a standout choice for destination weddings in northern Greece.",
+    "text": "Halkidiki is made for couples who value privacy without giving up spectacular scenery. Pine-covered shores, turquoise water and secluded coves make it easy to create a proposal away from the crowds. A private beach, a boat at sunset or a quiet terrace overlooking the Aegean can turn one simple question into a deeply personal moment.",
     "image": "destinations/halkidiki"
    },
    {
     "destination": "cyprus",
     "text": "",
     "image": "destinations/peloponnes"
+   },
+   {
+    "destination": "peloponnese",
+    "text": "The Peloponnese is for couples who want their proposal to feel like a discovery. Medieval Monemvasia, mountain villages, olive groves and quiet seaside corners create completely different moods within one region. Whether you choose a private terrace inside castle walls or a hidden coastal spot, the scenery gives the moment a sense of escape."
+   },
+   {
+    "destination": "thessaloniki",
+    "text": "Pop the question from a private boat on the Thermaic Gulf, with the White Tower behind you and, on a clear evening, Mount Olympus on the horizon. Or do it high above the city lights by the Byzantine walls of Ano Poli. Wherever you choose, a wedding proposal in Thessaloniki can stay a secret until the very last moment."
    }
   ],
-  "planning_title": "Planning a Proposal Wedding",
+  "planning_title": "Planning a Wedding Proposal in Greece",
   "planning_subtitle": "Expert advice and practical tips before you begin.",
   "planning": [
    {
-    "q": "Is a proposal wedding right for you?",
-    "a": "<p>Even if you already hold your marriage certificate and years of blissful memories, a symbolic ceremony allows you to relive that precious moment when you exchanged vows. Imagine the butterflies, the flawless celebration, and your loved ones by your side - children included, if you wish. What could be memorable? A proposal ceremony in Greece offers a sophisticated, romantic experience - the perfect gift for your soulmate on a wedding anniversary. Choosing the location is often the hardest part, but Greece makes it effortless with its golden beaches, secluded bays, historic castles, and breathtaking landscapes.</p>"
+    "q": "How far in advance should you plan a wedding proposal in Greece?",
+    "a": "<p>A proposal may be spontaneous for the person receiving it, but the preparation behind it benefits greatly from time. Greece is especially busy from spring through autumn, so private venues, restaurants, photographers and other sought-after professionals can already be booked during peak season. Floral decoration and more elaborate concepts also require preparation. For a carefully planned wedding proposal in Greece, we recommend allowing around three to six months whenever possible. Last-minute proposals can still be arranged, but the closer the date, the more flexibility may be needed with the location, timing and overall concept.</p>"
    },
    {
-    "q": "What makes proposal wedding different?",
-    "a": "<p>Even if you already hold your marriage certificate and years of blissful memories, a symbolic ceremony allows you to relive that precious moment when you exchanged vows. Imagine the butterflies, the flawless celebration, and your loved ones by your side - children included, if you wish. What could be memorable? A proposal ceremony in Greece offers a sophisticated, romantic experience - the perfect gift for your soulmate on a wedding anniversary. Choosing the location is often the hardest part, but Greece makes it effortless with its golden beaches, secluded bays, historic castles, and breathtaking landscapes.</p>"
+    "q": "How do you keep a wedding proposal a real surprise?",
+    "a": "<p>A successful surprise depends on everything happening naturally from your partner’s point of view. Behind the scenes, however, timing and discretion are essential. We can coordinate transportation, venue staff, flowers, photographers, videographers and other professionals while keeping communication with the proposer private. Even small details matter, from arranging a believable reason to visit a particular location to deciding exactly where you should stand and when the photographer should appear. The preparation remains invisible, allowing the proposal itself to feel spontaneous and entirely focused on the moment.</p>"
    },
    {
-    "q": "Frequently overlooked details",
-    "a": "<p>Even if you already hold your marriage certificate and years of blissful memories, a symbolic ceremony allows you to relive that precious moment when you exchanged vows. Imagine the butterflies, the flawless celebration, and your loved ones by your side - children included, if you wish. What could be memorable? A proposal ceremony in Greece offers a sophisticated, romantic experience - the perfect gift for your soulmate on a wedding anniversary. Choosing the location is often the hardest part, but Greece makes it effortless with its golden beaches, secluded bays, historic castles, and breathtaking landscapes.</p>"
+    "q": "How do you choose the right place for a proposal in Greece?",
+    "a": "<p>The most famous location is not always the right one for your proposal. Santorini offers iconic choices such as the ruins of Oia Castle or the viewpoints around Firostefani and the blue-domed Three Bells of Fira, but these popular spots can attract considerable crowds. If privacy matters more, a completely different setting may work better, such as the gardens and traditional architecture of a small family-owned winery in Crete. We begin with the atmosphere you want, then balance scenery, privacy, season, accessibility and timing before recommending the location that best suits the moment you have in mind.</p>"
    },
    {
-    "q": "Best locations",
-    "a": "<p>Even if you already hold your marriage certificate and years of blissful memories, a symbolic ceremony allows you to relive that precious moment when you exchanged vows. Imagine the butterflies, the flawless celebration, and your loved ones by your side - children included, if you wish. What could be memorable? A proposal ceremony in Greece offers a sophisticated, romantic experience - the perfect gift for your soulmate on a wedding anniversary. Choosing the location is often the hardest part, but Greece makes it effortless with its golden beaches, secluded bays, historic castles, and breathtaking landscapes.</p>"
+    "q": "What can be arranged around the proposal itself?",
+    "a": "<p>A wedding proposal in Greece can be as simple or as elaborate as you want it to be. Depending on your plans, we can arrange floral decoration, professional photography and video, premium transportation, live music, a private dinner, yacht experience or another activity before or after the proposal. Some couples want an elaborate setup; others prefer a beautiful location, a discreet photographer and dinner afterwards. Wedding by Luxury Travel builds the arrangements around the couple rather than around a fixed package, adding only the elements that genuinely improve the experience.</p>"
    }
   ],
   "portfolio": [],
-  "portfolio_title": "",
+  "portfolio_title": "Our Proposal Portfolio",
   "title": "Wedding Proposal in Greece | Wedding by Luxury Travel",
-  "description": "Dreaming of celebrating a milestone, proposal, or anniversary in a truly romantic setting?"
+  "description": "A wedding proposal in Greece should feel spontaneous, even when every detail is carefully planned. We arrange the venue, timing and discreet coordination behind the surprise."
  }
 ]
