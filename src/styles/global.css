@@ -2304,3 +2304,6 @@ main h2.h2, main .h2:not(h1), main .blog-band__title, .home main .section-head .
 /* Wedding in Greece, "The Art of Wedding Planning": subtitle centred under the title, then 48/32 to the two columns */
 #main .art-plan .subheading { text-align: center; margin-inline: auto; margin-bottom: var(--sp-head); }
 @media (max-width: 600px) { #main .art-plan .subheading br { display: none; } } /* the line break of the Word file only where the line is long enough */
+/* Every FAQ list (ceremony pages, ceremony-in-destination pages, FAQ page, Destinations): questions and answers in one
+   600px column in the middle of the page, so the answers no longer sit to the left under wider questions (owner, Dec 2026) */
+#main .faq { max-width: 600px; margin-inline: auto; }
