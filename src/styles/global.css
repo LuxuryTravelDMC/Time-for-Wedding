@@ -2309,4 +2309,4 @@ main h2.h2, main .h2:not(h1), main .blog-band__title, .home main .section-head .
 #main .faq { max-width: 600px; margin-inline: auto; }
 
 /* Portfolio closing text: the 600px column sits in the middle of the page (owner, Dec 2026) */
-#main .portfolio-outro .lead { margin-inline: auto; }
+#main .portfolio-outro .lead { margin: 0 auto; }
