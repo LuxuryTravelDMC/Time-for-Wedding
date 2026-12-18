@@ -2310,3 +2310,6 @@ main h2.h2, main .h2:not(h1), main .blog-band__title, .home main .section-head .
 
 /* Portfolio closing text: the 600px column sits in the middle of the page (owner, Dec 2026) */
 #main .portfolio-outro .lead { margin: 0 auto; }
+
+/* The destination name on the open panel is a link too, same page as "Explore" (owner, Dec 2026); it looks the same as before */
+#main a.book__title, #main a.book__title:hover { color: var(--white); text-decoration: none; }

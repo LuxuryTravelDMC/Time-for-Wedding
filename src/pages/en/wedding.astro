@@ -106,7 +106,7 @@ const steps = [
             <span class="book__spine" aria-hidden="true">{d.name.toUpperCase()}</span>
             <span class="book__body">
               <span class="book__kicker">Wedding in</span>
-              <span class="book__title" style="display:block">{d.name.toUpperCase()}</span>
+              <a class="book__title" style="display:block" href={`/en/wedding/destinations/${d.slug}`} tabindex="-1">{d.name.toUpperCase()}</a>
               <span class="book__text">{d.short}</span>
               <a class="link-arrow link-arrow--light" href={`/en/wedding/destinations/${d.slug}`}>Explore {d.name} <Icon name="arrow" class="arrow" /></a>
             </span>
