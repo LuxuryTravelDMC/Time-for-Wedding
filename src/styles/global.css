@@ -2297,3 +2297,7 @@ main h2.h2, main .h2:not(h1), main .blog-band__title, .home main .section-head .
 @media (min-width: 861px) { .about-tiles { display: grid; grid-auto-rows: 1fr; } }
 /* About, our story in four parts: 2 columns x 2 rows, columns 48/32 apart, rows 64/48 apart (owner, Dec 2026) */
 #main .about-story { align-items: start; row-gap: clamp(48px, 42.0571px + 1.52381vw, 64px); }
+/* Services, "Additional touches": the opened text in one 600px column in the middle of the page (owner, Dec 2026) */
+#main .svc-more__text { max-width: 600px; margin-inline: auto; }
+#main .svc-more__text > * { max-width: 600px; margin-inline: auto; }
+#main .svc-more__text .h2 { text-align: center; }
