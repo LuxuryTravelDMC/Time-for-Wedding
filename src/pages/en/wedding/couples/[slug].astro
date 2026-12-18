@@ -27,13 +27,15 @@ const cta = `/en/contact?ceremony=${c.ceremony}&destination=${c.destSlug}#reques
   {/* no photo slider on top (owner): name, details and the gallery right away, so it is clear there is more to scroll */}
   <section class="title-band">
     <h1 class="h1">{coupleName(c.name)}</h1>
-    <p class="couple-meta"><span>{CEREMONY_NAMES[c.ceremony]}</span><span>{dest}</span>{c.when && <span>{c.when}</span>}</p>
+    <p class="couple-meta"><span><a href={`/en/wedding/ceremonytype/${c.ceremony}`}>{CEREMONY_NAMES[c.ceremony]}</a></span><span><a href={`/en/wedding/destinations/${c.destSlug}`}>{dest}</a></span>{c.when && <span>{c.when}</span>}</p>
     {c.story && <><hr class="thin-rule" /><p class="lead">{c.story}</p></>}
-    <p class="card-cta"><a class="btn" href={cta}>Plan a Similar Wedding</a></p>
+    <p class="card-cta"><a class="btn" href={cta}>Request a Similar Wedding</a></p>
   </section>
 
   <section class="section section--tight couple-gallery">
     <div class="container">
+      {/* subtitle made from the page's data (owner, Dec 2026): "Symbolic wedding of Frank & Magdalena in Crete" */}
+      <SectionHead title="Gallery" subtitle={`${CEREMONY_NAMES[c.ceremony].charAt(0)}${CEREMONY_NAMES[c.ceremony].slice(1).toLowerCase()} of ${coupleName(c.name)} in ${dest}`} />
       <div class="masonry" data-gallery data-gallery-title={coupleName(c.name)} data-gallery-meta={`${CEREMONY_NAMES[c.ceremony]} · ${dest}`}>
         {c.photos.map((ph, i) => (
           <button type="button" data-full={big(ph)} aria-label={`Open photo ${i + 1} of ${c.photos.length}`}>
