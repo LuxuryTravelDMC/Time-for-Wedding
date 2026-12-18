@@ -21,7 +21,7 @@ const PAGE = 12;
   {/* no hero (owner): the page starts with the title and the filters */}
   <section class="section portfolio-top" data-portfolio data-page={PAGE}>
     <div class="container">
-      <SectionHead level="h1" title="Our Portfolio" subtitle="Love stories, beautifully brought to life by our team" />
+      <SectionHead level="h1" title="Our Portfolio" subtitle="Love stories, beautifully brought to life by our team." />
       <form class="filters" onsubmit="return false" aria-label="Filter weddings">
         <label class="select"><span class="sr-only">Wedding type</span>
           <select name="type" data-filter="ceremony">
@@ -35,7 +35,7 @@ const PAGE = 12;
             {dests.map((d) => <option value={d}>{DEST_NAMES[d]}</option>)}
           </select>
         </label>
-        <button class="btn btn--outline" type="button" data-clear hidden>Clear filters</button>
+        <button class="btn btn--outline" type="button" data-clear hidden>Clear all filters</button>
       </form>
       <div class="portfolio-grid">
         {couples.map((c, i) => <div data-item data-ceremony={c.ceremony} data-destination={c.destSlug} hidden={i >= PAGE}><WeddingCard couple={c} /></div>)}
