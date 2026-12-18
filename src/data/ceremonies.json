@@ -305,7 +305,7 @@
     "alt": "Church wedding destination views in the Peloponnese"
    }
   ],
-  "intro": "Dreaming of a meaningful church ceremony in a truly romantic setting? Turn your special day into an extraordinary journey to a secret corner of Greece!",
+  "intro": "Orthodox traditions, centuries-old fortress monasteries and whitewashed island chapels give a church wedding in Greece its distinctive sense of heritage and spirituality. And yes, just like a civil wedding, it is legally recognized by the Greek state.",
   "dest_title": "Church Wedding Destinations",
   "dest_subtitle": "Explore Greece's most beautiful destinations for a church wedding",
   "destinations": [
@@ -341,7 +341,7 @@
    },
    {
     "destination": "skopelos",
-    "text": "Pine-covered hills and quiet coves give Skopelos a gentler setting for an intimate destination wedding.",
+    "text": "White chapels rising from an intensely green landscape give a church wedding in Skopelos an almost cinematic quality. The island’s connection with Mamma Mia! adds another layer of romance, but its real charm lies in the contrast between traditional churches, dramatic views and the peaceful natural surroundings that make every ceremony feel beautifully removed from everyday life.",
     "image": "destinations/zakinthos"
    },
    {
@@ -353,26 +353,34 @@
     "destination": "cyprus",
     "text": "",
     "image": "destinations/peloponnes"
+   },
+   {
+    "destination": "peloponnese",
+    "text": "One destination. Countless unforgettable churches. Monasteries carved into dramatic cliffs, Byzantine churches and elegant resort chapels create one of Greece's most diverse church wedding experiences. The Church of Elkomenos Christos in Monemvasia offers just a glimpse of what awaits your special day in the Peloponnese."
+   },
+   {
+    "destination": "thessaloniki",
+    "text": "Fifteen of Thessaloniki’s Early Christian and Byzantine monuments are on the UNESCO World Heritage List, and the city is home to Orthodox, Catholic, Anglican, Armenian and Protestant communities. That makes a church wedding in Thessaloniki possible for couples of many faiths. We’ll help you find the church that truly fits yours."
    }
   ],
-  "planning_title": "Planning a Church Wedding",
+  "planning_title": "Planning a Church Wedding in Greece",
   "planning_subtitle": "Expert advice and practical tips before you begin.",
   "planning": [
    {
-    "q": "Is a church wedding right for you?",
-    "a": "<p>Even if you already hold your marriage certificate and years of blissful memories, a symbolic ceremony allows you to relive that precious moment when you exchanged vows. Imagine the butterflies, the flawless celebration, and your loved ones by your side - children included, if you wish. What could be memorable? A church ceremony in Greece offers a sophisticated, romantic experience - the perfect gift for your soulmate on a wedding anniversary. Choosing the location is often the hardest part, but Greece makes it effortless with its golden beaches, secluded bays, historic castles, and breathtaking landscapes.</p>"
+    "q": "When can you have a church wedding in Greece?",
+    "a": "<p>Choosing the date for a church wedding in Greece involves more than checking the weather and hotel availability. The Orthodox calendar includes fasting periods and important religious dates when weddings are not performed. A common example is the Dormition Fast from August 1 to 15, while spring dates depend heavily on the timing of Easter, Great Lent and Holy Week. For this reason, we first confirm the proposed date with the chosen church. Only after that do we recommend finalizing accommodation, the reception venue and other wedding services.</p>"
    },
    {
-    "q": "What makes church wedding different?",
-    "a": "<p>Even if you already hold your marriage certificate and years of blissful memories, a symbolic ceremony allows you to relive that precious moment when you exchanged vows. Imagine the butterflies, the flawless celebration, and your loved ones by your side - children included, if you wish. What could be memorable? A church ceremony in Greece offers a sophisticated, romantic experience - the perfect gift for your soulmate on a wedding anniversary. Choosing the location is often the hardest part, but Greece makes it effortless with its golden beaches, secluded bays, historic castles, and breathtaking landscapes.</p>"
+    "q": "What documents are required for a church wedding in Greece?",
+    "a": "<p>The exact requirements should always be confirmed with the chosen church or the Metropolis responsible for it. They can vary from one region to another, so a document list used by another couple may not apply to your wedding. Depending on your circumstances, the required paperwork may include different certificates, apostilles and certified translations into Greek. We recommend confirming the requirements at least four months before the ceremony, while keeping in mind that some certificates have limited validity and should only be issued closer to the wedding date.</p>"
    },
    {
-    "q": "Frequently overlooked details",
-    "a": "<p>Even if you already hold your marriage certificate and years of blissful memories, a symbolic ceremony allows you to relive that precious moment when you exchanged vows. Imagine the butterflies, the flawless celebration, and your loved ones by your side - children included, if you wish. What could be memorable? A church ceremony in Greece offers a sophisticated, romantic experience - the perfect gift for your soulmate on a wedding anniversary. Choosing the location is often the hardest part, but Greece makes it effortless with its golden beaches, secluded bays, historic castles, and breathtaking landscapes.</p>"
+    "q": "Can Catholic and other Christian weddings be arranged in Greece?",
+    "a": "<p>Church weddings in Greece are not limited to the Greek Orthodox tradition. Catholic and other Christian ceremonies can also be arranged, depending on the couple’s faith, chosen destination and availability of a suitable church and clergy. Our own portfolio includes Catholic as well as Armenian church weddings in Greece, so we approach each case individually, first establishing the religious requirements and then finding the right location and making the necessary arrangements around the ceremony.</p>"
    },
    {
-    "q": "Best locations",
-    "a": "<p>Even if you already hold your marriage certificate and years of blissful memories, a symbolic ceremony allows you to relive that precious moment when you exchanged vows. Imagine the butterflies, the flawless celebration, and your loved ones by your side - children included, if you wish. What could be memorable? A church ceremony in Greece offers a sophisticated, romantic experience - the perfect gift for your soulmate on a wedding anniversary. Choosing the location is often the hardest part, but Greece makes it effortless with its golden beaches, secluded bays, historic castles, and breathtaking landscapes.</p>"
+    "q": "The church ceremony is in Greek. How will you know what to do?",
+    "a": "<p>An Orthodox church wedding in Greece is normally conducted in Greek, but couples do not need to enter the ceremony unsure of what will happen. Before the wedding, we explain the main stages of the service and what will be expected from you during each one. Your wedding coordinator will also remain nearby to guide you where appropriate. Couples who would like to understand the religious meaning of the ceremony more deeply may also speak with their own priest or spiritual adviser before travelling to Greece.</p>"
    }
   ],
   "portfolio": [
@@ -383,9 +391,9 @@
    "22-08-2017",
    "27-09-2017-flile-2019"
   ],
-  "portfolio_title": "Church Wedding Portfolio",
+  "portfolio_title": "Our Church Portfolio",
   "title": "Church Wedding in Greece | Wedding by Luxury Travel",
-  "description": "Dreaming of a meaningful church ceremony in a truly romantic setting? Turn your special day into an extraordinary journey to a secret corner of Greece!"
+  "description": "Orthodox traditions, centuries-old fortress monasteries and whitewashed island chapels give a church wedding in Greece its distinctive sense of heritage and spirituality. And yes, just like a civil wedding, it is legally recognized by the Greek state."
  },
  {
   "ceremony": "proposal",
