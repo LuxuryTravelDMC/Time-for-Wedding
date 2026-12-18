@@ -2293,3 +2293,5 @@ main h2.h2, main .h2:not(h1), main .blog-band__title, .home main .section-head .
 /* Destinations, "How to Choose…": title, text and topics in one centred 600px column; title centred (owner, Dec 2026) */
 #main #how-to-choose .container--narrow > * { max-width: 600px; margin-inline: auto; }
 #main #how-to-choose .h2 { text-align: center; }
+/* About tiles: every block the same height whatever the amount of text — the rows share the height of the tallest (owner, Dec 2026) */
+@media (min-width: 861px) { .about-tiles { display: grid; grid-auto-rows: 1fr; } }
