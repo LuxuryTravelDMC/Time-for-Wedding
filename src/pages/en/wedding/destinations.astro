@@ -39,7 +39,7 @@ const chooseTopics = chooseRest.map((part) => { const [q, a] = part.split('</h3>
               <span class="book__kicker">Wedding in</span>
               <span class="book__title" style="display:block">{d.name.toUpperCase()}</span>
               <span class="book__text">{d.short}</span>
-              <a class="link-arrow link-arrow--light" href={`/en/wedding/destinations/${d.slug}`}>Explore {d.name} <Icon name="arrow" class="arrow" /></a>
+              <a class="link-arrow link-arrow--light" href={`/en/wedding/destinations/${d.slug}`} aria-label={`Explore ${d.name}`}>Explore <Icon name="arrow" class="arrow" /></a>
             </span>
           </div>
         ))}
