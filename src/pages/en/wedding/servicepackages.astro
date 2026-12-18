@@ -26,7 +26,7 @@ const by = Object.fromEntries(services.map((sv) => [sv.slug, sv]));
   <section class="section svc-grid-wrap" aria-label="Our services">
     <div class="container">
       <ul class="svc-grid">
-        {['accommodation', 'transport', 'photography', 'makeup', 'tours', 'concierge', 'yacht', 'banquets'].map((k) => {
+        {['transport', 'accommodation', 'photography', 'makeup', 'tours', 'concierge', 'yacht', 'banquets'].map((k) => {
           const sv = by[k];
           return (
             <li>
