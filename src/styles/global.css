@@ -2301,3 +2301,6 @@ main h2.h2, main .h2:not(h1), main .blog-band__title, .home main .section-head .
 #main .svc-more__text { max-width: 600px; margin-inline: auto; }
 #main .svc-more__text > * { max-width: 600px; margin-inline: auto; }
 #main .svc-more__text .h2 { text-align: center; }
+/* Wedding in Greece, "The Art of Wedding Planning": subtitle centred under the title, then 48/32 to the two columns */
+#main .art-plan .subheading { text-align: center; margin-inline: auto; margin-bottom: var(--sp-head); }
+@media (max-width: 600px) { #main .art-plan .subheading br { display: none; } } /* the line break of the Word file only where the line is long enough */
