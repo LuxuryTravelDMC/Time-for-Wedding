@@ -34,8 +34,6 @@ const cta = `/en/contact?ceremony=${c.ceremony}&destination=${c.destSlug}#reques
 
   <section class="section section--tight couple-gallery">
     <div class="container">
-      {/* subtitle made from the page's data (owner, Dec 2026): "Symbolic wedding of Frank & Magdalena in Crete" */}
-      <SectionHead title="Gallery" subtitle={`${CEREMONY_NAMES[c.ceremony].charAt(0)}${CEREMONY_NAMES[c.ceremony].slice(1).toLowerCase()} of ${coupleName(c.name)} in ${dest}`} />
       <div class="masonry" data-gallery data-gallery-title={coupleName(c.name)} data-gallery-meta={`${CEREMONY_NAMES[c.ceremony]} · ${dest}`}>
         {c.photos.map((ph, i) => (
           <button type="button" data-full={big(ph)} aria-label={`Open photo ${i + 1} of ${c.photos.length}`}>
