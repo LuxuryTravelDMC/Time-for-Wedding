@@ -2307,3 +2307,6 @@ main h2.h2, main .h2:not(h1), main .blog-band__title, .home main .section-head .
 /* Every FAQ list (ceremony pages, ceremony-in-destination pages, FAQ page, Destinations): questions and answers in one
    600px column in the middle of the page, so the answers no longer sit to the left under wider questions (owner, Dec 2026) */
 #main .faq { max-width: 600px; margin-inline: auto; }
+
+/* Portfolio closing text: the 600px column sits in the middle of the page (owner, Dec 2026) */
+#main .portfolio-outro .lead { margin-inline: auto; }
