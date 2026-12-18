@@ -17,12 +17,12 @@ const { c } = Astro.props;
 // Every destination of the Destinations page, in its order (owner, Dec 2026). Where this ceremony has
 // its own text and page (e.g. Civil Wedding in Crete) the panel uses them; the others (Peloponnese,
 // Thessaloniki) show the destination's own short text and link to the destination page.
-const own = c.destinations.filter((d) => d.text && destCeremony.some((x) => x.destination === d.destination && x.ceremony === c.ceremony));
+// A ceremony text without its own page (e.g. Symbolic Wedding in Peloponnese) is shown too, linking to the destination page (owner, Dec 2026).
+const hasPage = (slug: string) => destCeremony.some((x) => x.destination === slug && x.ceremony === c.ceremony);
 const dests = destinations.filter((d) => d.short).map((d) => {
-  const o = own.find((x) => x.destination === d.slug);
-  return o
-    ? { destination: d.slug, text: o.text, image: o.image || d.image, href: `/en/wedding/destinations/${d.slug}/${c.ceremony}` }
-    : { destination: d.slug, text: d.short, image: d.image, href: `/en/wedding/destinations/${d.slug}` };
+  const o = c.destinations.find((x) => x.destination === d.slug && x.text);
+  const href = o && hasPage(d.slug) ? `/en/wedding/destinations/${d.slug}/${c.ceremony}` : `/en/wedding/destinations/${d.slug}`;
+  return { destination: d.slug, text: o ? o.text : d.short, image: (o && o.image) || d.image, href };
 });
 const first = dests[0]?.destination;
 const weddings = c.portfolio.map((s) => coupleBySlug(s)).filter((x) => x !== undefined);
