@@ -32,7 +32,7 @@ export const nav = [
   { href: '/en/wedding/destinations', label: 'Destinations' },
   { href: '/en/wedding/servicepackages', label: 'Services' },
   { href: '/en/wedding/portfolio', label: 'Portfolio' },
-  { href: '/en/blog', label: 'Blog' },
+  { href: '/en/blog', label: 'Wedding Blog' },
   { href: '/en/about', label: 'About Us' },
   { href: '/en/contact', label: 'Contact' },
 ];

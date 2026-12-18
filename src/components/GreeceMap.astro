@@ -17,7 +17,8 @@ const data = Object.fromEntries(pins.map((p) => {
   const d = destinations.find((x) => x.slug === p.slug)!;
   const w = meta[d.image].widths;
   return [p.slug, {
-    name: d.name, text: d.short.length > 170 ? d.short.slice(0, d.short.lastIndexOf(' ', 165)) + '…' : d.short,
+    // map_text: the owner's homepage texts (Dec 2026); the others keep their short text
+    name: d.name, title: `Wedding in ${d.name}`, text: d.map_text || (d.short.length > 170 ? d.short.slice(0, d.short.lastIndexOf(' ', 165)) + '…' : d.short),
     href: `/en/wedding/destinations/${p.slug}`, image: `/img/${d.image}-${w.find((x) => x >= 480) ?? w[0]}.webp`,
     srcset: w.filter((x) => x <= 960).map((x) => `/img/${d.image}-${x}.webp ${x}w`).join(', '),
   }];

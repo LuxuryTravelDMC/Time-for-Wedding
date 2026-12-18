@@ -401,7 +401,7 @@ document.querySelectorAll<HTMLElement>('[data-map]').forEach((map) => {
     if (wasOpen) return;
     pin.setAttribute('aria-expanded', 'true');
     img.src = d.image; img.srcset = d.srcset; img.alt = `Wedding in ${d.name}`;
-    card.querySelector('h3')!.textContent = d.name;
+    card.querySelector('h3')!.textContent = d.title || d.name;
     card.querySelector('p')!.textContent = d.text;
     card.querySelector<HTMLAnchorElement>('a')!.href = d.href;
     card.querySelector<HTMLAnchorElement>('a')!.setAttribute('aria-label', `Explore weddings in ${d.name}`);
