@@ -5783,5 +5783,15 @@
    1600,
    2000
   ]
+ },
+ "destinations/halkidiki-beach-wedding": {
+  "w": 2576,
+  "h": 1718,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ]
  }
 }
