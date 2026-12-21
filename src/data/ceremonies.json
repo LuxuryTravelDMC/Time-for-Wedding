@@ -67,7 +67,7 @@
    {
     "destination": "rhodes",
     "text": "Rhodes offers a surprising number of official settings for a civil wedding. The municipality lists ceremony locations across the island, from Monte Smith hill and Rodini Park to the platform beside St Paul’s Chapel in Lindos. Just pick the setting you love, and we’ll deal with the local office responsible for it.",
-    "image": "destinations/rhodes"
+    "image": "destinations/rhodes-palace-grand-master"
    },
    {
     "destination": "athens",
@@ -203,7 +203,7 @@
    {
     "destination": "rhodes",
     "text": "Rhodes combines medieval charm, sun-drenched coastlines and extraordinary natural scenery, making it one of Greece's most versatile settings for a symbolic wedding. From the whitewashed lanes of Lindos to secluded beaches and private gardens, we create truly one-of-a-kind ceremonies rooted in the island's unique character.",
-    "image": "destinations/rhodes"
+    "image": "destinations/rhodes-palace-grand-master"
    },
    {
     "destination": "athens",
@@ -305,7 +305,7 @@
     "alt": "Church wedding destination views in Zakynthos"
    },
    {
-    "src": "destinations/rhodes",
+    "src": "destinations/rhodes-palace-grand-master",
     "alt": "Church wedding destination views in Rhodes"
    },
    {
@@ -340,7 +340,7 @@
    {
     "destination": "rhodes",
     "text": "Some churches inspire through their surroundings, others through the stories they have carried for centuries. Rhodes gives you both, from the iconic St. Paul's Chapel in Lindos to the revered Monastery of Panagia Tsambika, making the island an exceptional destination for a church wedding in Rhodes.",
-    "image": "destinations/rhodes"
+    "image": "destinations/rhodes-palace-grand-master"
    },
    {
     "destination": "athens",
@@ -440,7 +440,7 @@
     "alt": "Proposal destination views in Corfu"
    },
    {
-    "src": "destinations/rhodes",
+    "src": "destinations/rhodes-palace-grand-master",
     "alt": "Proposal destination views in Rhodes"
    }
   ],
@@ -471,7 +471,7 @@
    {
     "destination": "rhodes",
     "text": "Rhodes was made for a proposal with a little drama. Wander through the medieval Old Town, surrounded by the legacy of the Knights of St John, or choose whitewashed Lindos beneath its ancient Acropolis. For something quieter, the shaded paths and cool waters of Seven Springs offer a completely different kind of romantic escape.",
-    "image": "destinations/rhodes"
+    "image": "destinations/rhodes-palace-grand-master"
    },
    {
     "destination": "athens",

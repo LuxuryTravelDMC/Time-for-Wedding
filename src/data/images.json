@@ -5793,5 +5793,15 @@
    1600,
    2000
   ]
+ },
+ "destinations/rhodes-palace-grand-master": {
+  "w": 2576,
+  "h": 1768,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ]
  }
 }
