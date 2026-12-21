@@ -5802,5 +5802,15 @@
    960,
    1542
   ]
+ },
+ "destinations/skopelos-chora-church": {
+  "w": 2576,
+  "h": 1712,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ]
  }
 }
