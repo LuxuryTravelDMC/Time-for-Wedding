@@ -52,7 +52,7 @@
    {
     "destination": "santorini",
     "text": "A civil wedding in Santorini deserves far more than a Town Hall ceremony. Exchange your vows overlooking the caldera, on the famous volcanic Black Beach or at the private villa you've chosen for your stay. We'll arrange for the legal ceremony to take place exactly where you've always imagined saying \"I do\".",
-    "image": "cache/dest-book-5aa9998532a849eab27b7e7075b2b292"
+    "image": "destinations/santorini-oia-sunset"
    },
    {
     "destination": "crete",
@@ -67,7 +67,7 @@
    {
     "destination": "rhodes",
     "text": "Rhodes offers a surprising number of official settings for a civil wedding. The municipality lists ceremony locations across the island, from Monte Smith hill and Rodini Park to the platform beside St Paul’s Chapel in Lindos. Just pick the setting you love, and we’ll deal with the local office responsible for it.",
-    "image": "destinations/rhodes-palace-grand-master"
+    "image": "destinations/rhodes"
    },
    {
     "destination": "athens",
@@ -188,7 +188,7 @@
    {
     "destination": "santorini",
     "text": "Few places rival the romance of a symbolic wedding in Santorini. From whitewashed villages to volcanic beaches, we handle every detail of your symbolic wedding planning, creating an intimate ceremony as breathtaking as Santorini itself.",
-    "image": "cache/dest-book-5aa9998532a849eab27b7e7075b2b292"
+    "image": "destinations/santorini-oia-sunset"
    },
    {
     "destination": "crete",
@@ -203,7 +203,7 @@
    {
     "destination": "rhodes",
     "text": "Rhodes combines medieval charm, sun-drenched coastlines and extraordinary natural scenery, making it one of Greece's most versatile settings for a symbolic wedding. From the whitewashed lanes of Lindos to secluded beaches and private gardens, we create truly one-of-a-kind ceremonies rooted in the island's unique character.",
-    "image": "destinations/rhodes-palace-grand-master"
+    "image": "destinations/rhodes"
    },
    {
     "destination": "athens",
@@ -277,7 +277,7 @@
   "h1": "Church Wedding in Greece",
   "hero": [
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Church wedding destination views in Santorini"
    },
    {
@@ -305,7 +305,7 @@
     "alt": "Church wedding destination views in Zakynthos"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Church wedding destination views in Rhodes"
    },
    {
@@ -325,7 +325,7 @@
    {
     "destination": "santorini",
     "text": "Santorini is home to hundreds of whitewashed chapels, where iconic blue domes and breathtaking caldera views have become the defining image of a church wedding in Greece. Anastasi Church in Oia is just one beautiful example of the island's distinctive Orthodox heritage.",
-    "image": "cache/dest-book-5aa9998532a849eab27b7e7075b2b292"
+    "image": "destinations/santorini-oia-sunset"
    },
    {
     "destination": "crete",
@@ -340,7 +340,7 @@
    {
     "destination": "rhodes",
     "text": "Some churches inspire through their surroundings, others through the stories they have carried for centuries. Rhodes gives you both, from the iconic St. Paul's Chapel in Lindos to the revered Monastery of Panagia Tsambika, making the island an exceptional destination for a church wedding in Rhodes.",
-    "image": "destinations/rhodes-palace-grand-master"
+    "image": "destinations/rhodes"
    },
    {
     "destination": "athens",
@@ -412,7 +412,7 @@
     "alt": "Wedding proposal in Greece"
    },
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Proposal setting with caldera views in Santorini"
    },
    {
@@ -440,7 +440,7 @@
     "alt": "Proposal destination views in Corfu"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Proposal destination views in Rhodes"
    }
   ],
@@ -456,7 +456,7 @@
    {
     "destination": "santorini",
     "text": "Few places make a proposal feel as cinematic as Santorini. Whitewashed villages, volcanic cliffs and sunsets over the caldera create a scene that hardly feels real. Add a private toast with local Vinsanto or a surprise on Perissa’s black-sand beach, and a wedding proposal in Santorini becomes a moment shaped by the island’s unmistakable character.",
-    "image": "cache/dest-book-5aa9998532a849eab27b7e7075b2b292"
+    "image": "destinations/santorini-oia-sunset"
    },
    {
     "destination": "crete",
@@ -471,7 +471,7 @@
    {
     "destination": "rhodes",
     "text": "Rhodes was made for a proposal with a little drama. Wander through the medieval Old Town, surrounded by the legacy of the Knights of St John, or choose whitewashed Lindos beneath its ancient Acropolis. For something quieter, the shaded paths and cool waters of Seven Springs offer a completely different kind of romantic escape.",
-    "image": "destinations/rhodes-palace-grand-master"
+    "image": "destinations/rhodes"
    },
    {
     "destination": "athens",

@@ -5794,14 +5794,13 @@
    2000
   ]
  },
- "destinations/rhodes-palace-grand-master": {
-  "w": 2576,
-  "h": 1768,
+ "destinations/santorini-oia-sunset": {
+  "w": 1542,
+  "h": 1028,
   "widths": [
    480,
    960,
-   1600,
-   2000
+   1542
   ]
  }
 }

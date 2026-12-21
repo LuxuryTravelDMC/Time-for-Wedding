@@ -145,7 +145,7 @@
   "h1": "Church Wedding in Mykonos",
   "hero": [
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Church wedding destination views in Santorini"
    },
    {
@@ -173,7 +173,7 @@
     "alt": "Church wedding destination views in Zakynthos"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Church wedding destination views in Rhodes"
    },
    {
@@ -218,7 +218,7 @@
     "alt": "Wedding proposal in Greece"
    },
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Proposal setting with caldera views in Santorini"
    },
    {
@@ -246,7 +246,7 @@
     "alt": "Proposal destination views in Corfu"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Proposal destination views in Rhodes"
    }
   ],
@@ -428,7 +428,7 @@
   "h1": "Church Wedding in Santorini",
   "hero": [
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Church wedding destination views in Santorini"
    },
    {
@@ -456,7 +456,7 @@
     "alt": "Church wedding destination views in Zakynthos"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Church wedding destination views in Rhodes"
    },
    {
@@ -503,7 +503,7 @@
     "alt": "Wedding proposal in Greece"
    },
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Proposal setting with caldera views in Santorini"
    },
    {
@@ -531,7 +531,7 @@
     "alt": "Proposal destination views in Corfu"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Proposal destination views in Rhodes"
    }
   ],
@@ -723,7 +723,7 @@
   "h1": "Church Wedding in Crete",
   "hero": [
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Church wedding destination views in Santorini"
    },
    {
@@ -751,7 +751,7 @@
     "alt": "Church wedding destination views in Zakynthos"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Church wedding destination views in Rhodes"
    },
    {
@@ -801,7 +801,7 @@
     "alt": "Wedding proposal in Greece"
    },
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Proposal setting with caldera views in Santorini"
    },
    {
@@ -829,7 +829,7 @@
     "alt": "Proposal destination views in Corfu"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Proposal destination views in Rhodes"
    }
   ],
@@ -1006,7 +1006,7 @@
   "h1": "Church Wedding in Corfu",
   "hero": [
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Church wedding destination views in Santorini"
    },
    {
@@ -1034,7 +1034,7 @@
     "alt": "Church wedding destination views in Zakynthos"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Church wedding destination views in Rhodes"
    },
    {
@@ -1079,7 +1079,7 @@
     "alt": "Wedding proposal in Greece"
    },
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Proposal setting with caldera views in Santorini"
    },
    {
@@ -1107,7 +1107,7 @@
     "alt": "Proposal destination views in Corfu"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Proposal destination views in Rhodes"
    }
   ],
@@ -1299,7 +1299,7 @@
   "h1": "Church Wedding in Rhodes",
   "hero": [
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Church wedding destination views in Santorini"
    },
    {
@@ -1327,7 +1327,7 @@
     "alt": "Church wedding destination views in Zakynthos"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Church wedding destination views in Rhodes"
    },
    {
@@ -1372,7 +1372,7 @@
     "alt": "Wedding proposal in Greece"
    },
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Proposal setting with caldera views in Santorini"
    },
    {
@@ -1400,7 +1400,7 @@
     "alt": "Proposal destination views in Corfu"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Proposal destination views in Rhodes"
    }
   ],
@@ -1575,7 +1575,7 @@
   "h1": "Church Wedding in Athens",
   "hero": [
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Church wedding destination views in Santorini"
    },
    {
@@ -1603,7 +1603,7 @@
     "alt": "Church wedding destination views in Zakynthos"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Church wedding destination views in Rhodes"
    },
    {
@@ -1648,7 +1648,7 @@
     "alt": "Wedding proposal in Greece"
    },
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Proposal setting with caldera views in Santorini"
    },
    {
@@ -1676,7 +1676,7 @@
     "alt": "Proposal destination views in Corfu"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Proposal destination views in Rhodes"
    }
   ],
@@ -1851,7 +1851,7 @@
   "h1": "Church Wedding in Skopelos",
   "hero": [
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Church wedding destination views in Santorini"
    },
    {
@@ -1879,7 +1879,7 @@
     "alt": "Church wedding destination views in Zakynthos"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Church wedding destination views in Rhodes"
    },
    {
@@ -1924,7 +1924,7 @@
     "alt": "Wedding proposal in Greece"
    },
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Proposal setting with caldera views in Santorini"
    },
    {
@@ -1952,7 +1952,7 @@
     "alt": "Proposal destination views in Corfu"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Proposal destination views in Rhodes"
    }
   ],
@@ -2406,7 +2406,7 @@
   "h1": "Church Wedding in Halkidiki",
   "hero": [
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Church wedding destination views in Santorini"
    },
    {
@@ -2434,7 +2434,7 @@
     "alt": "Church wedding destination views in Zakynthos"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Church wedding destination views in Rhodes"
    },
    {
@@ -2477,7 +2477,7 @@
   "h1": "Church Wedding in Peloponnese",
   "hero": [
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Church wedding destination views in Santorini"
    },
    {
@@ -2505,7 +2505,7 @@
     "alt": "Church wedding destination views in Zakynthos"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Church wedding destination views in Rhodes"
    },
    {
@@ -2546,7 +2546,7 @@
   "h1": "Church Wedding in Thessaloniki",
   "hero": [
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Church wedding destination views in Santorini"
    },
    {
@@ -2574,7 +2574,7 @@
     "alt": "Church wedding destination views in Zakynthos"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Church wedding destination views in Rhodes"
    },
    {
@@ -2619,7 +2619,7 @@
     "alt": "Wedding proposal in Greece"
    },
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Proposal setting with caldera views in Santorini"
    },
    {
@@ -2647,7 +2647,7 @@
     "alt": "Proposal destination views in Corfu"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Proposal destination views in Rhodes"
    }
   ],
@@ -2688,7 +2688,7 @@
     "alt": "Wedding proposal in Greece"
    },
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Proposal setting with caldera views in Santorini"
    },
    {
@@ -2716,7 +2716,7 @@
     "alt": "Proposal destination views in Corfu"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Proposal destination views in Rhodes"
    }
   ],
@@ -2757,7 +2757,7 @@
     "alt": "Wedding proposal in Greece"
    },
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Proposal setting with caldera views in Santorini"
    },
    {
@@ -2785,7 +2785,7 @@
     "alt": "Proposal destination views in Corfu"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Proposal destination views in Rhodes"
    }
   ],
@@ -2962,7 +2962,7 @@
   "h1": "Church Wedding in Cyprus",
   "hero": [
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Church wedding destination views in Santorini"
    },
    {
@@ -2990,7 +2990,7 @@
     "alt": "Church wedding destination views in Zakynthos"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Church wedding destination views in Rhodes"
    },
    {
@@ -3035,7 +3035,7 @@
     "alt": "Wedding proposal in Greece"
    },
    {
-    "src": "destinations/santorini-destinations",
+    "src": "destinations/santorini-oia-sunset",
     "alt": "Proposal setting with caldera views in Santorini"
    },
    {
@@ -3063,7 +3063,7 @@
     "alt": "Proposal destination views in Corfu"
    },
    {
-    "src": "destinations/rhodes-palace-grand-master",
+    "src": "destinations/rhodes",
     "alt": "Proposal destination views in Rhodes"
    }
   ],
