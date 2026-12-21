@@ -274,21 +274,21 @@
   "slug": "yacht",
   "card_title": "Yacht Charters",
   "card_text": "A sailing yacht for a romantic escape for two, a luxury motor yacht for island-hopping with guests or a larger yacht for your wedding reception. We'll arrange the vessel, crew and itinerary.",
-  "card_image": "services/services-hub-page-photos-and-graphics-yacht-rentals-2",
+  "card_image": "services/yacht-sailing-wedding-couple",
   "h1": "Yacht Charters",
-  "hero": "services/services-hub-page-photos-and-graphics-yacht-rentals-2",
+  "hero": "services/yacht-sailing-wedding-couple",
   "hero_alt": "Yacht Charters",
   "intro_title": "Take your wedding beyond the shore.",
   "intro": "<p>A private yacht turns the Greek coastline into your very own wedding venue. Exchanging vows on the open sea, celebrating with your guests against an ever-changing landscape or spending your first evening as newlyweds anchored in a secluded bay can give your wedding an entirely different character.</p><p>Private yacht charters in Greece open up a world of possibilities. Explore the hidden coves of Halkidiki, sail between the islands of the Cyclades or discover the emerald waters of the Ionian Sea, with an itinerary designed exclusively for your occasion.</p><p>Whether the yacht becomes your wedding venue, the setting for a private celebration or part of your honeymoon, we arrange everything from vessel selection and professional crew to onboard dining, decoration and entertainment.</p>",
   "variations": {
    "heading": "Private Charters",
-   "background": "services/yacht-rental-2",
+   "background": "services/yacht-sailing-wedding-couple",
    "tabs": [
     {
      "key": "sailing-yachts",
      "label": "SAILING YACHTS",
      "text": "Let the wind set the pace of your journey. Discover the romance of sailing through Greek waters, dropping anchor in secluded bays and enjoying unhurried moments away from the shore.",
-     "image": "services/yacht-rental-2"
+     "image": "services/yacht-sailing-wedding-couple"
     },
     {
      "key": "motor-yachts",

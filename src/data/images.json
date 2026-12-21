@@ -5812,5 +5812,15 @@
    1600,
    2000
   ]
+ },
+ "services/yacht-sailing-wedding-couple": {
+  "w": 2576,
+  "h": 1717,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ]
  }
 }
