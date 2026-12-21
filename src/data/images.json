@@ -5746,5 +5746,32 @@
    1600,
    2000
   ]
+ },
+ "testimonials/beach-chandeliers-wedding": {
+  "w": 1280,
+  "h": 1920,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "testimonials/crete-chapel-wedding": {
+  "w": 1717,
+  "h": 2576,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "testimonials/corfu-colonnade-wedding": {
+  "w": 1717,
+  "h": 2576,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
  }
 }
