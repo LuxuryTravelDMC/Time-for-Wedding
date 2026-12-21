@@ -5736,5 +5736,15 @@
    960,
    1200
   ]
+ },
+ "homepage/santorini-chapel-wedding-hero": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ]
  }
 }

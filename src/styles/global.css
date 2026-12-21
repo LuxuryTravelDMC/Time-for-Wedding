@@ -2313,3 +2313,6 @@ main h2.h2, main .h2:not(h1), main .blog-band__title, .home main .section-head .
 
 /* The destination name on the open panel is a link too, same page as "Explore" (owner, Dec 2026); it looks the same as before */
 #main a.book__title, #main a.book__title:hover { color: var(--white); text-decoration: none; }
+
+/* Homepage hero: the owner's Santorini chapel photo, shown without the dark filter (owner, Dec 2026) */
+.home .hero::before { display: none; }
